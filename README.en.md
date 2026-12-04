@@ -2,14 +2,14 @@
 
 > [🇷🇺 Русский](./README.md) | **🇬🇧 English**
 
-[![HosterGuide Site](https://img.shields.io/badge/HosterGuide-38_providers-3B82F6)](https://hosterguide.com/) [![GitHub Pages Mirror](https://img.shields.io/badge/GitHub_Pages-Mirror-10B981)](https://telegavpn.github.io/hosterguide-bench/) [![bench.sh Reports](https://img.shields.io/badge/bench.sh_Tests-38+-6366F1)](https://hosterguide.com/benchmarks) [![Updated](https://img.shields.io/badge/UTC-2026-12-04_13:24_UTC-334155)](#full-provider-rating)
+[![HosterGuide Site](https://img.shields.io/badge/HosterGuide-38_providers-3B82F6)](https://hosterguide.com/) [![GitHub Pages Mirror](https://img.shields.io/badge/GitHub_Pages-Mirror-10B981)](https://telegavpn.github.io/hosterguide-bench/) [![bench.sh Reports](https://img.shields.io/badge/bench.sh_Tests-38+-6366F1)](https://hosterguide.com/benchmarks) [![Updated](https://img.shields.io/badge/UTC-2026-12-04_13:31_UTC-334155)](#full-provider-rating)
 
 Live, independent benchmark & rating index for **VPS/VDS hosting rental in 2026** (Europe, US, Asia, and Russia): real NVMe/CPU & `CPU Steal %` tests via open-source [`bench.sh`](./bench.sh), network reachability & latency checks, Fair Use Policy (FUP) traffic audits, Crypto/card payments, and verified user reviews from **[HosterGuide](https://hosterguide.com/)**.
 
 - **Main Website & Plan Screener:** https://hosterguide.com/plans
 - **Static Mirror (GitHub Pages):** https://telegavpn.github.io/hosterguide-bench/
-- **Active Providers:** `38` | **VPN-Ready (RU reachable):** `30` | **Budget (≤300 RUB / ~$3):** `15` | **No-FUP:** `3`
-- **Total Reviews:** `278` | **Updated (UTC):** `2026-12-04 13:24 UTC`
+- **Active Providers:** `38` | **VPN-Ready (RU reachable):** `30` | **Budget (≤300 RUB / ~$3):** `15` | **No-FUP:** `4`
+- **Total Reviews:** `278` | **Updated (UTC):** `2026-12-04 13:31 UTC`
 
 ## Table of Contents
 - [Top VPN-VPS Providers (VLESS / Reality / AmneziaWG) Accessible from Russia](#top-vpn-vps-providers-vless--reality--amneziawg-accessible-from-russia)
@@ -33,17 +33,17 @@ Providers with verified connectivity from Russia and VPN-friendly ToS ([browse a
 | 2 | [Aeza](https://hosterguide.com/hoster/aeza) | **4.20** | 24 | 199 ₽ | 721 ms | No FUP | PL, RU, DE, FR +8 | RU Cards, Mir Card, SBP (RU) |
 | 3 | [Timeweb Cloud](https://hosterguide.com/hoster/timeweb-cloud) | **4.15** | 26 | 300 ₽ | 821 ms | Fair Use | RU, KZ, NL, DE +1 | Mir Card, SBP (RU), RU Cards |
 | 4 | [FirstVDS](https://hosterguide.com/hoster/firstvds) | **4.15** | 9 | 729 ₽ | 760 ms | Shaped | RU, NL, KZ | SBP (RU), Mir Card, RU Cards |
-| 5 | [Fornex](https://hosterguide.com/hoster/fornex) | **4.06** | 18 | 490 ₽ | 139 ms | N/A | DE, NL, CH, ES +1 | card_rf, card_intl, Crypto |
+| 5 | [Fornex](https://hosterguide.com/hoster/fornex) | **4.06** | 18 | 490 ₽ | 139 ms | N/A | DE, NL, CH, ES +1 | card_rf, Visa/MC, Crypto |
 | 6 | [ProCloud](https://hosterguide.com/hoster/procloud) | **4.05** | 0 | 300 ₽ | 789 ms | Port Cap | RU, PL, US, PH | Mir Card, RU Cards, Invoice |
 | 7 | [JustHost](https://hosterguide.com/hoster/justhost) | **4.04** | 15 | 229 ₽ | 999 ms | Fair Use | RU, NL, DE, FI +10 | Mir Card, RU Cards, Invoice |
 | 8 | [VDSina](https://hosterguide.com/hoster/vdsina) | **4.01** | 7 | 2400 ₽ | 440 ms | TB Cap | RU, NL | RU Cards, Crypto, usdt |
-| 9 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **3.96** | 0 | 299 ₽ | 478 ms | Shaped | FR, DE, NL, PL | SBP (RU), Crypto, usdt |
+| 9 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **3.96** | 0 | 299 ₽ | 478 ms | No FUP | FR, DE, NL, PL | SBP (RU), Crypto, usdt |
 | 10 | [Infrawire](https://hosterguide.com/hoster/infrawire) | **3.96** | 0 | 855 ₽ | 404 ms | Shaped | FR, DE, NL, GB +5 | SBP (RU), Mir Card, RU Cards |
 | 11 | [DoubleServers](https://hosterguide.com/hoster/doubleservers) | **3.96** | 0 | 599 ₽ | 215 ms | Fair Use | PL, FR, US, SG +2 | SBP (RU), Mir Card, RU Cards |
-| 12 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | **3.96** | 0 | 695 ₽ | 505 ms | Shaped | NL, EE | Crypto, usdt, RU Cards |
-| 13 | [4VPS](https://hosterguide.com/hoster/4vps) | **3.96** | 0 | 590 ₽ | 350 ms | Fair Use | RU, NL, DE, FI +18 | Mir Card, SBP (RU), RU Cards |
+| 12 | [NovaHosting](https://hosterguide.com/hoster/novahosting) | **3.96** | 0 | 334 ₽ | 826 ms | Fair Use | RU | Mir Card, RU Cards |
+| 13 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | **3.96** | 0 | 695 ₽ | 505 ms | Shaped | NL, EE | Crypto, usdt, RU Cards |
 | 14 | [Rawi Host](https://hosterguide.com/hoster/rawi) | **3.96** | 0 | 523 ₽ | 279 ms | Shaped | PL, NL | Mir Card, SBP (RU), RU Cards |
-| 15 | [NovaHosting](https://hosterguide.com/hoster/novahosting) | **3.96** | 0 | 334 ₽ | 826 ms | Fair Use | RU | Mir Card, RU Cards |
+| 15 | [4VPS](https://hosterguide.com/hoster/4vps) | **3.96** | 0 | 590 ₽ | 350 ms | Fair Use | RU, NL, DE, FI +18 | Mir Card, SBP (RU), RU Cards |
 
 ---
 
@@ -65,7 +65,7 @@ Affordable KVM VPS for bots, proxies, staging, and personal VPN ([all deals & pr
 | 10 | [JustHost](https://hosterguide.com/hoster/justhost) | **4.04** | 15 | 229 ₽ | 999 ms | Fair Use | RU, NL, DE, FI +10 | Mir Card, RU Cards, Invoice |
 | 11 | [Senko Digital](https://hosterguide.com/hoster/senko) | **0.00** | 0 | 258 ₽ | 528 ms | TB Cap | DE, FI, NL | Crypto, usdt, RU Cards |
 | 12 | [Selectel](https://hosterguide.com/hoster/selectel) | **4.02** | 23 | 281 ₽ | 781 ms | TB Cap | RU, KZ, UZ, KE | Mir Card, RU Cards, Invoice |
-| 13 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **3.96** | 0 | 299 ₽ | 478 ms | Shaped | FR, DE, NL, PL | SBP (RU), Crypto, usdt |
+| 13 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **3.96** | 0 | 299 ₽ | 478 ms | No FUP | FR, DE, NL, PL | SBP (RU), Crypto, usdt |
 | 14 | [Timeweb Cloud](https://hosterguide.com/hoster/timeweb-cloud) | **4.15** | 26 | 300 ₽ | 821 ms | Fair Use | RU, KZ, NL, DE +1 | Mir Card, SBP (RU), RU Cards |
 | 15 | [ProCloud](https://hosterguide.com/hoster/procloud) | **4.05** | 0 | 300 ₽ | 789 ms | Port Cap | RU, PL, US, PH | Mir Card, RU Cards, Invoice |
 
@@ -78,8 +78,9 @@ Providers without hidden Fair Use Policy bandwidth throttling ([read FUP guide �
 | # | Provider | Rating | Reviews | From | RU Ping | FUP | Locations | Payments |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
 | 1 | [Aeza](https://hosterguide.com/hoster/aeza) | **4.20** | 24 | 199 ₽ | 721 ms | No FUP | PL, RU, DE, FR +8 | RU Cards, Mir Card, SBP (RU) |
-| 2 | [Serverspace](https://hosterguide.com/hoster/serverspace) | **3.90** | 6 | 630 ₽ | 120 ms | No FUP | RU, US, CA, BR +4 | Mir Card, SBP (RU), RU Cards |
-| 3 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | **0.00** | 0 | 570 ₽ | 412 ms | No FUP | RU, DE, NL, FI +1 | card_intl, Crypto |
+| 2 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **3.96** | 0 | 299 ₽ | 478 ms | No FUP | FR, DE, NL, PL | SBP (RU), Crypto, usdt |
+| 3 | [Serverspace](https://hosterguide.com/hoster/serverspace) | **3.90** | 6 | 630 ₽ | 120 ms | No FUP | RU, US, CA, BR +4 | Mir Card, SBP (RU), RU Cards |
+| 4 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | **0.00** | 0 | 570 ₽ | 412 ms | No FUP | RU, DE, NL, FI +1 | Visa/MC, Crypto |
 
 ---
 
@@ -101,13 +102,13 @@ All 38 active providers in the HosterGuide index ([interactive filters & compari
 | 10 | [JustHost](https://hosterguide.com/hoster/justhost) | VPN-VPS | **4.04** | 15 | 229 ₽ | 999 ms | Yes | Fair Use |
 | 11 | [Selectel](https://hosterguide.com/hoster/selectel) | Web Hosting | **4.02** | 23 | 281 ₽ | 781 ms | No | TB Cap |
 | 12 | [VDSina](https://hosterguide.com/hoster/vdsina) | VPN-VPS | **4.01** | 7 | 2400 ₽ | 440 ms | Yes | TB Cap |
-| 13 | [Pirs.host](https://hosterguide.com/hoster/pirs) | VPN-VPS | **3.96** | 0 | 299 ₽ | 478 ms | Yes | Shaped |
+| 13 | [Pirs.host](https://hosterguide.com/hoster/pirs) | VPN-VPS | **3.96** | 0 | 299 ₽ | 478 ms | Yes | No FUP |
 | 14 | [Infrawire](https://hosterguide.com/hoster/infrawire) | VPN-VPS | **3.96** | 0 | 855 ₽ | 404 ms | Yes | Shaped |
 | 15 | [DoubleServers](https://hosterguide.com/hoster/doubleservers) | VPN-VPS | **3.96** | 0 | 599 ₽ | 215 ms | Yes | Fair Use |
-| 16 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | VPN-VPS | **3.96** | 0 | 695 ₽ | 505 ms | Yes | Shaped |
-| 17 | [4VPS](https://hosterguide.com/hoster/4vps) | VPN-VPS | **3.96** | 0 | 590 ₽ | 350 ms | Yes | Fair Use |
+| 16 | [NovaHosting](https://hosterguide.com/hoster/novahosting) | VPN-VPS | **3.96** | 0 | 334 ₽ | 826 ms | Yes | Fair Use |
+| 17 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | VPN-VPS | **3.96** | 0 | 695 ₽ | 505 ms | Yes | Shaped |
 | 18 | [Rawi Host](https://hosterguide.com/hoster/rawi) | VPN-VPS | **3.96** | 0 | 523 ₽ | 279 ms | Yes | Shaped |
-| 19 | [NovaHosting](https://hosterguide.com/hoster/novahosting) | VPN-VPS | **3.96** | 0 | 334 ₽ | 826 ms | Yes | Fair Use |
+| 19 | [4VPS](https://hosterguide.com/hoster/4vps) | VPN-VPS | **3.96** | 0 | 590 ₽ | 350 ms | Yes | Fair Use |
 | 20 | [RUVDS](https://hosterguide.com/hoster/ruvds) | VPN-VPS | **3.91** | 23 | 149 ₽ | 999 ms | No | Shaped |
 | 21 | [Serverspace](https://hosterguide.com/hoster/serverspace) | VPN-VPS | **3.90** | 6 | 630 ₽ | 120 ms | Yes | No FUP |
 | 22 | [AdminVPS](https://hosterguide.com/hoster/adminvps) | VPN-VPS | **3.87** | 24 | 349 ₽ | 559 ms | Yes | Fair Use |
@@ -116,17 +117,17 @@ All 38 active providers in the HosterGuide index ([interactive filters & compari
 | 25 | [ishosting](https://hosterguide.com/hoster/ishosting) | VPN-VPS | **3.84** | 14 | 485 ₽ | 669 ms | Yes | Shaped |
 | 26 | [Hetzner Cloud](https://hosterguide.com/hoster/hetzner) | VPN-VPS | **3.84** | 7 | 549 ₽ | 466 ms | Yes | TB Cap |
 | 27 | [PS.kz](https://hosterguide.com/hoster/ps-kz) | Web Hosting | **3.80** | 0 | 715 ₽ | 999 ms | No | Shaped |
-| 28 | [Kamatera](https://hosterguide.com/hoster/kamatera) | Web Hosting | **0.00** | 0 | 380 ₽ | 346 ms | Yes | TB Cap |
-| 29 | [HostVDS](https://hosterguide.com/hoster/hostvds) | VPN-VPS | **0.00** | 0 | 149 ₽ | 449 ms | Yes | Shaped |
-| 30 | [H1Cloud](https://hosterguide.com/hoster/h1cloud) | VPN-VPS | **0.00** | 0 | 350 ₽ | 469 ms | Yes | Shaped |
-| 31 | [XorekCloud (horek.cloud)](https://hosterguide.com/hoster/xorek) | VPN-VPS | **0.00** | 0 | 149 ₽ | 666 ms | Yes | Shaped |
-| 32 | [ProfitServer](https://hosterguide.com/hoster/profitserver) | VPN-VPS | **0.00** | 0 | 100 ₽ | 509 ms | Yes | Shaped |
-| 33 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | VPN-VPS | **0.00** | 0 | 570 ₽ | 412 ms | Yes | No FUP |
-| 34 | [UX.Cloud](https://hosterguide.com/hoster/ux-cloud) | VPN-VPS | **0.00** | 0 | 180 ₽ | 495 ms | Yes | TB Cap |
-| 35 | [CloudCore](https://hosterguide.com/hoster/cloudcore) | Web Hosting | **0.00** | 0 | 59 ₽ | 564 ms | No | TB Cap |
-| 36 | [Waicore](https://hosterguide.com/hoster/waicore) | VPN-VPS | **0.00** | 0 | 600 ₽ | 284 ms | Yes | TB Cap |
-| 37 | [Senko Digital](https://hosterguide.com/hoster/senko) | VPN-VPS | **0.00** | 0 | 258 ₽ | 528 ms | Yes | TB Cap |
-| 38 | [Soulful Host](https://hosterguide.com/hoster/soulful) | VPN-VPS | **0.00** | 0 | 450 ₽ | 268 ms | Yes | Shaped |
+| 28 | [UX.Cloud](https://hosterguide.com/hoster/ux-cloud) | VPN-VPS | **0.00** | 0 | 180 ₽ | 495 ms | Yes | TB Cap |
+| 29 | [CloudCore](https://hosterguide.com/hoster/cloudcore) | Web Hosting | **0.00** | 0 | 59 ₽ | 564 ms | No | TB Cap |
+| 30 | [Waicore](https://hosterguide.com/hoster/waicore) | VPN-VPS | **0.00** | 0 | 600 ₽ | 284 ms | Yes | TB Cap |
+| 31 | [Senko Digital](https://hosterguide.com/hoster/senko) | VPN-VPS | **0.00** | 0 | 258 ₽ | 528 ms | Yes | TB Cap |
+| 32 | [Kamatera](https://hosterguide.com/hoster/kamatera) | Web Hosting | **0.00** | 0 | 380 ₽ | 346 ms | Yes | TB Cap |
+| 33 | [Soulful Host](https://hosterguide.com/hoster/soulful) | VPN-VPS | **0.00** | 0 | 450 ₽ | 268 ms | Yes | Shaped |
+| 34 | [HostVDS](https://hosterguide.com/hoster/hostvds) | VPN-VPS | **0.00** | 0 | 149 ₽ | 449 ms | Yes | Shaped |
+| 35 | [H1Cloud](https://hosterguide.com/hoster/h1cloud) | VPN-VPS | **0.00** | 0 | 350 ₽ | 469 ms | Yes | Shaped |
+| 36 | [XorekCloud (horek.cloud)](https://hosterguide.com/hoster/xorek) | VPN-VPS | **0.00** | 0 | 149 ₽ | 666 ms | Yes | Shaped |
+| 37 | [ProfitServer](https://hosterguide.com/hoster/profitserver) | VPN-VPS | **0.00** | 0 | 100 ₽ | 509 ms | Yes | Shaped |
+| 38 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | VPN-VPS | **0.00** | 0 | 570 ₽ | 412 ms | Yes | No FUP |
 
 ---
 
