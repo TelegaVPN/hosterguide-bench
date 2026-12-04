@@ -3,9 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>HosterGuide — Мини-зеркало рейтинга хостингов и bench.sh</title>
-  <meta name="description" content="Ежедневно обновляемое зеркало рейтинга VPS и хостингов HosterGuide: цены, пинг РФ, FUP и живые замеры bench.sh." />
+  <title>Аренда VPS и рейтинг хостингов 2026 — HosterGuide (зеркало и bench.sh)</title>
+  <meta name="description" content="Независимый рейтинг аренды VPS и хостингов 2026: цены от 100 ₽, VPN-VPS с доступом из РФ, без FUP, оплата СБП и криптой, живые тесты bench.sh." />
   <link rel="canonical" href="https://hosterguide.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="HosterGuide" />
+  <meta property="og:title" content="Аренда VPS и рейтинг хостингов 2026 — HosterGuide" />
+  <meta property="og:description" content="Сравнение VPS по ценам, пингу из РФ, FUP-политикам и реальным тестам bench.sh." />
+  <meta property="og:url" content="https://telegavpn.github.io/hosterguide-bench/" />
+  <meta property="og:image" content="https://hosterguide.com/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hosterguide.com/og-cover.png" />
   <style>
     :root {
       --bg: #0b0f19;
@@ -27,7 +35,7 @@
     }
     a { color: #60a5fa; text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 56px; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 24px 16px 56px; }
     .topbar {
       display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
       border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 24px;
@@ -44,6 +52,12 @@
     .btn-ghost {
       background: var(--surface); border: 1px solid var(--border); color: var(--text);
     }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--muted); font-size: 13px; cursor: pointer;
+    }
+    .pill.active { background: #1d4ed8; border-color: #3b82f6; color: #fff; font-weight: 600; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 24px; }
     .card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
@@ -55,12 +69,11 @@
       background: #070a12; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-top: 10px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #e2e8f0;
     }
-    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px 0 12px; }
-    input, select {
-      background: var(--surface); border: 1px solid var(--border); color: var(--text);
-      padding: 8px 12px; border-radius: 8px; font-size: 14px;
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0; }
+    input {
+      flex: 1 1 260px; background: var(--surface); border: 1px solid var(--border); color: var(--text);
+      padding: 9px 12px; border-radius: 8px; font-size: 14px;
     }
-    input { flex: 1 1 240px; }
     .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
     th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
@@ -68,7 +81,12 @@
     tr:last-child td { border-bottom: 0; }
     .ok { color: var(--ok); }
     .muted { color: var(--muted); }
+    h1 { font-size: 24px; margin: 0 0 8px; }
     h2 { margin: 28px 0 12px; font-size: 18px; }
+    .faq { display: grid; gap: 10px; }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; color: var(--text); }
+    .faq-item p { margin: 0; font-size: 14px; color: var(--muted); }
     footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
   </style>
 </head>
@@ -76,46 +94,52 @@
   <div class="wrap">
     <div class="topbar">
       <div>
-        <div class="brand">HosterGuide <span class="badge">GitHub Mirror</span></div>
-        <div class="muted" style="font-size:13px;margin-top:4px;">Независимый рейтинг VPS и хостингов • Обновлено 2026-12-04 13:12 UTC</div>
+        <div class="brand">HosterGuide <span class="badge">Аренда VPS 2026 • GitHub Mirror</span></div>
+        <div class="muted" style="font-size:13px;margin-top:4px;">Независимый рейтинг VPS и хостингов • Обновлено 2026-12-04 13:24 UTC</div>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <a class="btn" href="https://hosterguide.com/">Открыть основной сайт →</a>
-        <a class="btn btn-ghost" href="https://github.com/TelegaVPN/hosterguide-bench">Репозиторий GitHub</a>
+        <a class="btn" href="https://hosterguide.com/catalog">Полный каталог →</a>
+        <a class="btn btn-ghost" href="https://hosterguide.com/plans">Скринер тарифов</a>
+        <a class="btn btn-ghost" href="https://github.com/TelegaVPN/hosterguide-bench">GitHub &amp; README</a>
       </div>
     </div>
+
+    <h1>Аренда VPS и рейтинг хостингов 2026 по живым тестам</h1>
+    <p class="muted" style="margin:0 0 20px;">Сравнение виртуальных серверов (РФ, Европа, США) по реальной скорости NVMe, CPU Steal, пингу до России, FUP-политике и способам оплаты.</p>
 
     <div class="grid">
       <div class="card"><div class="kpi-label">Провайдеров в каталоге</div><div class="kpi-val">38</div></div>
-      <div class="card"><div class="kpi-label">VPN-ready провайдеров</div><div class="kpi-val">30</div></div>
-      <div class="card"><div class="kpi-label">Отзывов пользователей</div><div class="kpi-val">278</div></div>
-      <div class="card"><div class="kpi-label">Свежих тестов bench.sh</div><div class="kpi-val">38</div></div>
+      <div class="card"><div class="kpi-label">VPS для VPN из РФ</div><div class="kpi-val">30</div></div>
+      <div class="card"><div class="kpi-label">Бюджетных VPS до 300 ₽</div><div class="kpi-val">15</div></div>
+      <div class="card"><div class="kpi-label">Отзывов / тестов</div><div class="kpi-val">278 / 38</div></div>
     </div>
 
     <div class="card">
-      <div style="font-weight:600;font-size:15px;">Быстрая проверка VPS скриптом bench.sh</div>
-      <div class="muted" style="font-size:13px;margin-top:2px;">Замеры CPU/NVMe, пинга до РФ, 12+ GeoIP-баз и AI-разблокировки. Для офлайн-теста добавь <code>--no-upload</code>.</div>
+      <div style="font-weight:600;font-size:15px;">Проверить купленный VPS за 30 секунд (скрипт bench.sh)</div>
+      <div class="muted" style="font-size:13px;margin-top:2px;">Замерит CPU/NVMe, CPU Steal, пинги до РФ, 12+ GeoIP-баз и AI-разблокировку. Для локального теста добавьте <code>--no-upload</code>.</div>
       <div class="cmd-box">
         <code id="bench-cmd">bash &lt;(curl -fsSL https://hosterguide.com/bench.sh)</code>
         <button class="btn" type="button" id="copy-btn">Копировать</button>
       </div>
     </div>
 
-    <h2>Рейтинг провайдеров</h2>
+    <h2>Рейтинг VPS и хостингов</h2>
+    <div class="pills" id="filter-pills">
+      <button type="button" class="pill active" data-mode="all">Все (38)</button>
+      <button type="button" class="pill" data-mode="vpn">VPS для VPN (30)</button>
+      <button type="button" class="pill" data-mode="budget">До 300 ₽/мес (15)</button>
+      <button type="button" class="pill" data-mode="nofup">Без FUP</button>
+      <button type="button" class="pill" data-mode="web_hosting">Хостинги</button>
+      <button type="button" class="pill" data-mode="site_builder">Конструкторы</button>
+    </div>
     <div class="controls">
-      <input id="q" type="search" placeholder="Поиск по названию (Aeza, Timeweb, Beget...)" />
-      <select id="cat">
-        <option value="">Все категории</option>
-        <option value="vpn_vps">VPN-VPS</option>
-        <option value="web_hosting">Хостинги</option>
-        <option value="site_builder">Конструкторы</option>
-      </select>
+      <input id="q" type="search" placeholder="Поиск по провайдеру или стране (Aeza, Timeweb, DE, FI, NL...)" />
     </div>
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
-            <th>#</th><th>Провайдер</th><th>Категория</th><th>Рейтинг</th><th>Отзывы</th><th>Цена от</th><th>Пинг РФ</th><th>VPN</th><th>FUP</th>
+            <th>#</th><th>Провайдер</th><th>Категория</th><th>Рейтинг</th><th>Отзывы</th><th>Цена от</th><th>Пинг РФ</th><th>VPN</th><th>FUP</th><th>Локации</th>
           </tr>
         </thead>
         <tbody id="hosters-body"></tbody>
@@ -134,16 +158,33 @@
       </table>
     </div>
 
+    <h2>FAQ по аренде VPS</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>Какой VPS выбрать для VPN (VLESS Reality / AmneziaWG) из РФ?</h3>
+        <p>Смотрите вкладку «VPS для VPN» выше или подробный подбор на <a href="https://hosterguide.com/vpn-vps">hosterguide.com/vpn-vps</a> — там учтены пинг до РФ, ToS и поддержка оплаты СБП/крипто.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Как понять, что на сервере нет оверселла и урезания скорости (FUP)?</h3>
+        <p>Фильтруйте по кнопке «Без FUP» и проверяйте реальный сервер командой <code>bench.sh</code>: она покажет <code>CPU Steal %</code> и реальную скорость записи диска.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Где посмотреть конкретные тарифы и промокоды?</h3>
+        <p>Все тарифные планы собраны в <a href="https://hosterguide.com/plans">скринере тарифов</a>, а скидки и промокоды — в разделе <a href="https://hosterguide.com/deals">акций HosterGuide</a>.</p>
+      </div>
+    </div>
+
     <footer>
-      Это лёгкое статическое зеркало <a href="https://hosterguide.com/">hosterguide.com</a>. Данные обновляются автоматически раз в сутки через GitHub Actions.
+      Статическое зеркало <a href="https://hosterguide.com/">hosterguide.com</a>. Данные обновляются ежедневно через GitHub Actions.
     </footer>
   </div>
 
   <script>
-    const HOSTERS = [{"slug": "play2go", "name": "Play2Go", "category": "vpn_vps", "avg_rating": 4.43, "reviews_count": 0, "min_price_rub": 189, "rf_ping_ms": 310, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "aeza", "name": "Aeza", "category": "vpn_vps", "avg_rating": 4.2, "reviews_count": 24, "min_price_rub": 199, "rf_ping_ms": 721, "rf_accessible": true, "vpn_ready": true, "fup_policy": "none"}, {"slug": "sprinthost", "name": "Sprinthost", "category": "web_hosting", "avg_rating": 4.17, "reviews_count": 17, "min_price_rub": 99, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape"}, {"slug": "timeweb-cloud", "name": "Timeweb Cloud", "category": "web_hosting", "avg_rating": 4.15, "reviews_count": 26, "min_price_rub": 300, "rf_ping_ms": 821, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use"}, {"slug": "firstvds", "name": "FirstVDS", "category": "web_hosting", "avg_rating": 4.15, "reviews_count": 9, "min_price_rub": 729, "rf_ping_ms": 760, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "beget", "name": "Beget", "category": "web_hosting", "avg_rating": 4.1, "reviews_count": 26, "min_price_rub": 330, "rf_ping_ms": 739, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape"}, {"slug": "reg-ru", "name": "REG.RU", "category": "web_hosting", "avg_rating": 4.09, "reviews_count": 15, "min_price_rub": 513, "rf_ping_ms": 211, "rf_accessible": true, "vpn_ready": false, "fup_policy": "fair_use"}, {"slug": "fornex", "name": "Fornex", "category": "vpn_vps", "avg_rating": 4.06, "reviews_count": 18, "min_price_rub": 490, "rf_ping_ms": 139, "rf_accessible": true, "vpn_ready": true, "fup_policy": "unknown"}, {"slug": "procloud", "name": "ProCloud", "category": "web_hosting", "avg_rating": 4.05, "reviews_count": 0, "min_price_rub": 300, "rf_ping_ms": 789, "rf_accessible": true, "vpn_ready": true, "fup_policy": "channel_cap"}, {"slug": "justhost", "name": "JustHost", "category": "vpn_vps", "avg_rating": 4.04, "reviews_count": 15, "min_price_rub": 229, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use"}, {"slug": "selectel", "name": "Selectel", "category": "web_hosting", "avg_rating": 4.02, "reviews_count": 23, "min_price_rub": 281, "rf_ping_ms": 781, "rf_accessible": true, "vpn_ready": false, "fup_policy": "hard_cap"}, {"slug": "vdsina", "name": "VDSina", "category": "vpn_vps", "avg_rating": 4.01, "reviews_count": 7, "min_price_rub": 2400, "rf_ping_ms": 440, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap"}, {"slug": "pirs", "name": "Pirs.host", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 299, "rf_ping_ms": 478, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "infrawire", "name": "Infrawire", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 855, "rf_ping_ms": 404, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "doubleservers", "name": "DoubleServers", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 599, "rf_ping_ms": 215, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use"}, {"slug": "alfahost", "name": "AlfaHost", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 695, "rf_ping_ms": 505, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "4vps", "name": "4VPS", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 590, "rf_ping_ms": 350, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use"}, {"slug": "rawi", "name": "Rawi Host", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 523, "rf_ping_ms": 279, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "novahosting", "name": "NovaHosting", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 334, "rf_ping_ms": 826, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use"}, {"slug": "ruvds", "name": "RUVDS", "category": "vpn_vps", "avg_rating": 3.91, "reviews_count": 23, "min_price_rub": 149, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape"}, {"slug": "serverspace", "name": "Serverspace", "category": "vpn_vps", "avg_rating": 3.9, "reviews_count": 6, "min_price_rub": 630, "rf_ping_ms": 120, "rf_accessible": true, "vpn_ready": true, "fup_policy": "none"}, {"slug": "adminvps", "name": "AdminVPS", "category": "vpn_vps", "avg_rating": 3.87, "reviews_count": 24, "min_price_rub": 349, "rf_ping_ms": 559, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use"}, {"slug": "fastvps", "name": "FastVPS", "category": "vpn_vps", "avg_rating": 3.86, "reviews_count": 14, "min_price_rub": 490, "rf_ping_ms": 779, "rf_accessible": true, "vpn_ready": true, "fup_policy": "unknown"}, {"slug": "hostkey", "name": "HostKey", "category": "vpn_vps", "avg_rating": 3.86, "reviews_count": 10, "min_price_rub": 343, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "hard_cap"}, {"slug": "ishosting", "name": "ishosting", "category": "vpn_vps", "avg_rating": 3.84, "reviews_count": 14, "min_price_rub": 485, "rf_ping_ms": 669, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "hetzner", "name": "Hetzner Cloud", "category": "vpn_vps", "avg_rating": 3.84, "reviews_count": 7, "min_price_rub": 549, "rf_ping_ms": 466, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap"}, {"slug": "ps-kz", "name": "PS.kz", "category": "web_hosting", "avg_rating": 3.8, "reviews_count": 0, "min_price_rub": 715, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape"}, {"slug": "kamatera", "name": "Kamatera", "category": "web_hosting", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 380, "rf_ping_ms": 346, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap"}, {"slug": "hostvds", "name": "HostVDS", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 149, "rf_ping_ms": 449, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "h1cloud", "name": "H1Cloud", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 350, "rf_ping_ms": 469, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "xorek", "name": "XorekCloud (horek.cloud)", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 149, "rf_ping_ms": 666, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "profitserver", "name": "ProfitServer", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 100, "rf_ping_ms": 509, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}, {"slug": "turtleguard", "name": "TurtleGuard Cloud", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 570, "rf_ping_ms": 412, "rf_accessible": true, "vpn_ready": true, "fup_policy": "none"}, {"slug": "ux-cloud", "name": "UX.Cloud", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 180, "rf_ping_ms": 495, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap"}, {"slug": "cloudcore", "name": "CloudCore", "category": "web_hosting", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 59, "rf_ping_ms": 564, "rf_accessible": true, "vpn_ready": false, "fup_policy": "hard_cap"}, {"slug": "waicore", "name": "Waicore", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 600, "rf_ping_ms": 284, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap"}, {"slug": "senko", "name": "Senko Digital", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 258, "rf_ping_ms": 528, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap"}, {"slug": "soulful", "name": "Soulful Host", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 450, "rf_ping_ms": 268, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape"}];
+    const HOSTERS = [{"slug": "play2go", "name": "Play2Go", "category": "vpn_vps", "avg_rating": 4.43, "reviews_count": 0, "min_price_rub": 189, "rf_ping_ms": 310, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["DE", "FI", "SE", "NL", "PL"], "payment_methods": ["mir", "sbp", "visa_mc"]}, {"slug": "aeza", "name": "Aeza", "category": "vpn_vps", "avg_rating": 4.2, "reviews_count": 24, "min_price_rub": 199, "rf_ping_ms": 721, "rf_accessible": true, "vpn_ready": true, "fup_policy": "none", "locations": ["PL", "RU", "DE", "FR", "NL", "US", "AT", "SE", "GB", "FI", "SG", "HK"], "payment_methods": ["visa_mc", "mir", "sbp", "crypto", "usdt"]}, {"slug": "sprinthost", "name": "Sprinthost", "category": "web_hosting", "avg_rating": 4.17, "reviews_count": 17, "min_price_rub": 99, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape", "locations": ["RU", "DE", "NL", "US", "BY", "AM", "UZ"], "payment_methods": ["mir", "sbp", "visa_mc", "invoice"]}, {"slug": "timeweb-cloud", "name": "Timeweb Cloud", "category": "web_hosting", "avg_rating": 4.15, "reviews_count": 26, "min_price_rub": 300, "rf_ping_ms": 821, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use", "locations": ["RU", "KZ", "NL", "DE", "US"], "payment_methods": ["mir", "sbp", "visa_mc", "invoice"]}, {"slug": "firstvds", "name": "FirstVDS", "category": "web_hosting", "avg_rating": 4.15, "reviews_count": 9, "min_price_rub": 729, "rf_ping_ms": 760, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["RU", "NL", "KZ"], "payment_methods": ["sbp", "mir", "visa_mc", "invoice"]}, {"slug": "beget", "name": "Beget", "category": "web_hosting", "avg_rating": 4.1, "reviews_count": 26, "min_price_rub": 330, "rf_ping_ms": 739, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape", "locations": ["RU", "KZ"], "payment_methods": ["mir", "visa_mc", "invoice"]}, {"slug": "reg-ru", "name": "REG.RU", "category": "web_hosting", "avg_rating": 4.09, "reviews_count": 15, "min_price_rub": 513, "rf_ping_ms": 211, "rf_accessible": true, "vpn_ready": false, "fup_policy": "fair_use", "locations": ["RU"], "payment_methods": ["mir", "sbp", "visa_mc", "invoice"]}, {"slug": "fornex", "name": "Fornex", "category": "vpn_vps", "avg_rating": 4.06, "reviews_count": 18, "min_price_rub": 490, "rf_ping_ms": 139, "rf_accessible": true, "vpn_ready": true, "fup_policy": "unknown", "locations": ["DE", "NL", "CH", "ES", "US"], "payment_methods": ["card_rf", "card_intl", "crypto"]}, {"slug": "procloud", "name": "ProCloud", "category": "web_hosting", "avg_rating": 4.05, "reviews_count": 0, "min_price_rub": 300, "rf_ping_ms": 789, "rf_accessible": true, "vpn_ready": true, "fup_policy": "channel_cap", "locations": ["RU", "PL", "US", "PH"], "payment_methods": ["mir", "visa_mc", "invoice"]}, {"slug": "justhost", "name": "JustHost", "category": "vpn_vps", "avg_rating": 4.04, "reviews_count": 15, "min_price_rub": 229, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use", "locations": ["RU", "NL", "DE", "FI", "GB", "FR", "PL", "CZ", "CH", "US", "SG", "HK", "JP", "AE"], "payment_methods": ["mir", "visa_mc", "invoice"]}, {"slug": "selectel", "name": "Selectel", "category": "web_hosting", "avg_rating": 4.02, "reviews_count": 23, "min_price_rub": 281, "rf_ping_ms": 781, "rf_accessible": true, "vpn_ready": false, "fup_policy": "hard_cap", "locations": ["RU", "KZ", "UZ", "KE"], "payment_methods": ["mir", "visa_mc", "invoice"]}, {"slug": "vdsina", "name": "VDSina", "category": "vpn_vps", "avg_rating": 4.01, "reviews_count": 7, "min_price_rub": 2400, "rf_ping_ms": 440, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap", "locations": ["RU", "NL"], "payment_methods": ["visa_mc", "crypto", "usdt", "invoice"]}, {"slug": "pirs", "name": "Pirs.host", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 299, "rf_ping_ms": 478, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["FR", "DE", "NL", "PL"], "payment_methods": ["sbp", "crypto", "usdt", "visa_mc"]}, {"slug": "infrawire", "name": "Infrawire", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 855, "rf_ping_ms": 404, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["FR", "DE", "NL", "GB", "TR", "US", "CA", "HK", "SG"], "payment_methods": ["sbp", "mir", "visa_mc", "crypto", "usdt", "paypal"]}, {"slug": "doubleservers", "name": "DoubleServers", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 599, "rf_ping_ms": 215, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use", "locations": ["PL", "FR", "US", "SG", "DE", "GB"], "payment_methods": ["sbp", "mir", "visa_mc", "crypto", "usdt"]}, {"slug": "alfahost", "name": "AlfaHost", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 695, "rf_ping_ms": 505, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["NL", "EE"], "payment_methods": ["crypto", "usdt", "visa_mc"]}, {"slug": "4vps", "name": "4VPS", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 590, "rf_ping_ms": 350, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use", "locations": ["RU", "NL", "DE", "FI", "FR", "GB", "ES", "IT", "AT", "CH", "PL", "LV", "LT", "EE", "SE", "TR", "US", "CA", "HK", "JP", "AE", "AM"], "payment_methods": ["mir", "sbp", "visa_mc"]}, {"slug": "rawi", "name": "Rawi Host", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 523, "rf_ping_ms": 279, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["PL", "NL"], "payment_methods": ["mir", "sbp", "visa_mc", "crypto"]}, {"slug": "novahosting", "name": "NovaHosting", "category": "vpn_vps", "avg_rating": 3.96, "reviews_count": 0, "min_price_rub": 334, "rf_ping_ms": 826, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use", "locations": ["RU"], "payment_methods": ["mir", "visa_mc"]}, {"slug": "ruvds", "name": "RUVDS", "category": "vpn_vps", "avg_rating": 3.91, "reviews_count": 23, "min_price_rub": 149, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape", "locations": ["RU", "KZ", "BY", "AM", "CH", "DE", "GB", "NL", "TR"], "payment_methods": ["mir", "sbp", "visa_mc", "invoice"]}, {"slug": "serverspace", "name": "Serverspace", "category": "vpn_vps", "avg_rating": 3.9, "reviews_count": 6, "min_price_rub": 630, "rf_ping_ms": 120, "rf_accessible": true, "vpn_ready": true, "fup_policy": "none", "locations": ["RU", "US", "CA", "BR", "BY", "KZ", "UZ", "AE"], "payment_methods": ["mir", "sbp", "visa_mc", "crypto", "invoice"]}, {"slug": "adminvps", "name": "AdminVPS", "category": "vpn_vps", "avg_rating": 3.87, "reviews_count": 24, "min_price_rub": 349, "rf_ping_ms": 559, "rf_accessible": true, "vpn_ready": true, "fup_policy": "fair_use", "locations": ["RU", "NL", "DE", "FI", "PL", "GB", "FR", "ES", "IT", "CH", "KZ", "BY"], "payment_methods": ["mir", "sbp", "visa_mc", "invoice"]}, {"slug": "fastvps", "name": "FastVPS", "category": "vpn_vps", "avg_rating": 3.86, "reviews_count": 14, "min_price_rub": 490, "rf_ping_ms": 779, "rf_accessible": true, "vpn_ready": true, "fup_policy": "unknown", "locations": ["DE", "FI", "EE", "NL", "RU"], "payment_methods": ["card_rf", "card_intl", "invoice_rf"]}, {"slug": "hostkey", "name": "HostKey", "category": "vpn_vps", "avg_rating": 3.86, "reviews_count": 10, "min_price_rub": 343, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "hard_cap", "locations": ["RU", "NL", "DE", "FI", "IS", "TR", "US"], "payment_methods": ["mir", "visa_mc", "invoice"]}, {"slug": "ishosting", "name": "ishosting", "category": "vpn_vps", "avg_rating": 3.84, "reviews_count": 14, "min_price_rub": 485, "rf_ping_ms": 669, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["NL", "DE", "FI", "GB", "FR", "PL", "US", "CA", "SG", "JP", "HK", "TR", "KZ"], "payment_methods": ["crypto", "usdt", "visa_mc"]}, {"slug": "hetzner", "name": "Hetzner Cloud", "category": "vpn_vps", "avg_rating": 3.84, "reviews_count": 7, "min_price_rub": 549, "rf_ping_ms": 466, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap", "locations": ["DE", "FI", "US", "SG"], "payment_methods": ["visa_mc", "paypal"]}, {"slug": "ps-kz", "name": "PS.kz", "category": "web_hosting", "avg_rating": 3.8, "reviews_count": 0, "min_price_rub": 715, "rf_ping_ms": 999, "rf_accessible": true, "vpn_ready": false, "fup_policy": "soft_shape", "locations": ["KZ", "UZ"], "payment_methods": ["visa_mc", "invoice"]}, {"slug": "kamatera", "name": "Kamatera", "category": "web_hosting", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 380, "rf_ping_ms": 346, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap", "locations": ["US", "CA", "NL", "DE", "GB", "ES", "IT", "SE", "RO", "HK", "JP", "SG", "AU", "IL"], "payment_methods": ["visa_mc", "paypal"]}, {"slug": "hostvds", "name": "HostVDS", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 149, "rf_ping_ms": 449, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["LV", "FI", "NL", "FR", "US", "HK"], "payment_methods": ["mir", "crypto", "usdt", "visa_mc"]}, {"slug": "h1cloud", "name": "H1Cloud", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 350, "rf_ping_ms": 469, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["DE", "NL", "PL", "FI", "SE", "RU", "TR", "US", "LT", "EE", "CH", "IL", "GE"], "payment_methods": ["sbp", "mir", "crypto", "usdt"]}, {"slug": "xorek", "name": "XorekCloud (horek.cloud)", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 149, "rf_ping_ms": 666, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["RU", "DE", "NL", "FI"], "payment_methods": ["mir", "sbp", "visa_mc", "paypal", "invoice"]}, {"slug": "profitserver", "name": "ProfitServer", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 100, "rf_ping_ms": 509, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["RU", "NL", "DE", "GB", "CZ", "PL", "ES", "US", "BG", "CH", "LV", "RO", "GR", "IT", "HK", "SG"], "payment_methods": ["sbp", "mir", "visa_mc", "invoice"]}, {"slug": "turtleguard", "name": "TurtleGuard Cloud", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 570, "rf_ping_ms": 412, "rf_accessible": true, "vpn_ready": true, "fup_policy": "none", "locations": ["RU", "DE", "NL", "FI", "SE"], "payment_methods": ["card_intl", "crypto"]}, {"slug": "ux-cloud", "name": "UX.Cloud", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 180, "rf_ping_ms": 495, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap", "locations": ["DE", "NL", "RU"], "payment_methods": ["mir", "sbp", "card_rf", "crypto"]}, {"slug": "cloudcore", "name": "CloudCore", "category": "web_hosting", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 59, "rf_ping_ms": 564, "rf_accessible": true, "vpn_ready": false, "fup_policy": "hard_cap", "locations": ["RU"], "payment_methods": ["mir", "sbp", "crypto", "invoice"]}, {"slug": "waicore", "name": "Waicore", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 600, "rf_ping_ms": 284, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap", "locations": ["DE", "FI", "PL"], "payment_methods": ["visa_mc", "crypto", "invoice"]}, {"slug": "senko", "name": "Senko Digital", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 258, "rf_ping_ms": 528, "rf_accessible": true, "vpn_ready": true, "fup_policy": "hard_cap", "locations": ["DE", "FI", "NL"], "payment_methods": ["crypto", "usdt", "visa_mc", "paypal"]}, {"slug": "soulful", "name": "Soulful Host", "category": "vpn_vps", "avg_rating": 0.0, "reviews_count": 0, "min_price_rub": 450, "rf_ping_ms": 268, "rf_accessible": true, "vpn_ready": true, "fup_policy": "soft_shape", "locations": ["DE", "PL", "NL"], "payment_methods": ["visa_mc", "crypto"]}];
     const BENCHES = [{"short_id": "2ef4a0c527", "hoster_name": "PS.kz", "location": "Kazakhstan, Astana", "computed_score": 74.1, "rf_ping_ms": 63, "disk_read_mbs": 719, "created_at": "2026-12-04"}, {"short_id": "2a949dc83c", "hoster_name": "Aeza", "location": "Russia/Moscow", "computed_score": 81.1, "rf_ping_ms": 1, "disk_read_mbs": 540, "created_at": "2026-12-04"}, {"short_id": "33e9408787", "hoster_name": "Selectel", "location": "Russia", "computed_score": 76.1, "rf_ping_ms": 1, "disk_read_mbs": 321, "created_at": "2026-12-04"}, {"short_id": "6c66b5c688", "hoster_name": "Rawi Host", "location": "Poland", "computed_score": 85.2, "rf_ping_ms": 62, "disk_read_mbs": 2764, "created_at": "2026-12-04"}, {"short_id": "2fbd2c5584", "hoster_name": "Aeza", "location": "USA", "computed_score": 74.5, "rf_ping_ms": 124, "disk_read_mbs": 228, "created_at": "2026-12-03"}, {"short_id": "2ee5c2affc", "hoster_name": "NovaHosting", "location": "Russia/Novosibirsk", "computed_score": 79.7, "rf_ping_ms": 42, "disk_read_mbs": 404, "created_at": "2026-12-03"}, {"short_id": "fbf53782b9", "hoster_name": "Infrawire", "location": "USA", "computed_score": 75.4, "rf_ping_ms": 105, "disk_read_mbs": 2867, "created_at": "2026-12-03"}, {"short_id": "164744b13b", "hoster_name": "Infrawire", "location": "Turkey", "computed_score": 82.4, "rf_ping_ms": 68, "disk_read_mbs": 2457, "created_at": "2026-12-03"}, {"short_id": "66e2ac4e74", "hoster_name": "ProCloud", "location": "USA", "computed_score": 70.8, "rf_ping_ms": 179, "disk_read_mbs": 2150, "created_at": "2026-12-03"}, {"short_id": "991d2d1ba3", "hoster_name": "ProCloud", "location": "Russia", "computed_score": 70.8, "rf_ping_ms": 2, "disk_read_mbs": 584, "created_at": "2026-12-03"}, {"short_id": "9d28fc4759", "hoster_name": "DoubleServers", "location": "Poland, Warsaw", "computed_score": 80.5, "rf_ping_ms": 39, "disk_read_mbs": 215, "created_at": "2026-12-03"}, {"short_id": "445fd9ed5d", "hoster_name": "ProCloud", "location": "Russia, Novosibirsk", "computed_score": 81.1, "rf_ping_ms": 42, "disk_read_mbs": 422, "created_at": "2026-12-03"}, {"short_id": "580075d934", "hoster_name": "4VPS", "location": "Russia, Kemerovo", "computed_score": 81.5, "rf_ping_ms": 52, "disk_read_mbs": 2764, "created_at": "2026-12-03"}, {"short_id": "ceb7a41a19", "hoster_name": "Play2Go", "location": "Sweden", "computed_score": 91.3, "rf_ping_ms": 24, "disk_read_mbs": 525, "created_at": "2026-12-03"}, {"short_id": "3c8b53f336", "hoster_name": "AlfaHost", "location": "Estonia", "computed_score": 90.3, "rf_ping_ms": 19, "disk_read_mbs": 890, "created_at": "2026-12-03"}, {"short_id": "1084a5ec04", "hoster_name": "Pirs.host", "location": "Poland", "computed_score": 71.7, "rf_ping_ms": 333, "disk_read_mbs": 1536, "created_at": "2026-12-03"}, {"short_id": "d3ab1c9517", "hoster_name": "4VPS", "location": "Albania", "computed_score": 79.4, "rf_ping_ms": 75, "disk_read_mbs": 596, "created_at": "2026-12-03"}, {"short_id": "a1f3d7e2a4", "hoster_name": "4VPS", "location": "Switzerland", "computed_score": 87.4, "rf_ping_ms": 35, "disk_read_mbs": 1331, "created_at": "2026-12-03"}, {"short_id": "644307020b", "hoster_name": "Play2Go", "location": "Netherlands", "computed_score": 85.1, "rf_ping_ms": 45, "disk_read_mbs": 278, "created_at": "2026-12-03"}, {"short_id": "c36a1df6e1", "hoster_name": "Infrawire", "location": "USA", "computed_score": 75.4, "rf_ping_ms": 106, "disk_read_mbs": 2252, "created_at": "2026-12-03"}];
     const CAT = { vpn_vps: 'VPN-VPS', web_hosting: 'Хостинг', site_builder: 'Конструктор' };
     const FUP = { none: 'Без FUP', soft_shape: 'Шейп', hard_cap: 'Квота ТБ', channel_cap: 'Лимит канала', fair_use: 'Fair Use', unknown: 'Н/Д' };
+    let activeMode = 'all';
 
     function esc(s) {
       const d = document.createElement('div');
@@ -153,12 +194,21 @@
 
     function renderHosters() {
       const q = document.getElementById('q').value.trim().toLowerCase();
-      const cat = document.getElementById('cat').value;
-      const rows = HOSTERS.filter((h) => {
-        if (cat && h.category !== cat) return false;
-        if (q && !h.name.toLowerCase().includes(q) && !h.slug.toLowerCase().includes(q)) return false;
+      let rows = HOSTERS.filter((h) => {
+        if (activeMode === 'vpn' && !(h.vpn_ready && h.rf_accessible)) return false;
+        if (activeMode === 'budget' && !((h.category === 'vpn_vps' || h.category === 'web_hosting') && h.min_price_rub != null && h.min_price_rub <= 300)) return false;
+        if (activeMode === 'nofup' && !((h.category === 'vpn_vps' || h.category === 'web_hosting') && h.fup_policy === 'none')) return false;
+        if (activeMode === 'web_hosting' && h.category !== 'web_hosting') return false;
+        if (activeMode === 'site_builder' && h.category !== 'site_builder') return false;
+        if (q) {
+          const hay = (h.name + ' ' + h.slug + ' ' + (h.locations || []).join(' ')).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
         return true;
       });
+      if (activeMode === 'budget') {
+        rows = [...rows].sort((a, b) => (a.min_price_rub - b.min_price_rub) || (b.avg_rating - a.avg_rating));
+      }
       document.getElementById('hosters-body').innerHTML = rows.map((h, i) => `
         <tr>
           <td class="muted">${i + 1}</td>
@@ -170,6 +220,7 @@
           <td>${h.rf_ping_ms != null ? h.rf_ping_ms + ' мс' : '—'}</td>
           <td class="${h.vpn_ready ? 'ok' : 'muted'}">${h.vpn_ready ? 'Да' : 'Нет'}</td>
           <td>${esc(FUP[h.fup_policy] || 'Н/Д')}</td>
+          <td class="muted">${esc((h.locations || []).slice(0, 4).join(', '))}</td>
         </tr>`).join('');
     }
 
@@ -187,7 +238,14 @@
     }
 
     document.getElementById('q').addEventListener('input', renderHosters);
-    document.getElementById('cat').addEventListener('change', renderHosters);
+    document.querySelectorAll('#filter-pills .pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#filter-pills .pill').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        activeMode = btn.dataset.mode || 'all';
+        renderHosters();
+      });
+    });
     document.getElementById('copy-btn').addEventListener('click', async () => {
       const btn = document.getElementById('copy-btn');
       try {
