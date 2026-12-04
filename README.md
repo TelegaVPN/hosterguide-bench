@@ -1,6 +1,6 @@
 # HosterGuide Bench & Live Rating
 
-[![Сайт HosterGuide](https://img.shields.io/badge/HosterGuide-38_провайдеров-3B82F6)](https://hosterguide.com/) [![Мини-зеркало](https://img.shields.io/badge/GitHub_Pages-Зеркало-10B981)](https://telegavpn.github.io/hosterguide-bench/) [![Отчёты bench.sh](https://img.shields.io/badge/Тесты_bench.sh-38+-6366F1)](https://hosterguide.com/benchmarks) [![Обновлено](https://img.shields.io/badge/UTC-2026-12-04_13:11_UTC-334155)](#ежедневный-рейтинг-провайдеров)
+[![Сайт HosterGuide](https://img.shields.io/badge/HosterGuide-38_провайдеров-3B82F6)](https://hosterguide.com/) [![Мини-зеркало](https://img.shields.io/badge/GitHub_Pages-Зеркало-10B981)](https://telegavpn.github.io/hosterguide-bench/) [![Отчёты bench.sh](https://img.shields.io/badge/Тесты_bench.sh-38+-6366F1)](https://hosterguide.com/benchmarks) [![Обновлено](https://img.shields.io/badge/UTC-2026-12-04_13:12_UTC-334155)](#ежедневный-рейтинг-провайдеров)
 
 Открытый скрипт диагностики VPS (`bench.sh`) и ежедневно обновляемый рейтинг хостингов, VPS для VPN и конструкторов с реальными замерами YABS/NVMe, проверкой связности из РФ и FUP-ограничений от **[HosterGuide](https://hosterguide.com/)**.
 
@@ -9,7 +9,7 @@
 - **Активных провайдеров:** `38` (доступны из РФ: `38`, VPN-ready: `30`)
 - **Суммарно отзывов в базе:** `278`
 - **Последних публичных отчётов `bench.sh` в ленте:** `38`
-- **Обновлено (UTC):** `2026-12-04 13:11 UTC`
+- **Обновлено (UTC):** `2026-12-04 13:12 UTC`
 
 ---
 
