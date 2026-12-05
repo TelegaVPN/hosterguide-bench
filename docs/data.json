@@ -1,9 +1,140 @@
 {
-  "updated_utc": "2026-12-04 13:31 UTC",
+  "updated_utc": "2026-12-05 15:29 UTC",
   "source": "https://hosterguide.com",
-  "total_hosters": 38,
-  "benchmarks_sample_count": 38,
+  "total_hosters": 51,
+  "benchmarks_sample_count": 44,
   "hosters": [
+    {
+      "id": "50e05885-889e-4552-b5fb-9dba198e4e8a",
+      "slug": "procloud",
+      "name": "ProCloud",
+      "category": "web_hosting",
+      "subcategories": [
+        "cloud",
+        "vps",
+        "high_cpu",
+        "gpu",
+        "s3",
+        "1c"
+      ],
+      "logo_url": null,
+      "website_url": "https://procloud.ru",
+      "affiliate_url": "https://procloud.ru?referral_id=277352",
+      "promo_code": null,
+      "promo_text": "7 дней бесплатно после привязки карты и верификации номера (кредитный лимит 500 ₽)",
+      "ip_change_policy": "paid",
+      "hourly_billing": true,
+      "trial_days": 7,
+      "ipv4_included": true,
+      "summary_ru": "Корпоративный облачный провайдер в ТрастИнфо Tier III (РФ, США, Польша, Казахстан). Безлимитный канал от 1 Гбит/с, чистые IP, почасовые тарифы.",
+      "summary_en": null,
+      "verdict_ru": "Высочайшая стабильность и чистые IP для панелей, биллингов и корпоративных сервисов; не рекомендуется под публичные прокси/VPN (поддержка не специализируется на прокси).",
+      "founded_year": 2020,
+      "min_price_rub": 300,
+      "min_price_usd": 3.15,
+      "locations": [
+        "RU",
+        "PL",
+        "US",
+        "PH"
+      ],
+      "payment_methods": [
+        "mir",
+        "visa_mc",
+        "invoice"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "ipv6": true,
+        "no_kyc": false,
+        "nvme": true,
+        "port_gbps": 1,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 13,
+          "open_pct": 99.9,
+          "trend7": 2.5,
+          "updated_at": "2026-12-05T14:28:08.868962390+00:00",
+          "url": "https://atlas.redline.ac/h/procloud/"
+        },
+        "ripe_networks": {
+          "asns": [
+            34959,
+            212082
+          ],
+          "holder": "PROCLOUD KVIKTEL LLC",
+          "ipv4_prefixes_count": 7,
+          "ipv6_prefixes_count": 1,
+          "sample_prefixes": [
+            "194.55.234.0/23",
+            "185.147.26.0/23",
+            "5.59.204.0/22",
+            "194.55.244.0/23",
+            "45.139.24.0/22",
+            "185.231.66.0/24",
+            "82.215.85.0/24"
+          ],
+          "updated_at": "2026-12-05T14:28:58.835124754+00:00"
+        },
+        "stock_checked_at": "2026-12-05T03:31:01.042932+00:00",
+        "stock_status": "available",
+        "vless_ready": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 726,
+      "rf_checked_at": "2026-12-05T03:31:01.042932Z",
+      "uptime_pct": 99.94,
+      "avg_rating": 5.0,
+      "reviews_count": 4,
+      "score_total": 81.7,
+      "score_breakdown": {
+        "community_reviews": 85.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "web_hosting",
+        "rating_5": 4.08,
+        "reviews_used": 1,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 81.7,
+        "value_convenience": 90.0
+      },
+      "pros_summary": [
+        "ЦОД ТрастИнфо Tier III, высокая стабильность",
+        "Чистые IP (корпоративный сегмент)",
+        "7 дней бесплатно + кредитный лимит 500 ₽",
+        "Есть зеркала с оплатой в KZT и USD"
+      ],
+      "cons_summary": [
+        "Не ориентирован на прокси/VPN-трафик",
+        "Требуется привязка карты и верификация номера"
+      ],
+      "faq": [
+        {
+          "a": "Да, облачные серверы тарифицируются гибко по фактически потреблённым ресурсам.",
+          "q": "Есть ли у ProCloud почасовая тарификация?"
+        }
+      ],
+      "fup_policy": "channel_cap",
+      "fup_details_ru": "Квоты ТБ нет, действует «Выделенный порог средней скорости» (по часам, max(вход, исход)): в Москве и Варшаве — 1000 Мбит/с бесплатно, в Маниле — 50 Мбит/с. Превышение тарифицируется по 0.04 ₽ за Мбит/с·час (в панели можно ограничить скорость). Порт 25 закрыт.",
+      "tos_notes": {
+        "kyc_note": "Для физлиц обязательна привязка банковской карты в биллинге (для автосписания по кредитному лимиту), для юрлиц — договор",
+        "kyc_required": true,
+        "refund_policy": "Постоплата раз в сутки по почасовому биллингу (списание идёт и за остановленные ВМ в статусе SHUTOFF)",
+        "tos_url": "https://procloud.ru/legal/",
+        "trial_note": "Кредитный лимит 500 ₽ после привязки карты и верификации номера (7 дней до первого списания)",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "В открытых документах и доках прямого запрета VPN нет (корпоративный провайдер, не заточенный под прокси-нагрузку)"
+      },
+      "featured_rank": 85,
+      "benchmarks_count": 3,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:58.835198Z"
+    },
     {
       "id": "3638de62-d4d5-4dd5-b916-232ac1946a6f",
       "slug": "play2go",
@@ -51,10 +182,10 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 246,
-          "open_pct": 88.6,
-          "trend7": 0.0,
-          "updated_at": "2026-12-04T12:35:48.679444882+00:00",
+          "measured": 249,
+          "open_pct": 90.1,
+          "trend7": 2.0,
+          "updated_at": "2026-12-05T14:28:08.869933943+00:00",
           "url": "https://atlas.redline.ac/h/play2go/"
         },
         "ripe_networks": {
@@ -66,23 +197,25 @@
           "ipv4_prefixes_count": 244,
           "ipv6_prefixes_count": 7,
           "sample_prefixes": [
-            "2.26.51.0/24",
-            "31.77.131.0/24",
+            "31.76.81.0/24",
+            "87.121.105.0/24",
+            "2.26.228.0/24",
             "89.144.16.0/24",
-            "2.27.42.0/24",
-            "94.156.114.0/24",
-            "2.27.22.0/24",
-            "141.98.7.0/24",
-            "31.13.208.0/24"
+            "2.26.99.0/24",
+            "2.26.103.0/24",
+            "31.77.148.0/24",
+            "2.26.0.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.128252030+00:00"
+          "updated_at": "2026-12-05T14:28:58.838092796+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:30:58.461284+00:00",
+        "stock_status": "out_of_stock",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 310,
-      "rf_checked_at": "2026-12-04T02:03:02.546568Z",
+      "rf_ping_ms": 278,
+      "rf_checked_at": "2026-12-05T03:30:58.461284Z",
       "uptime_pct": 99.85,
       "avg_rating": 4.43,
       "reviews_count": 0,
@@ -130,7 +263,7 @@
       "featured_rank": 90,
       "benchmarks_count": 5,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:09.128325Z"
+      "updated_at": "2026-12-05T14:28:58.839120Z"
     },
     {
       "id": "f41c034b-433b-4feb-80f8-ce41052ffcb7",
@@ -190,10 +323,10 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 337,
-          "open_pct": 87.5,
-          "trend7": 0.6,
-          "updated_at": "2026-12-04T12:35:48.680337455+00:00",
+          "measured": 339,
+          "open_pct": 88.1,
+          "trend7": 0.0,
+          "updated_at": "2026-12-05T14:28:08.874895357+00:00",
           "url": "https://atlas.redline.ac/h/aeza/"
         },
         "ripe_networks": {
@@ -208,23 +341,25 @@
           "ipv4_prefixes_count": 325,
           "ipv6_prefixes_count": 43,
           "sample_prefixes": [
-            "213.165.33.0/24",
-            "95.163.152.0/24",
-            "213.165.39.0/24",
-            "193.233.137.0/24",
-            "178.236.248.0/24",
+            "94.228.165.0/24",
+            "138.124.91.0/24",
+            "193.32.8.0/24",
+            "89.208.96.0/24",
+            "62.60.149.0/24",
             "77.221.158.0/23",
-            "85.192.40.0/23",
-            "77.221.159.0/24"
+            "62.60.148.0/24",
+            "138.124.117.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.125803766+00:00"
+          "updated_at": "2026-12-05T14:28:58.831047017+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:30:53.924384+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 721,
-      "rf_checked_at": "2026-12-04T02:02:58.071983Z",
+      "rf_ping_ms": 716,
+      "rf_checked_at": "2026-12-05T03:30:53.924384Z",
       "uptime_pct": 99.85,
       "avg_rating": 4.2,
       "reviews_count": 24,
@@ -273,7 +408,7 @@
       "featured_rank": 100,
       "benchmarks_count": 13,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:18.728251Z"
+      "updated_at": "2026-12-05T14:29:08.886338Z"
     },
     {
       "id": "a6b6308f-2d8e-45d9-a7da-ad5a4ea8afeb",
@@ -325,12 +460,14 @@
         "free_ssl": true,
         "no_kyc": false,
         "nvme": true,
+        "stock_checked_at": "2026-12-05T03:32:16.64529+00:00",
+        "stock_status": "available",
         "trial_days": 30
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-04T02:03:12.076921Z",
+      "rf_checked_at": "2026-12-05T03:32:16.645290Z",
       "uptime_pct": 99.95,
       "avg_rating": 4.17,
       "reviews_count": 17,
@@ -378,7 +515,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:26.365078Z"
+      "updated_at": "2026-12-05T14:29:16.911919Z"
     },
     {
       "id": "1ea56a85-76cf-4470-a64e-19c423d10273",
@@ -435,10 +572,10 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 927,
-          "open_pct": 99.7,
-          "trend7": -0.1,
-          "updated_at": "2026-12-04T12:35:48.658222458+00:00",
+          "measured": 940,
+          "open_pct": 99.9,
+          "trend7": 0.2,
+          "updated_at": "2026-12-05T14:28:08.848248057+00:00",
           "url": "https://atlas.redline.ac/h/timeweb/"
         },
         "ripe_networks": {
@@ -450,23 +587,25 @@
           "ipv4_prefixes_count": 994,
           "ipv6_prefixes_count": 39,
           "sample_prefixes": [
-            "85.193.87.0/24",
-            "194.87.215.0/24",
-            "72.56.34.0/24",
-            "72.56.37.0/24",
-            "94.228.115.0/24",
-            "72.56.240.0/24",
-            "195.80.50.0/24",
-            "72.56.5.0/24"
+            "217.199.252.0/24",
+            "72.56.7.0/24",
+            "217.18.62.0/24",
+            "72.56.242.0/24",
+            "93.183.80.0/24",
+            "72.56.13.0/24",
+            "194.135.36.0/24",
+            "185.233.187.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.123137099+00:00"
+          "updated_at": "2026-12-05T14:28:58.821983230+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:32:19.153133+00:00",
+        "stock_status": "available",
         "trial_days": 0
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 821,
-      "rf_checked_at": "2026-12-04T02:03:14.622163Z",
+      "rf_ping_ms": 784,
+      "rf_checked_at": "2026-12-05T03:32:19.153133Z",
       "uptime_pct": 99.94,
       "avg_rating": 4.15,
       "reviews_count": 26,
@@ -514,7 +653,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:19.962377Z"
+      "updated_at": "2026-12-05T14:29:10.211341Z"
     },
     {
       "id": "6d6be1b6-f9fc-4c20-87b6-829937ee8206",
@@ -562,17 +701,19 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 227,
-          "open_pct": 98.5,
-          "trend7": -0.4,
-          "updated_at": "2026-12-04T12:35:48.674491567+00:00",
+          "measured": 229,
+          "open_pct": 97.0,
+          "trend7": -1.7,
+          "updated_at": "2026-12-05T14:28:08.865284592+00:00",
           "url": "https://atlas.redline.ac/h/firstvds/"
-        }
+        },
+        "stock_checked_at": "2026-12-05T03:32:21.534828+00:00",
+        "stock_status": "out_of_stock"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 760,
-      "rf_checked_at": "2026-12-04T02:03:17.087454Z",
+      "rf_ping_ms": 681,
+      "rf_checked_at": "2026-12-05T03:32:21.534828Z",
       "uptime_pct": 99.95,
       "avg_rating": 4.15,
       "reviews_count": 9,
@@ -620,7 +761,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:14.009579Z"
+      "updated_at": "2026-12-05T14:29:03.995476Z"
     },
     {
       "id": "dc6577b5-3bce-439a-830c-56b455681534",
@@ -672,10 +813,10 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 441,
-          "open_pct": 98.3,
-          "trend7": 4.3,
-          "updated_at": "2026-12-04T12:35:48.661927546+00:00",
+          "measured": 444,
+          "open_pct": 99.5,
+          "trend7": 1.3,
+          "updated_at": "2026-12-05T14:28:08.855394476+00:00",
           "url": "https://atlas.redline.ac/h/beget/"
         },
         "ripe_networks": {
@@ -686,23 +827,25 @@
           "ipv4_prefixes_count": 532,
           "ipv6_prefixes_count": 5,
           "sample_prefixes": [
-            "193.176.78.0/24",
-            "93.189.228.0/22",
-            "109.172.47.0/24",
-            "93.189.231.0/24",
-            "193.168.48.0/23",
-            "5.35.83.0/24",
-            "81.200.117.0/24",
-            "45.67.56.0/22"
+            "109.172.37.0/24",
+            "83.222.24.0/22",
+            "5.35.93.0/24",
+            "155.212.189.0/24",
+            "155.212.219.0/24",
+            "193.200.72.0/24",
+            "45.12.74.0/24",
+            "31.128.42.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.120168288+00:00"
+          "updated_at": "2026-12-05T14:28:58.824107029+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:31:48.32817+00:00",
+        "stock_status": "available",
         "trial_days": 30
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 739,
-      "rf_checked_at": "2026-12-04T02:03:19.532328Z",
+      "rf_ping_ms": 773,
+      "rf_checked_at": "2026-12-05T03:31:48.328170Z",
       "uptime_pct": 99.96,
       "avg_rating": 4.1,
       "reviews_count": 26,
@@ -752,9 +895,9 @@
         "vpn_policy": "Прямой запрет на организацию массовых VPN и прокси-сервисов в правилах облака (санкция — шейп до 10 Мбит/с или отказ в обслуживании)"
       },
       "featured_rank": 0,
-      "benchmarks_count": 0,
+      "benchmarks_count": 2,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:20.760931Z"
+      "updated_at": "2026-12-05T14:29:11.182355Z"
     },
     {
       "id": "43c0442a-a60f-428b-9c02-ec3aecf36f92",
@@ -803,19 +946,21 @@
         "no_kyc": false,
         "nvme": true,
         "red_atlas": {
-          "blocked": 0,
+          "blocked": 9,
           "has_cut": false,
-          "measured": 447,
-          "open_pct": 97.0,
-          "trend7": -1.2,
-          "updated_at": "2026-12-04T12:35:48.675380253+00:00",
+          "measured": 458,
+          "open_pct": 96.5,
+          "trend7": -1.9,
+          "updated_at": "2026-12-05T14:28:08.862097825+00:00",
           "url": "https://atlas.redline.ac/h/regru/"
-        }
+        },
+        "stock_checked_at": "2026-12-05T03:32:25.121251+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 211,
-      "rf_checked_at": "2026-12-04T02:03:23.369852Z",
+      "rf_ping_ms": 235,
+      "rf_checked_at": "2026-12-05T03:32:25.121251Z",
       "uptime_pct": 99.93,
       "avg_rating": 4.09,
       "reviews_count": 15,
@@ -863,7 +1008,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:12.102809Z"
+      "updated_at": "2026-12-05T14:29:02.062283Z"
     },
     {
       "id": "75d766fd-604d-4984-8810-4443f78f5b03",
@@ -910,16 +1055,18 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 169,
-          "open_pct": 92.0,
-          "trend7": -2.2,
-          "updated_at": "2026-12-04T12:35:48.676938849+00:00",
+          "open_pct": 86.0,
+          "trend7": -8.8,
+          "updated_at": "2026-12-05T14:28:08.880257993+00:00",
           "url": "https://atlas.redline.ac/h/fornex/"
-        }
+        },
+        "stock_checked_at": "2026-12-05T03:32:27.136186+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 139,
-      "rf_checked_at": "2026-12-04T02:03:25.901959Z",
+      "rf_ping_ms": 96,
+      "rf_checked_at": "2026-12-05T03:32:27.136186Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.06,
       "reviews_count": 18,
@@ -951,130 +1098,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:24.855403Z"
-    },
-    {
-      "id": "50e05885-889e-4552-b5fb-9dba198e4e8a",
-      "slug": "procloud",
-      "name": "ProCloud",
-      "category": "web_hosting",
-      "subcategories": [
-        "cloud",
-        "vps",
-        "high_cpu",
-        "gpu",
-        "s3",
-        "1c"
-      ],
-      "logo_url": null,
-      "website_url": "https://procloud.ru",
-      "affiliate_url": "https://procloud.ru?referral_id=277352",
-      "promo_code": null,
-      "promo_text": "7 дней бесплатно после привязки карты и верификации номера (кредитный лимит 500 ₽)",
-      "ip_change_policy": "paid",
-      "hourly_billing": true,
-      "trial_days": 7,
-      "ipv4_included": true,
-      "summary_ru": "Корпоративный облачный провайдер в ТрастИнфо Tier III (РФ, США, Польша, Казахстан). Безлимитный канал от 1 Гбит/с, чистые IP, почасовые тарифы.",
-      "summary_en": null,
-      "verdict_ru": "Высочайшая стабильность и чистые IP для панелей, биллингов и корпоративных сервисов; не рекомендуется под публичные прокси/VPN (поддержка не специализируется на прокси).",
-      "founded_year": 2020,
-      "min_price_rub": 300,
-      "min_price_usd": 3.15,
-      "locations": [
-        "RU",
-        "PL",
-        "US",
-        "PH"
-      ],
-      "payment_methods": [
-        "mir",
-        "visa_mc",
-        "invoice"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "ipv6": true,
-        "no_kyc": false,
-        "nvme": true,
-        "port_gbps": 1,
-        "red_atlas": {
-          "blocked": 0,
-          "has_cut": false,
-          "measured": 13,
-          "open_pct": 97.4,
-          "trend7": 0.0,
-          "updated_at": "2026-12-04T12:35:48.682645773+00:00",
-          "url": "https://atlas.redline.ac/h/procloud/"
-        },
-        "ripe_networks": {
-          "asns": [
-            212082
-          ],
-          "holder": "TBC_UZ JSCB \"TBC Bank\"",
-          "ipv4_prefixes_count": 2,
-          "ipv6_prefixes_count": 0,
-          "sample_prefixes": [
-            "82.215.85.0/24",
-            "185.231.66.0/24"
-          ],
-          "updated_at": "2026-12-04T12:36:09.126706348+00:00"
-        },
-        "vless_ready": true
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 789,
-      "rf_checked_at": "2026-12-04T02:03:05.181735Z",
-      "uptime_pct": 99.94,
-      "avg_rating": 4.05,
-      "reviews_count": 0,
-      "score_total": 80.9,
-      "score_breakdown": {
-        "community_reviews": 82.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "web_hosting",
-        "rating_5": 4.05,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 80.9,
-        "value_convenience": 90.0
-      },
-      "pros_summary": [
-        "ЦОД ТрастИнфо Tier III, высокая стабильность",
-        "Чистые IP (корпоративный сегмент)",
-        "7 дней бесплатно + кредитный лимит 500 ₽",
-        "Есть зеркала с оплатой в KZT и USD"
-      ],
-      "cons_summary": [
-        "Не ориентирован на прокси/VPN-трафик",
-        "Требуется привязка карты и верификация номера"
-      ],
-      "faq": [
-        {
-          "a": "Да, облачные серверы тарифицируются гибко по фактически потреблённым ресурсам.",
-          "q": "Есть ли у ProCloud почасовая тарификация?"
-        }
-      ],
-      "fup_policy": "channel_cap",
-      "fup_details_ru": "Квоты ТБ нет, действует «Выделенный порог средней скорости» (по часам, max(вход, исход)): в Москве и Варшаве — 1000 Мбит/с бесплатно, в Маниле — 50 Мбит/с. Превышение тарифицируется по 0.04 ₽ за Мбит/с·час (в панели можно ограничить скорость). Порт 25 закрыт.",
-      "tos_notes": {
-        "kyc_note": "Для физлиц обязательна привязка банковской карты в биллинге (для автосписания по кредитному лимиту), для юрлиц — договор",
-        "kyc_required": true,
-        "refund_policy": "Постоплата раз в сутки по почасовому биллингу (списание идёт и за остановленные ВМ в статусе SHUTOFF)",
-        "tos_url": "https://procloud.ru/legal/",
-        "trial_note": "Кредитный лимит 500 ₽ после привязки карты и верификации номера (7 дней до первого списания)",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "В открытых документах и доках прямого запрета VPN нет (корпоративный провайдер, не заточенный под прокси-нагрузку)"
-      },
-      "featured_rank": 85,
-      "benchmarks_count": 3,
-      "status": "active",
-      "updated_at": "2026-12-04T12:36:09.126773Z"
+      "updated_at": "2026-12-05T14:29:15.154061Z"
     },
     {
       "id": "ceb2a5c2-f97f-4e88-bea2-545f81112a42",
@@ -1124,12 +1148,14 @@
       ],
       "features": {
         "ddos_protection": false,
-        "no_kyc": true
+        "no_kyc": true,
+        "stock_checked_at": "2026-12-05T03:32:30.995554+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-04T02:03:29.854181Z",
+      "rf_checked_at": "2026-12-05T03:32:30.995554Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.04,
       "reviews_count": 15,
@@ -1165,7 +1191,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:16.430043Z"
+      "updated_at": "2026-12-05T14:29:06.467600Z"
     },
     {
       "id": "daf1ee95-9a20-42b2-ace8-c72f940a228a",
@@ -1216,12 +1242,12 @@
         "no_kyc": false,
         "nvme": true,
         "red_atlas": {
-          "blocked": 0,
+          "blocked": 1,
           "has_cut": false,
-          "measured": 1897,
-          "open_pct": 97.5,
-          "trend7": 1.1,
-          "updated_at": "2026-12-04T12:35:48.668132526+00:00",
+          "measured": 2002,
+          "open_pct": 99.0,
+          "trend7": 1.6,
+          "updated_at": "2026-12-05T14:28:08.852250801+00:00",
           "url": "https://atlas.redline.ac/h/selectel/"
         },
         "ripe_networks": {
@@ -1230,26 +1256,28 @@
             50340
           ],
           "holder": "SELECTEL JSC Selectel",
-          "ipv4_prefixes_count": 1245,
+          "ipv4_prefixes_count": 1244,
           "ipv6_prefixes_count": 23,
           "sample_prefixes": [
-            "95.143.191.0/24",
-            "212.60.22.0/23",
-            "94.26.249.0/24",
-            "82.202.239.0/24",
-            "139.100.192.0/22",
-            "139.100.204.0/22",
-            "85.142.100.0/24",
-            "5.182.6.0/23"
+            "188.68.200.0/24",
+            "45.136.180.0/22",
+            "212.92.100.0/24",
+            "45.95.148.0/22",
+            "5.188.158.0/24",
+            "37.200.64.0/24",
+            "95.213.182.0/23",
+            "178.132.202.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.118894060+00:00"
+          "updated_at": "2026-12-05T14:28:58.843864468+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:31:53.703035+00:00",
+        "stock_status": "available",
         "trial_days": 0
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 781,
-      "rf_checked_at": "2026-12-04T02:03:32.467142Z",
+      "rf_ping_ms": 764,
+      "rf_checked_at": "2026-12-05T03:31:53.703035Z",
       "uptime_pct": 99.98,
       "avg_rating": 4.02,
       "reviews_count": 23,
@@ -1297,7 +1325,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:27.356285Z"
+      "updated_at": "2026-12-05T14:29:17.902342Z"
     },
     {
       "id": "d12819cd-b68a-4778-8a67-3ed276899ccf",
@@ -1341,20 +1369,22 @@
         "nvme": true,
         "port_gbps": 1,
         "red_atlas": {
-          "blocked": 1,
+          "blocked": 0,
           "has_cut": false,
-          "measured": 755,
-          "open_pct": 88.8,
-          "trend7": -1.0,
-          "updated_at": "2026-12-04T12:35:48.678645175+00:00",
+          "measured": 756,
+          "open_pct": 84.8,
+          "trend7": -4.2,
+          "updated_at": "2026-12-05T14:28:08.877534916+00:00",
           "url": "https://atlas.redline.ac/h/vdsina/"
         },
+        "stock_checked_at": "2026-12-05T03:32:33.083242+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 440,
-      "rf_checked_at": "2026-12-04T02:03:34.597099Z",
+      "rf_ping_ms": 396,
+      "rf_checked_at": "2026-12-05T03:32:33.083242Z",
       "uptime_pct": 99.92,
       "avg_rating": 4.01,
       "reviews_count": 7,
@@ -1402,7 +1432,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:14.971804Z"
+      "updated_at": "2026-12-05T14:29:04.966161Z"
     },
     {
       "id": "d0e2beec-fce4-4658-858e-d526f2ccd687",
@@ -1451,18 +1481,20 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 5,
-          "open_pct": 100.0,
-          "trend7": 0.0,
-          "updated_at": "2026-12-04T12:35:48.686128699+00:00",
+          "measured": 6,
+          "open_pct": 70.5,
+          "trend7": -29.5,
+          "updated_at": "2026-12-05T14:28:08.886985779+00:00",
           "url": "https://atlas.redline.ac/h/pirs/"
         },
+        "stock_checked_at": "2026-12-05T03:30:56.142933+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 478,
-      "rf_checked_at": "2026-12-04T02:03:00.302624Z",
+      "rf_ping_ms": 469,
+      "rf_checked_at": "2026-12-05T03:30:56.142933Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.96,
       "reviews_count": 0,
@@ -1510,7 +1542,7 @@
       "featured_rank": 95,
       "benchmarks_count": 5,
       "status": "active",
-      "updated_at": "2026-12-04T13:31:31.612135Z"
+      "updated_at": "2026-12-05T14:28:08.887078Z"
     },
     {
       "id": "2e9a9bcc-1b4b-4bc7-a04c-fd565c43a97e",
@@ -1574,23 +1606,25 @@
           "ipv4_prefixes_count": 9,
           "ipv6_prefixes_count": 2,
           "sample_prefixes": [
-            "45.137.99.0/24",
             "45.38.20.0/24",
+            "150.40.117.0/24",
             "66.78.40.0/24",
-            "65.87.7.0/24",
-            "82.153.138.0/24",
+            "45.137.99.0/24",
             "31.57.129.0/24",
             "162.210.172.0/24",
-            "150.40.117.0/24"
+            "93.113.25.0/24",
+            "65.87.7.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.129704946+00:00"
+          "updated_at": "2026-12-05T14:28:58.844996716+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:31:03.305274+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 404,
-      "rf_checked_at": "2026-12-04T02:03:07.293245Z",
+      "rf_ping_ms": 515,
+      "rf_checked_at": "2026-12-05T03:31:03.305274Z",
       "uptime_pct": 99.92,
       "avg_rating": 3.96,
       "reviews_count": 0,
@@ -1612,11 +1646,11 @@
       "pros_summary": [
         "Современные AMD Ryzen и быстрые PCIe Gen4/Gen5 NVMe",
         "Локации в Европе, США и Гонконге",
-        "Принимает криптовалюту и зарубежные карты"
+        "Принимает СБП, карты Мир, зарубежные карты и криптовалюту"
       ],
       "cons_summary": [
-        "Нет прямой оплаты картами РФ / СБП",
-        "Поддержка на английском/французском"
+        "Поддержка преимущественно на английском и французском языках",
+        "Нет бесплатного триала (есть 7-дневный возврат на первый VPS)"
       ],
       "faq": [
         {
@@ -1639,7 +1673,7 @@
       "featured_rank": 80,
       "benchmarks_count": 3,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:09.129760Z"
+      "updated_at": "2026-12-05T14:28:58.846216Z"
     },
     {
       "id": "353a2972-a93e-402d-a583-bbf4c3f928eb",
@@ -1688,16 +1722,18 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 4,
-          "open_pct": 91.7,
-          "trend7": 8.3,
-          "updated_at": "2026-12-04T12:35:48.686881387+00:00",
+          "open_pct": 88.5,
+          "trend7": -3.2,
+          "updated_at": "2026-12-05T14:28:08.883809802+00:00",
           "url": "https://atlas.redline.ac/h/doubleservers/"
-        }
+        },
+        "stock_checked_at": "2026-12-05T03:31:05.213825+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 215,
-      "rf_checked_at": "2026-12-04T02:03:09.228963Z",
+      "rf_ping_ms": 175,
+      "rf_checked_at": "2026-12-05T03:31:05.213825Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.96,
       "reviews_count": 0,
@@ -1733,273 +1769,7 @@
       "featured_rank": 75,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-04T12:35:48.686936Z"
-    },
-    {
-      "id": "35f91281-a51d-46bd-bbcd-b6a729f3d111",
-      "slug": "novahosting",
-      "name": "NovaHosting",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps",
-        "gaming",
-        "minecraft",
-        "dedicated"
-      ],
-      "logo_url": null,
-      "website_url": "https://novahosting.pro",
-      "affiliate_url": "https://novahosting.pro",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Провайдер KVM VPS и выделенных серверов на процессорах AMD EPYC и Ryzen с NVMe-дисками и быстрой автоматической выдачей.",
-      "summary_en": null,
-      "verdict_ru": "Доступные виртуальные и выделенные серверы на современном железе для проектов, игровых серверов и VPN.",
-      "founded_year": 2022,
-      "min_price_rub": 334,
-      "min_price_usd": 3.55,
-      "locations": [
-        "RU"
-      ],
-      "payment_methods": [
-        "mir",
-        "visa_mc"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "ipv6": true,
-        "no_kyc": true,
-        "nvme": true,
-        "port_gbps": 1,
-        "vless_ready": true
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 826,
-      "rf_checked_at": "2026-12-04T02:03:37.252277Z",
-      "uptime_pct": 99.85,
-      "avg_rating": 3.96,
-      "reviews_count": 0,
-      "score_total": 79.2,
-      "score_breakdown": {
-        "community_reviews": 82.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 3.96,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 79.2,
-        "value_convenience": 100.0
-      },
-      "pros_summary": [
-        "Современное железо AMD EPYC / Ryzen и NVMe",
-        "Поддержка пользовательских ISO и быстрая выдача",
-        "Удобная оплата из РФ и криптовалютой"
-      ],
-      "cons_summary": [
-        "Меньше публичной истории и отзывов, чем у крупных облаков"
-      ],
-      "faq": [
-        {
-          "a": "AMD EPYC и AMD Ryzen в зависимости от линейки тарифов.",
-          "q": "Какие процессоры использует NovaHosting?"
-        }
-      ],
-      "fup_policy": "fair_use",
-      "fup_details_ru": "Явного лимита ТБ нет. На младших тарифах EP-1 / NV-1 скорость жёстко ограничена 50 Мбит/с; на EP-2..21 — до 1 Гбит/с, на NV-2..21 — до 10 Гбит/с. П. 6 Terms обязывает соблюдать допустимую нагрузку без числового порога шейпа.",
-      "tos_notes": {
-        "kyc_note": "Требуются достоверные данные в ЛК (ИП РФ); идентификацию могут запросить при возврате",
-        "kyc_required": false,
-        "refund_policy": "Возврат при неоказании услуги или технеисправности; остаток по активному серверу не гарантирован",
-        "tos_url": "https://novahosting.pro/terms.html",
-        "trial_note": "Бесплатного триала нет",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "Личный VPN не запрещён (есть установка WireGuard Easy в 1 клик), но п. 3.4/6 Terms обязывают соблюдать законы РФ; запрещены сканеры и атаки"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 1,
-      "status": "active",
-      "updated_at": "2026-12-04T02:03:37.252277Z"
-    },
-    {
-      "id": "8985eab8-3707-455a-bec7-e113fea79dcb",
-      "slug": "alfahost",
-      "name": "AlfaHost",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps",
-        "vds_high"
-      ],
-      "logo_url": null,
-      "website_url": "https://alfahost.io",
-      "affiliate_url": "https://alfahost.io/?from=11",
-      "promo_code": null,
-      "promo_text": "Нидерланды 13 Гбит/с + Эстония 10 Гбит/с, чистые IP",
-      "ip_change_policy": "paid",
-      "hourly_billing": true,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Высокоскоростной хостинг в Нидерландах (13 Гбит/с) и Эстонии (10 Гбит/с) с чистыми IP-адресами, минимальным пингом и высоким аптаймом.",
-      "summary_en": null,
-      "verdict_ru": "Топовая эстонская и нидерландская площадки с каналами 10–13 Гбит/с, чистыми IP и отличным пингом.",
-      "founded_year": 2023,
-      "min_price_rub": 695,
-      "min_price_usd": 7.3,
-      "locations": [
-        "NL",
-        "EE"
-      ],
-      "payment_methods": [
-        "crypto",
-        "usdt",
-        "visa_mc"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "no_kyc": true,
-        "red_atlas": {
-          "blocked": 0,
-          "has_cut": false,
-          "measured": 2,
-          "open_pct": 100.0,
-          "trend7": 0.0,
-          "updated_at": "2026-12-04T12:35:48.688108304+00:00",
-          "url": "https://atlas.redline.ac/h/alfahost/"
-        }
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 505,
-      "rf_checked_at": "2026-12-04T02:03:41.520014Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 3.96,
-      "reviews_count": 0,
-      "score_total": 79.2,
-      "score_breakdown": {
-        "community_reviews": 82.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 3.96,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 79.2,
-        "value_convenience": 100.0
-      },
-      "pros_summary": [],
-      "cons_summary": [],
-      "faq": [],
-      "fup_policy": "soft_shape",
-      "fup_details_ru": "На основных тарифах NL/EE порт shared 10 Гбит/с, по Fair Use ориентир до 700 Мбит/с на VM и 20–30 ТБ/мес (при постоянной пиковой нагрузке скорость режут). На промо-тарифе ($3) — жёсткий лимит 1 ТБ/мес, далее шейп до 100 КБ/с. По CPU: >90% >1ч предупреждение, 100% >6ч нарушение.",
-      "tos_notes": {
-        "kyc_note": "П. 4.3.5/6.4 Оферты: провайдер вправе запросить KYC/AML-верификацию в любой момент и перед возвратом; обязательны email и телефон",
-        "kyc_required": true,
-        "refund_policy": "Возврат возможен только в первые 36 часов после активации при отсутствии нарушений; комиссия за вывод с баланса 10% + $5; блок IP регуляторами не компенсируется",
-        "tos_url": "https://alfahost.io/fair-use",
-        "trial_note": "Бесплатного триала нет, доступна почасовая тарификация от $0.010/ч",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "По п. 4.2.3 Оферты VPN допускается, но не приветствуется из-за нагрузки (возможен лимит/приостановка); открытые прокси и торренты запрещены; платная смена IP от $5"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 1,
-      "status": "active",
-      "updated_at": "2026-12-04T12:35:48.688161Z"
-    },
-    {
-      "id": "ef9de8c4-eb79-439d-b94d-46125548b297",
-      "slug": "rawi",
-      "name": "Rawi Host",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps"
-      ],
-      "logo_url": null,
-      "website_url": "https://my.rawi.host",
-      "affiliate_url": "https://my.rawi.host/register?ref=9J75C749",
-      "promo_code": null,
-      "promo_text": "Молодой провайдер — регистрация на будущее",
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Молодой VPS-хостер для тестовых и резервных узлов.",
-      "summary_en": null,
-      "verdict_ru": "Перспективная площадка для резервных серверов и тестирования новых подсетей.",
-      "founded_year": 2025,
-      "min_price_rub": 523,
-      "min_price_usd": 5.5,
-      "locations": [
-        "PL",
-        "NL"
-      ],
-      "payment_methods": [
-        "mir",
-        "sbp",
-        "visa_mc",
-        "crypto"
-      ],
-      "features": {
-        "no_kyc": true,
-        "red_atlas": {
-          "blocked": 1,
-          "has_cut": false,
-          "measured": 16,
-          "open_pct": 78.1,
-          "trend7": 0.7,
-          "updated_at": "2026-12-04T12:35:48.687463411+00:00",
-          "url": "https://atlas.redline.ac/h/rawi/"
-        }
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 279,
-      "rf_checked_at": "2026-12-04T02:03:39.156142Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 3.96,
-      "reviews_count": 0,
-      "score_total": 79.2,
-      "score_breakdown": {
-        "community_reviews": 82.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 3.96,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 79.2,
-        "value_convenience": 100.0
-      },
-      "pros_summary": [],
-      "cons_summary": [],
-      "faq": [],
-      "fup_policy": "soft_shape",
-      "fup_details_ru": "Условно безлимитный трафик на порту 10 Гбит/с (без квоты ТБ в карточках). По /fup/ при аномально высоком объёме за месяц или длительной 100% утилизации порта скорость автоматически режется до 20 Мбит/с до конца расчётного периода. Постоянная 100% нагрузка CPU и майнинг запрещены.",
-      "tos_notes": {
-        "kyc_note": "В публичных документах обязательный KYC/паспорт не указан (биллинг my.rawi.host закрыт авторизацией)",
-        "kyc_required": false,
-        "refund_policy": "Возврат на баланс/счёт за полные неиспользованные месяцы/дни за вычетом комиссий шлюзов (до 14 раб. дней); IP и установка невозвратны",
-        "tos_url": "https://rawi.host/fup/",
-        "trial_note": "Бесплатного триала нет",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "В /terms/ и /fup/ нет запрета или специальных SNI-правил по VPN/прокси (разрешено в законных целях; запрещены спам, DDoS и сканеры)"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 1,
-      "status": "active",
-      "updated_at": "2026-12-04T12:35:48.687518Z"
+      "updated_at": "2026-12-05T14:28:08.883890Z"
     },
     {
       "id": "8115ff2d-f600-4cb2-85d7-730fa23ca6d8",
@@ -2062,12 +1832,12 @@
         "nvme": true,
         "port_gbps": 1,
         "red_atlas": {
-          "blocked": 0,
+          "blocked": 2,
           "has_cut": false,
-          "measured": 241,
-          "open_pct": 87.1,
-          "trend7": 0.0,
-          "updated_at": "2026-12-04T12:35:48.683359136+00:00",
+          "measured": 246,
+          "open_pct": 91.3,
+          "trend7": 4.3,
+          "updated_at": "2026-12-05T14:28:08.867086741+00:00",
           "url": "https://atlas.redline.ac/h/fourvps/"
         },
         "ripe_networks": {
@@ -2079,23 +1849,25 @@
           "ipv4_prefixes_count": 121,
           "ipv6_prefixes_count": 23,
           "sample_prefixes": [
-            "95.181.180.0/24",
-            "83.229.14.0/24",
-            "92.223.108.0/24",
             "92.38.128.0/24",
-            "92.38.191.0/24",
-            "92.38.129.0/24",
-            "92.38.152.0/24",
-            "92.38.190.0/24"
+            "5.101.70.0/24",
+            "95.181.176.0/24",
+            "92.223.34.0/24",
+            "95.181.178.0/24",
+            "92.38.189.0/24",
+            "92.223.4.0/24",
+            "146.185.215.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.130443667+00:00"
+          "updated_at": "2026-12-05T14:28:58.848960266+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:31:07.421255+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 350,
-      "rf_checked_at": "2026-12-04T02:03:43.610234Z",
+      "rf_ping_ms": 481,
+      "rf_checked_at": "2026-12-05T03:31:07.421255Z",
       "uptime_pct": 99.82,
       "avg_rating": 3.96,
       "reviews_count": 0,
@@ -2144,7 +1916,298 @@
       "featured_rank": 0,
       "benchmarks_count": 3,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:09.130523Z"
+      "updated_at": "2026-12-05T14:28:58.849050Z"
+    },
+    {
+      "id": "ef9de8c4-eb79-439d-b94d-46125548b297",
+      "slug": "rawi",
+      "name": "Rawi Host",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://my.rawi.host",
+      "affiliate_url": "https://my.rawi.host/register?ref=9J75C749",
+      "promo_code": null,
+      "promo_text": "Молодой провайдер — регистрация на будущее",
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Молодой VPS-хостер для тестовых и резервных узлов.",
+      "summary_en": null,
+      "verdict_ru": "Перспективная площадка для резервных серверов и тестирования новых подсетей.",
+      "founded_year": 2025,
+      "min_price_rub": 523,
+      "min_price_usd": 5.5,
+      "locations": [
+        "PL",
+        "NL"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "visa_mc",
+        "crypto"
+      ],
+      "features": {
+        "no_kyc": true,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 17,
+          "open_pct": 90.3,
+          "trend7": 12.8,
+          "updated_at": "2026-12-05T14:28:08.875813920+00:00",
+          "url": "https://atlas.redline.ac/h/rawi/"
+        },
+        "stock_checked_at": "2026-12-05T03:31:11.773371+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 299,
+      "rf_checked_at": "2026-12-05T03:31:11.773371Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 3.96,
+      "reviews_count": 0,
+      "score_total": 79.2,
+      "score_breakdown": {
+        "community_reviews": 82.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 3.96,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 79.2,
+        "value_convenience": 100.0
+      },
+      "pros_summary": [],
+      "cons_summary": [],
+      "faq": [],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "Условно безлимитный трафик на порту 10 Гбит/с (без квоты ТБ в карточках). По /fup/ при аномально высоком объёме за месяц или длительной 100% утилизации порта скорость автоматически режется до 20 Мбит/с до конца расчётного периода. Постоянная 100% нагрузка CPU и майнинг запрещены.",
+      "tos_notes": {
+        "kyc_note": "В публичных документах обязательный KYC/паспорт не указан (биллинг my.rawi.host закрыт авторизацией)",
+        "kyc_required": false,
+        "refund_policy": "Возврат на баланс/счёт за полные неиспользованные месяцы/дни за вычетом комиссий шлюзов (до 14 раб. дней); IP и установка невозвратны",
+        "tos_url": "https://rawi.host/fup/",
+        "trial_note": "Бесплатного триала нет",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "В /terms/ и /fup/ нет запрета или специальных SNI-правил по VPN/прокси (разрешено в законных целях; запрещены спам, DDoS и сканеры)"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 1,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:08.875889Z"
+    },
+    {
+      "id": "8985eab8-3707-455a-bec7-e113fea79dcb",
+      "slug": "alfahost",
+      "name": "AlfaHost",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://alfahost.io",
+      "affiliate_url": "https://alfahost.io/?from=11",
+      "promo_code": null,
+      "promo_text": "Нидерланды 13 Гбит/с + Эстония 10 Гбит/с, чистые IP",
+      "ip_change_policy": "paid",
+      "hourly_billing": true,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Высокоскоростной хостинг в Нидерландах (13 Гбит/с) и Эстонии (10 Гбит/с) с чистыми IP-адресами, минимальным пингом и высоким аптаймом.",
+      "summary_en": null,
+      "verdict_ru": "Топовая эстонская и нидерландская площадки с каналами 10–13 Гбит/с, чистыми IP и отличным пингом.",
+      "founded_year": 2023,
+      "min_price_rub": 695,
+      "min_price_usd": 7.3,
+      "locations": [
+        "NL",
+        "EE"
+      ],
+      "payment_methods": [
+        "crypto",
+        "usdt",
+        "visa_mc"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "no_kyc": true,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 2,
+          "open_pct": 82.8,
+          "trend7": -17.2,
+          "updated_at": "2026-12-05T14:28:08.886319925+00:00",
+          "url": "https://atlas.redline.ac/h/alfahost/"
+        },
+        "stock_checked_at": "2026-12-05T03:31:09.843815+00:00",
+        "stock_status": "limited"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 545,
+      "rf_checked_at": "2026-12-05T03:31:09.843815Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 3.96,
+      "reviews_count": 0,
+      "score_total": 79.2,
+      "score_breakdown": {
+        "community_reviews": 82.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 3.96,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 79.2,
+        "value_convenience": 100.0
+      },
+      "pros_summary": [],
+      "cons_summary": [],
+      "faq": [],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "На основных тарифах NL/EE порт shared 10 Гбит/с, по Fair Use ориентир до 700 Мбит/с на VM и 20–30 ТБ/мес (при постоянной пиковой нагрузке скорость режут). На промо-тарифе ($3) — жёсткий лимит 1 ТБ/мес, далее шейп до 100 КБ/с. По CPU: >90% >1ч предупреждение, 100% >6ч нарушение.",
+      "tos_notes": {
+        "kyc_note": "П. 4.3.5/6.4 Оферты: провайдер вправе запросить KYC/AML-верификацию в любой момент и перед возвратом; обязательны email и телефон",
+        "kyc_required": true,
+        "refund_policy": "Возврат возможен только в первые 36 часов после активации при отсутствии нарушений; комиссия за вывод с баланса 10% + $5; блок IP регуляторами не компенсируется",
+        "tos_url": "https://alfahost.io/fair-use",
+        "trial_note": "Бесплатного триала нет, доступна почасовая тарификация от $0.010/ч",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "По п. 4.2.3 Оферты VPN допускается, но не приветствуется из-за нагрузки (возможен лимит/приостановка); открытые прокси и торренты запрещены; платная смена IP от $5"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 1,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:08.886390Z"
+    },
+    {
+      "id": "35f91281-a51d-46bd-bbcd-b6a729f3d111",
+      "slug": "novahosting",
+      "name": "NovaHosting",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "gaming",
+        "minecraft",
+        "dedicated"
+      ],
+      "logo_url": null,
+      "website_url": "https://novahosting.pro",
+      "affiliate_url": "https://novahosting.pro",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Провайдер KVM VPS и выделенных серверов на процессорах AMD EPYC и Ryzen с NVMe-дисками и быстрой автоматической выдачей.",
+      "summary_en": null,
+      "verdict_ru": "Доступные виртуальные и выделенные серверы на современном железе для проектов, игровых серверов и VPN.",
+      "founded_year": 2022,
+      "min_price_rub": 334,
+      "min_price_usd": 3.55,
+      "locations": [
+        "RU"
+      ],
+      "payment_methods": [
+        "mir",
+        "visa_mc"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "ipv6": true,
+        "no_kyc": true,
+        "nvme": true,
+        "port_gbps": 1,
+        "ripe_networks": {
+          "asns": [
+            57494
+          ],
+          "holder": "ADMAN-AS Adman LLC",
+          "ipv4_prefixes_count": 123,
+          "ipv6_prefixes_count": 1,
+          "sample_prefixes": [
+            "62.192.137.0/24",
+            "82.147.67.0/24",
+            "201.34.157.0/24",
+            "177.203.58.0/24",
+            "185.175.158.0/24",
+            "129.101.113.0/24",
+            "201.51.30.0/24",
+            "186.243.218.0/24"
+          ],
+          "updated_at": "2026-12-05T14:28:58.818286546+00:00"
+        },
+        "stock_checked_at": "2026-12-05T03:31:51.074875+00:00",
+        "stock_status": "available",
+        "vless_ready": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 826,
+      "rf_checked_at": "2026-12-05T03:31:51.074875Z",
+      "uptime_pct": 99.85,
+      "avg_rating": 3.96,
+      "reviews_count": 0,
+      "score_total": 79.2,
+      "score_breakdown": {
+        "community_reviews": 82.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 3.96,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 79.2,
+        "value_convenience": 100.0
+      },
+      "pros_summary": [
+        "Современное железо AMD EPYC / Ryzen и NVMe",
+        "Поддержка пользовательских ISO и быстрая выдача",
+        "Удобная оплата из РФ и криптовалютой"
+      ],
+      "cons_summary": [
+        "Меньше публичной истории и отзывов, чем у крупных облаков"
+      ],
+      "faq": [
+        {
+          "a": "AMD EPYC и AMD Ryzen в зависимости от линейки тарифов.",
+          "q": "Какие процессоры использует NovaHosting?"
+        }
+      ],
+      "fup_policy": "fair_use",
+      "fup_details_ru": "Явного лимита ТБ нет. На младших тарифах EP-1 / NV-1 скорость жёстко ограничена 50 Мбит/с; на EP-2..21 — до 1 Гбит/с, на NV-2..21 — до 10 Гбит/с. П. 6 Terms обязывает соблюдать допустимую нагрузку без числового порога шейпа.",
+      "tos_notes": {
+        "kyc_note": "Требуются достоверные данные в ЛК (ИП РФ); идентификацию могут запросить при возврате",
+        "kyc_required": false,
+        "refund_policy": "Возврат при неоказании услуги или технеисправности; остаток по активному серверу не гарантирован",
+        "tos_url": "https://novahosting.pro/terms.html",
+        "trial_note": "Бесплатного триала нет",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "Личный VPN не запрещён (есть установка WireGuard Easy в 1 клик), но п. 3.4/6 Terms обязывают соблюдать законы РФ; запрещены сканеры и атаки"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 2,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:58.818681Z"
     },
     {
       "id": "2f8b4313-80e2-441d-8147-d19f1976479f",
@@ -2197,14 +2260,16 @@
           "measured": 0,
           "open_pct": null,
           "trend7": null,
-          "updated_at": "2026-12-04T12:35:48.689176520+00:00",
+          "updated_at": "2026-12-05T14:28:08.888836630+00:00",
           "url": "https://atlas.redline.ac/h/ruvds/"
-        }
+        },
+        "stock_checked_at": "2026-12-05T03:32:36.503847+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-04T02:03:46.834117Z",
+      "rf_checked_at": "2026-12-05T03:32:36.503847Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.91,
       "reviews_count": 23,
@@ -2240,7 +2305,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:22.609710Z"
+      "updated_at": "2026-12-05T14:29:12.659171Z"
     },
     {
       "id": "b3f0ab8a-419c-4231-acdb-180a477d36c6",
@@ -2288,12 +2353,14 @@
       "features": {
         "api": true,
         "ddos_protection": true,
-        "no_kyc": false
+        "no_kyc": false,
+        "stock_checked_at": "2026-12-05T03:32:39.506891+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 120,
-      "rf_checked_at": "2026-12-04T02:03:49.645149Z",
+      "rf_ping_ms": 364,
+      "rf_checked_at": "2026-12-05T03:32:39.506891Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.9,
       "reviews_count": 6,
@@ -2329,7 +2396,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:13.058768Z"
+      "updated_at": "2026-12-05T14:29:03.034835Z"
     },
     {
       "id": "34a2f009-00f5-4725-9a31-72fa4e0391a4",
@@ -2385,20 +2452,22 @@
         "nvme": true,
         "port_gbps": 1,
         "red_atlas": {
-          "blocked": 0,
+          "blocked": 1,
           "has_cut": false,
-          "measured": 103,
-          "open_pct": 99.4,
-          "trend7": -0.7,
-          "updated_at": "2026-12-04T12:35:48.671150129+00:00",
+          "measured": 106,
+          "open_pct": 96.3,
+          "trend7": -3.4,
+          "updated_at": "2026-12-05T14:28:08.866240405+00:00",
           "url": "https://atlas.redline.ac/h/adminvps/"
         },
+        "stock_checked_at": "2026-12-05T03:32:41.835701+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 559,
-      "rf_checked_at": "2026-12-04T02:03:51.874173Z",
+      "rf_ping_ms": 624,
+      "rf_checked_at": "2026-12-05T03:32:41.835701Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.87,
       "reviews_count": 24,
@@ -2446,7 +2515,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:23.962714Z"
+      "updated_at": "2026-12-05T14:29:14.263983Z"
     },
     {
       "id": "c1c50fa6-e9a9-4499-a3ad-9901daf46f8e",
@@ -2488,12 +2557,14 @@
       ],
       "features": {
         "ddos_protection": true,
-        "no_kyc": false
+        "no_kyc": false,
+        "stock_checked_at": "2026-12-05T03:32:44.447117+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 779,
-      "rf_checked_at": "2026-12-04T02:03:54.319367Z",
+      "rf_ping_ms": 970,
+      "rf_checked_at": "2026-12-05T03:32:44.447117Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.86,
       "reviews_count": 14,
@@ -2527,7 +2598,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:25.565451Z"
+      "updated_at": "2026-12-05T14:29:15.898420Z"
     },
     {
       "id": "9fedd613-e1c9-445d-85fe-1767e7683737",
@@ -2573,19 +2644,21 @@
         "ddos_protection": true,
         "no_kyc": false,
         "red_atlas": {
-          "blocked": 1,
+          "blocked": 0,
           "has_cut": false,
           "measured": 242,
-          "open_pct": 94.2,
-          "trend7": 0.3,
-          "updated_at": "2026-12-04T12:35:48.676199536+00:00",
+          "open_pct": 86.2,
+          "trend7": -7.8,
+          "updated_at": "2026-12-05T14:28:08.878372516+00:00",
           "url": "https://atlas.redline.ac/h/hostkey/"
-        }
+        },
+        "stock_checked_at": "2026-12-05T03:32:47.81325+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-04T02:03:57.767170Z",
+      "rf_checked_at": "2026-12-05T03:32:47.813250Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.86,
       "reviews_count": 10,
@@ -2621,7 +2694,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:16.909899Z"
+      "updated_at": "2026-12-05T14:29:06.960921Z"
     },
     {
       "id": "2543e38f-6bcf-4f93-a8cc-7e748eaa8daa",
@@ -2671,12 +2744,14 @@
       ],
       "features": {
         "ddos_protection": true,
-        "no_kyc": true
+        "no_kyc": true,
+        "stock_checked_at": "2026-12-05T03:32:50.127271+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 669,
-      "rf_checked_at": "2026-12-04T02:04:00.197163Z",
+      "rf_ping_ms": 636,
+      "rf_checked_at": "2026-12-05T03:32:50.127271Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.84,
       "reviews_count": 14,
@@ -2712,7 +2787,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:15.466902Z"
+      "updated_at": "2026-12-05T14:29:05.475215Z"
     },
     {
       "id": "954e8581-e866-4599-bf82-5c37f3ae4ee6",
@@ -2759,10 +2834,10 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": true,
-          "measured": 471,
+          "measured": 607,
           "open_pct": 99.2,
-          "trend7": -0.3,
-          "updated_at": "2026-12-04T12:35:48.665140951+00:00",
+          "trend7": 0.1,
+          "updated_at": "2026-12-05T14:28:08.858587063+00:00",
           "url": "https://atlas.redline.ac/h/hetzner/"
         },
         "ripe_networks": {
@@ -2774,23 +2849,25 @@
           "ipv4_prefixes_count": 485,
           "ipv6_prefixes_count": 6,
           "sample_prefixes": [
-            "188.245.0.0/16",
-            "144.76.0.0/16",
-            "94.130.0.0/16",
-            "193.105.82.0/24",
-            "204.29.146.0/24",
-            "185.189.230.0/24",
-            "188.34.128.0/17",
-            "5.222.0.0/16"
+            "5.75.128.0/17",
+            "2.28.0.0/16",
+            "185.12.65.0/24",
+            "88.99.0.0/16",
+            "197.242.84.0/22",
+            "185.50.120.0/23",
+            "78.18.0.0/15",
+            "23.88.0.0/17"
           ],
-          "updated_at": "2026-12-04T12:36:09.121134801+00:00"
+          "updated_at": "2026-12-05T14:28:58.813008952+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:32:52.534308+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 466,
-      "rf_checked_at": "2026-12-04T02:04:02.376220Z",
+      "rf_ping_ms": 524,
+      "rf_checked_at": "2026-12-05T03:32:52.534308Z",
       "uptime_pct": 99.97,
       "avg_rating": 3.84,
       "reviews_count": 7,
@@ -2838,7 +2915,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:10.588694Z"
+      "updated_at": "2026-12-05T14:29:00.419214Z"
     },
     {
       "id": "4a97d7bd-7b26-4e4a-a5ec-9fce37b53825",
@@ -2895,22 +2972,24 @@
           "ipv4_prefixes_count": 14,
           "ipv6_prefixes_count": 0,
           "sample_prefixes": [
-            "81.162.112.0/22",
-            "109.237.100.0/22",
-            "81.162.96.0/24",
             "81.162.120.0/22",
-            "81.162.124.0/22",
+            "192.166.144.0/23",
             "81.162.99.0/24",
-            "81.162.104.0/22",
-            "81.162.116.0/22"
+            "81.162.97.0/24",
+            "81.162.96.0/24",
+            "81.162.112.0/22",
+            "89.22.240.0/20",
+            "109.237.100.0/22"
           ],
-          "updated_at": "2026-12-04T12:36:09.127463836+00:00"
-        }
+          "updated_at": "2026-12-05T14:28:58.827145865+00:00"
+        },
+        "stock_checked_at": "2026-12-05T03:31:18.721981+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-04T02:04:22.029829Z",
+      "rf_checked_at": "2026-12-05T03:31:18.721981Z",
       "uptime_pct": 99.96,
       "avg_rating": 3.8,
       "reviews_count": 0,
@@ -2958,464 +3037,501 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:09.127531Z"
+      "updated_at": "2026-12-05T14:28:58.828081Z"
     },
     {
-      "id": "e884a727-84c1-4fb4-8e0b-762d901314c1",
-      "slug": "ux-cloud",
-      "name": "UX.Cloud",
+      "id": "c9889583-5bec-4661-afe9-5fff29e8cc46",
+      "slug": "hostvds",
+      "name": "HostVDS",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high",
+        "storage"
+      ],
+      "logo_url": null,
+      "website_url": "https://hostvds.com",
+      "affiliate_url": "https://hostvds.com/?affiliate_uuid=0f39602f-0603-4f50-be2e-28abf0850cda",
+      "promo_code": "HVDSFT5",
+      "promo_text": "Промокод HVDSFT5 на скидку при аренде VPS в HostVDS",
+      "ip_change_policy": "paid",
+      "hourly_billing": true,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Облачные VPS на базе Intel Xeon Platinum с почасовой оплатой от €0.0021/час (€1.49/мес) в 10 локациях (Гонконг, Рига, Амстердам, Даллас, Канзас Сити, Кремниевая Долина, Хельсинки, Париж). Тарифы Burstable (до €23.99/мес), Highload (до 24 vCPU и 96 GiB RAM), High Frequency, гибкие опции безлимитной сети (Shared 100M/1G/10G от €0.49/мес и Dedicated от €3/мес) и промокод HVDSFT5.",
+      "summary_en": "Intel Xeon Platinum cloud VPS with hourly billing starting at €0.0021/hr (€1.49/mo) across 10 locations (Hong Kong, Riga, Amsterdam, Dallas, Kansas City, Silicon Valley, Helsinki, Paris). Burstable, Highload (up to 24 vCPU / 96 GiB RAM), High Frequency, optional unmetered shared/dedicated network add-ons from €0.49/mo, and promo code HVDSFT5.",
+      "verdict_ru": "Один из самых выгодных облачных провайдеров с почасовым биллингом, 10 локациями с Looking Glass и портом до 10 Гбит/с. Первый IPv4-адрес бесплатный, начиная со второго сервера — $0.59/мес. На базовой сети учитывается входящий + исходящий трафик (докупка 1 ТБ — $1), но для VPN и нагрузок можно докупить безлимитный порт Shared 100M/1G/10G от €0.49–€1.99/мес.",
+      "founded_year": 2019,
+      "min_price_rub": 155,
+      "min_price_usd": 1.62,
+      "locations": [
+        "HK",
+        "LV",
+        "NL",
+        "US",
+        "FI",
+        "FR"
+      ],
+      "payment_methods": [
+        "mir",
+        "crypto",
+        "usdt",
+        "visa_mc"
+      ],
+      "features": {
+        "ddos_protection": false,
+        "has_nofup_plans": true,
+        "hourly_billing": true,
+        "ipv6": true,
+        "locations_count": 10,
+        "looking_glass": true,
+        "no_kyc": true,
+        "nvme": true,
+        "port_10gbps": true,
+        "port_gbps": 1,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 177,
+          "open_pct": 89.5,
+          "trend7": 0.8,
+          "updated_at": "2026-12-05T14:28:08.872898669+00:00",
+          "url": "https://atlas.redline.ac/h/hostvds/"
+        },
+        "ripe_networks": {
+          "asns": [
+            209372,
+            211273
+          ],
+          "holder": "WSTelecom_Customers WS Telecom Inc",
+          "ipv4_prefixes_count": 328,
+          "ipv6_prefixes_count": 13,
+          "sample_prefixes": [
+            "176.100.134.0/23",
+            "185.177.77.0/24",
+            "185.89.40.0/24",
+            "185.81.175.0/24",
+            "31.40.192.0/24",
+            "91.108.255.0/24",
+            "45.130.187.0/24",
+            "45.140.7.0/24"
+          ],
+          "updated_at": "2026-12-05T14:28:58.809734218+00:00"
+        },
+        "stock_checked_at": "2026-12-04T15:30:46.346902+00:00",
+        "stock_status": "limited",
+        "vless_ready": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": false,
+      "rf_ping_ms": null,
+      "rf_checked_at": "2026-12-05T03:31:43.766658Z",
+      "uptime_pct": 99.85,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Ультранизкий вход от €1.49/мес с честным почасовым биллингом от €0.0021/час на базе Intel Xeon Platinum",
+        "10 локаций в Европе, США и Азии (HK, LV Рига 1/2, NL Амстердам 1/2, US Даллас/Канзас/Кремниевая Долина, FI Хельсинки, FR Париж) со встроенным Looking Glass",
+        "Гибкие безлимитные сетевые аддоны: Shared 100 Mbps (€0.49), 1 Gbps (€0.99), 10 Gbps (€1.99), Dedicated 50–100 Mbps (€3–€6)",
+        "Первый IPv4 предоставляется бесплатно; линейки Burstable, Highload (до 24 CPU / 96 GiB) и High Frequency; промокод HVDSFT5"
+      ],
+      "cons_summary": [
+        "На базовых тарифах с квотой учитывается как исходящий, так и входящий трафик; при превышении автоматически докупается 1 ТБ за $1",
+        "Начиная со второго созданного сервера, за дополнительный IPv4-адрес взимается $0.59/мес",
+        "Популярные локации (Хельсинки, Париж, Амстердам) периодически бывают временно раскуплены"
+      ],
+      "faq": [
+        {
+          "a": "По умолчанию включён пакет Limited 1 Gbps (входящий + исходящий трафик считается в квоту, сверх лимита списывается $1 за 1 ТБ). В настройках сервера можно переключиться на безлимитный тариф сети Unlimited Shared: 100 Mbps за €0.49/мес, 1 Gbps за €0.99/мес или 10 Gbps за €1.99/мес.",
+          "q": "Как не переплачивать за трафик в HostVDS?"
+        },
+        {
+          "a": "IPv4-адрес для первого сервера предоставляется бесплатно. Начиная со второго созданного сервера, за IPv4 взимается $0.59/мес.",
+          "q": "Сколько стоит IPv4-адрес в HostVDS?"
+        },
+        {
+          "a": "Доступны Гонконг, Рига 1 и 2, Амстердам 1 и 2, Даллас, Канзас Сити, Кремниевая Долина, Хельсинки и Париж. В форме заказа напротив каждой площадки есть ссылка Looking Glass.",
+          "q": "Какие локации доступны и где проверить пинг?"
+        },
+        {
+          "a": "Да, при регистрации или оплате можно использовать промокод HVDSFT5.",
+          "q": "Есть ли промокод на HostVDS?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "По умолчанию включён пакет Limited 1 Gbps с квотой 0.5–60.5 ТБ (учитывается сумма входящего и исходящего трафика; при превышении автоматически добавляется 1 ТБ за $1, неиспользованный трафик сгорает). Можно докупить безлимитные сетевые планы без квоты: Unlimited Shared 100 Mbps (€0.49/мес), 1 Gbps (€0.99/мес), 10 Gbps (€1.99/мес), Unlimited Dedicated 50 Mbps (€3/мес) или 100 Mbps (€6/мес).",
+      "tos_notes": {
+        "asn_note": "Обслуживается в том числе через AS211273 (Cloud Software - FZCO).",
+        "ip_policy": "Первый IPv4 на аккаунте бесплатный; начиная со второго сервера доплата за IPv4 составляет $0.59/мес.",
+        "kyc_note": "Регистрация по email/Google/GitHub/Telegram; по ToS обязательны актуальные контакты (ФИО, адрес, телефон)",
+        "kyc_required": false,
+        "refund_policy": "30-Day Money Back Guarantee для новых клиентов на первый заказ VPS/VDS; почасовой биллинг при удалении ВМ",
+        "tos_url": "https://hostvds.com/knowledge/5",
+        "trial_note": "Бесплатного триала нет (есть +5% к первому пополнению по промокоду HVDSFT5)",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "Подходит для личного VPN; на тарифах с квотой учитывается входящий + исходящий трафик, поэтому под активный VPN выгоднее подключать аддон Unlimited Shared (€0.49–€1.99/мес)."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 1,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:58.810131Z"
+    },
+    {
+      "id": "7f3dfe70-a347-48ee-8580-e1db579c30d1",
+      "slug": "akenai",
+      "name": "Akenai",
       "category": "vpn_vps",
       "subcategories": [
         "vps",
         "vds_high"
       ],
       "logo_url": null,
-      "website_url": "https://ux.cloud",
-      "affiliate_url": "https://ux.cloud/register?ref=I4VUWS0E",
+      "website_url": "https://akenai.host",
+      "affiliate_url": "https://my.akenai.host/?from=335",
       "promo_code": null,
-      "promo_text": "Предзаказ — получение собственной подсети для доступности из РФ",
+      "promo_text": null,
       "ip_change_policy": "paid",
       "hourly_billing": false,
       "trial_days": 0,
       "ipv4_included": true,
-      "summary_ru": "Новый облачный провайдер на стадии запуска (предзаказ): оформляется собственная подсеть с прямой доступностью из РФ.",
-      "summary_en": null,
-      "verdict_ru": "Перспективный хостер в предзаказе со своей именной подсетью под доступность из РФ.",
-      "founded_year": 2026,
-      "min_price_rub": 180,
-      "min_price_usd": 1.9,
+      "summary_ru": "Мощные облачные VPS на базе AMD Ryzen 9 9950X в Германии (DE), Великобритании (GB) и Нидерландах (NL) с портом 10 Гбит/с и трафиком 40–200 ТБ/мес (после квоты — шейп 25 Мбит/с). Поддерживаются выделенные каналы без квоты трафика ($12.50 за 100 Мбит/с до 10 Гбит/с), бесплатный IPv6 /64, API-токены и скидки 5–15% при оплате на 3–12 месяцев.",
+      "summary_en": "High-performance AMD Ryzen 9 9950X KVM VPS across Germany (DE), United Kingdom (GB), and Netherlands (NL) with 10 Gbit/s ports, 40–200 TB monthly quotas (25 Mbit/s after quota), optional dedicated unmetered channels ($12.50 per 100 Mbit/s up to 10 Gbit/s), free IPv6 /64, API tokens, and 5–15% multi-month discounts.",
+      "verdict_ru": "Быстрые серверы на Ryzen 9 9950X с огромной базовой квотой трафика (от 40 до 200 ТБ/мес на 10 Гбит/с) и хорошим пингом до РФ (~42 мс из Нидерландов). Для задач без квоты трафика можно купить выделенную полосу от $12.50 за 100 Мбит/с. IPv4 и /64 IPv6 уже включены в тариф.",
+      "founded_year": null,
+      "min_price_rub": 595,
+      "min_price_usd": 6.99,
       "locations": [
         "DE",
-        "NL",
-        "RU"
+        "GB",
+        "NL"
       ],
       "payment_methods": [
-        "mir",
-        "sbp",
-        "card_rf",
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "api_tokens": true,
+        "has_nofup_plans": true,
+        "ipv6_free": true,
+        "port_10gbps": true,
+        "red_atlas": {
+          "blocked": 3,
+          "has_cut": false,
+          "measured": 50,
+          "open_pct": 84.3,
+          "trend7": 4.2,
+          "updated_at": "2026-12-05T14:28:08.879312940+00:00",
+          "url": "https://atlas.redline.ac/h/akenai/"
+        },
+        "ripe_networks": {
+          "asns": [
+            219064
+          ],
+          "holder": "Akenai-Products-AS Akenai Products LTD",
+          "ipv4_prefixes_count": 22,
+          "ipv6_prefixes_count": 6,
+          "sample_prefixes": [
+            "31.76.38.0/24",
+            "31.77.29.0/24",
+            "31.59.180.0/24",
+            "191.217.216.0/23",
+            "31.56.184.0/23",
+            "31.77.154.0/24",
+            "31.76.91.0/24",
+            "94.183.179.0/24"
+          ],
+          "updated_at": "2026-12-05T14:28:58.836754958+00:00"
+        },
+        "stock_checked_at": "2026-12-05T03:31:45.876233+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 444,
+      "rf_checked_at": "2026-12-05T03:31:45.876233Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Флагманские процессоры AMD Ryzen 9 9950X и быстрый NVMe на всех тарифах (подтверждено замером bench.sh 84/100 в NL)",
+        "Порт 10 Гбит/с и щедрые квоты трафика 40–200 ТБ/мес уже в базовой цене; IPv4 и подсеть IPv6 /64 включены бесплатно",
+        "Можно докупить выделенный гарантированный канал без квоты трафика ($12.50 за 100 Мбит/с, масштабируется до 10 Гбит/с)",
+        "Скидки при предоплате: -5% (3 мес), -10% (6 мес), -15% (12 мес), плюс API-токены и поддержка AlmaLinux / Astra Linux CE / CentOS"
+      ],
+      "cons_summary": [
+        "Нет почасовой оплаты; неиспользованный остаток при досрочной отмене не возвращается",
+        "После исчерпания квоты 40–200 ТБ скорость безлимитно не отключается, но режется до 25 Мбит/с",
+        "Дополнительный IPv4-адрес стоит $5.00/мес; перед пополнением и заказом требуется подтверждение email"
+      ],
+      "faq": [
+        {
+          "a": "Все актуальные тарифы R9-1..R9-5 работают на AMD Ryzen 9 9950X с NVMe-накопителями и портом 10 Гбит/с.",
+          "q": "На каком железе работают VPS в Akenai и какие скорости порта?"
+        },
+        {
+          "a": "В зависимости от тарифа включено 40–200 ТБ трафика в месяц, после исчерпания скорость снижается до 25 Мбит/с. В разделе Bandwidth можно купить гарантированный канал без квоты трафика за $12.50 за каждые 100 Мбит/с (до 10 Гбит/с в DE, GB и NL).",
+          "q": "Как устроены квоты трафика и выделенный канал?"
+        },
+        {
+          "a": "Подсеть IPv6 /64 подключается бесплатно, один IPv4 уже включён в сервер. Каждый дополнительный IPv4 стоит $5.00/мес.",
+          "q": "Сколько стоят IPv6 и дополнительные IPv4?"
+        },
+        {
+          "a": "Да: -5% при оплате за 3 месяца, -10% за 6 месяцев и -15% за 12 месяцев. В корзине отображается примерный эквивалент в рублях.",
+          "q": "Есть ли скидки при оплате на несколько месяцев?"
+        }
+      ],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "На базовых тарифах R9-1..R9-5 включён порт 10 Гбит/с с квотой 40–200 ТБ/мес; после исчерпания квоты скорость снижается до 25 Мбит/с. Можно приобрести выделенный гарантированный канал в зоне ($12.50 за каждые 100 Мбит/с вплоть до 10 Гбит/с) — серверы с выделенным каналом работают без квоты трафика.",
+      "tos_notes": {
+        "asn_note": "AS219064 (Akenai Products LTD).",
+        "ip_policy": "Один IPv4 и подсеть IPv6 /64 включены бесплатно; дополнительный IPv4 — $5.00/мес.",
+        "refund_policy": "Автопродление с баланса; при отмене неиспользованное время не возвращается.",
+        "vpn_policy": "Подходит для личного VPN и высоконагруженных прокси; квота 40–200 ТБ покрывает 99% сценариев, для безлимита доступен выделенный канал от $12.50/100 Мбит/с."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 1,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:58.836819Z"
+    },
+    {
+      "id": "ea397c29-cfb1-49a7-9cb9-853537b5699a",
+      "slug": "h2nexus",
+      "name": "H2NEXUS",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high",
+        "dedicated",
+        "ddos"
+      ],
+      "logo_url": null,
+      "website_url": "https://h2.nexus",
+      "affiliate_url": "https://h2.nexus",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Высокопроизводительный провайдер на базе разогнанных AMD Ryzen 7950X3D (до 5.4 ГГц на всех ядрах) и Ryzen 9 9950X с расширенной DDoS-защитой и дата-центрами в Германии (DE), Польше (PL), Финляндии (FI) и Грузии (GE). Линейка включает промо-VPS RED-PROMO за $1/мес (100 Мбит/с безлимит, /48 IPv6), производительные VDS RED-8/16/32 (1 Гбит/с, гарант. 100 Мбит/с 33 ТБ), выделенные серверы E-2388G 10 Гбит/с в Варшаве ($99 и $780/мес за 10G Unmetered) и бесплатный тестовый сервер на 15 минут.",
+      "summary_en": "High-performance KVM VPS and dedicated provider powered by overclocked AMD Ryzen 7950X3D (up to 5.4 GHz all-core) and Ryzen 9 9950X with DDoS protection across Germany (DE), Poland (PL), Finland (FI), and Georgia (GE). Offers $1/mo RED-PROMO VPS (100 Mbit/s unmetered, /48 IPv6), high-load RED VDS plans, 10 Gbit/s Warsaw dedicated servers ($99–$780/mo), Looking Glass, and a 15-minute free test server.",
+      "verdict_ru": "Один из самых быстрых по CPU и NVMe провайдеров в каталоге (подтверждено замером bench.sh 92/100 в Грузии на Ryzen 9 9950X, 1536 MB/s диск и пинг РФ 28 мс). Есть как сверхбюджетный $1/мес RED-PROMO с полным root-доступом и вложенной виртуализацией, так и мощные VDS/дедики в Европе с расширенной DDoS-защитой. На промо-тарифе RED-PROMO действуют чёткие ограничения (без техподдержки, без RAID и без Windows).",
+      "founded_year": null,
+      "min_price_rub": 95,
+      "min_price_usd": 1.0,
+      "locations": [
+        "DE",
+        "PL",
+        "FI",
+        "GE"
+      ],
+      "payment_methods": [
+        "card_intl",
         "crypto"
       ],
       "features": {
         "ddos_protection": true,
-        "no_kyc": true
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 495,
-      "rf_checked_at": "2026-12-04T02:04:26.188222Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 0.0,
-      "reviews_count": 0,
-      "score_total": 0.0,
-      "score_breakdown": {},
-      "pros_summary": [],
-      "cons_summary": [],
-      "faq": [],
-      "fup_policy": "hard_cap",
-      "fup_details_ru": "Фиксированные квоты трафика по тарифам: от 1 ТБ (Тестовый/Nano) до 32 ТБ (XL). Публичного FUP-шейпа (в Мбит/с) не заявлено; AUP допускает соразмерные меры защиты общих ресурсов. Локации на витрине до авторизации не раскрываются.",
-      "tos_notes": {
-        "kyc_note": "Регистрация по email без заранее заявленного паспорта/телефона (могут отклонить заказ при непрохождении проверки оплаты)",
-        "kyc_required": false,
-        "refund_policy": "Право отказа для потребителей в течение 14 дней по /legal/cancellations (pro-rata удержание за оказанное время)",
-        "tos_url": "https://ux.cloud/legal/acceptable-use",
-        "trial_note": "Бесплатного триала нет (есть стартовый тариф Тестовый за 180 ₽/мес)",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "П. 2 AUP: личный VPN/туннель для собственных законных целей разрешён; публичные VPN/прокси, exit-ноды и перепродажа доступа запрещены без спецтарифа; отдельных SNI-правил нет"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-04T02:04:26.188222Z"
-    },
-    {
-      "id": "79a1c737-5c81-4721-8e66-fba40137feb9",
-      "slug": "cloudcore",
-      "name": "CloudCore",
-      "category": "web_hosting",
-      "subcategories": [
-        "cloud",
-        "vps",
-        "hourly"
-      ],
-      "logo_url": null,
-      "website_url": "https://cloudcore.ru",
-      "affiliate_url": "https://cloudcore.ru",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Облачный провайдер виртуальных серверов на OpenStack с NVMe-хранилищами, быстрым развёртыванием и оплатой в рублях.",
-      "summary_en": null,
-      "verdict_ru": "Локальная облачная платформа для веб-проектов, корпоративных сервисов и масштабируемых инстансов.",
-      "founded_year": 2021,
-      "min_price_rub": 59,
-      "min_price_usd": 0.62,
-      "locations": [
-        "RU"
-      ],
-      "payment_methods": [
-        "mir",
-        "sbp",
-        "crypto",
-        "invoice"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "ipv6": true,
-        "no_kyc": false,
-        "nvme": true,
-        "port_gbps": 1,
-        "vless_ready": false
-      },
-      "vpn_ready": false,
-      "rf_accessible": true,
-      "rf_ping_ms": 564,
-      "rf_checked_at": "2026-12-04T02:04:28.437734Z",
-      "uptime_pct": 99.92,
-      "avg_rating": 0.0,
-      "reviews_count": 0,
-      "score_total": 0.0,
-      "score_breakdown": {},
-      "pros_summary": [
-        "Архитектура OpenStack и NVMe-хранилища",
-        "Оплата в рублях и работа с юрлицами",
-        "Быстрое масштабирование ресурсов"
-      ],
-      "cons_summary": [
-        "Ограниченная география локаций",
-        "Небольшое количество публичных отзывов"
-      ],
-      "faq": [
-        {
-          "a": "На облачной платформе OpenStack с NVMe-дисками.",
-          "q": "На какой платформе работает CloudCore?"
-        }
-      ],
-      "fup_policy": "hard_cap",
-      "fup_details_ru": "Квотируемый трафик: 0.5–8 ТБ (IaaS Lite) и 2.5–60.5 ТБ (IaaS Highload); при исчерпании автоматически подключается +1 ТБ за 100 ₽. По п. 3.1 SLA на IaaS Lite нагрузка на ядро за 24 ч ограничена 10–50% (100% на Highload), диск — 100 IOPS, лимит процессов и сокетов.",
-      "tos_notes": {
-        "kyc_note": "Регистрация по email, но п. 4.1.7 оферты даёт право потребовать скан паспорта и селфи с паспортом в течение 7 дней (иначе блок)",
-        "kyc_required": true,
-        "refund_policy": "Манибэк отсутствует (п. 8.3.1, 8.5): при отказе клиента оплаченные средства и остаток баланса не возвращаются",
-        "tos_url": "https://cloudcore.ru/off.pdf",
-        "trial_note": "Публичного триала на сайте нет",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "Личный VPN прямо не упомянут, но запрещены Tor, сетевые сканеры, Java-приложения и потоковое вещание (п. 4.1.13–14); блокировки по требованиям органов РФ"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-04T02:04:28.437734Z"
-    },
-    {
-      "id": "1bf21464-e0b9-49a9-8a79-4866b0aea91d",
-      "slug": "waicore",
-      "name": "Waicore",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps",
-        "high_cpu"
-      ],
-      "logo_url": null,
-      "website_url": "https://waicore.com",
-      "affiliate_url": "https://waicore.com",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Европейский KVM VPS-провайдер на современных процессорах AMD Ryzen и NVMe-накопителях в Германии, Финляндии и Польше.",
-      "summary_en": null,
-      "verdict_ru": "Добротный выбор для производительных приложений и стабильных VPN-нод в Европе на свежем железе Ryzen.",
-      "founded_year": 2023,
-      "min_price_rub": 600,
-      "min_price_usd": 6.5,
-      "locations": [
-        "DE",
-        "FI",
-        "PL"
-      ],
-      "payment_methods": [
-        "visa_mc",
-        "crypto",
-        "invoice"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "ipv6": true,
-        "no_kyc": true,
-        "nvme": true,
-        "port_gbps": 1,
-        "red_atlas": {
-          "blocked": 1,
-          "has_cut": false,
-          "measured": 51,
-          "open_pct": 86.3,
-          "trend7": -0.2,
-          "updated_at": "2026-12-04T12:35:48.684702244+00:00",
-          "url": "https://atlas.redline.ac/h/waicore/"
-        },
-        "ripe_networks": {
-          "asns": [
-            213887,
-            219262
-          ],
-          "holder": "WAICORE-LTD WAIcore Ltd",
-          "ipv4_prefixes_count": 62,
-          "ipv6_prefixes_count": 11,
-          "sample_prefixes": [
-            "85.137.254.0/24",
-            "213.165.57.0/24",
-            "138.124.43.0/24",
-            "95.85.231.0/24",
-            "138.124.33.0/24",
-            "213.176.78.0/24",
-            "194.87.29.0/24",
-            "109.122.199.0/24"
-          ],
-          "updated_at": "2026-12-04T12:36:09.128921369+00:00"
-        },
-        "vless_ready": true
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 284,
-      "rf_checked_at": "2026-12-04T02:04:30.571942Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 0.0,
-      "reviews_count": 0,
-      "score_total": 0.0,
-      "score_breakdown": {},
-      "pros_summary": [
-        "Быстрые процессоры AMD Ryzen и NVMe-диски",
-        "Удачные локации для РФ: Финляндия, Польша, Германия",
-        "Быстрая выдача и чистая панель"
-      ],
-      "cons_summary": [
-        "Стартовая цена выше дискаунтеров (от ~6 €/мес)",
-        "Ограниченный выбор локаций за пределами 3 стран ЕС"
-      ],
-      "faq": [
-        {
-          "a": "Германия, Финляндия и Польша.",
-          "q": "В каких странах есть серверы Waicore?"
-        }
-      ],
-      "fup_policy": "hard_cap",
-      "fup_details_ru": "Включённый трафик: 20 ТБ (Study 200 Мбит/с), 50 ТБ (EPYC), 100 ТБ (Ryzen 9 9950X); сверх лимита тарифицируется по €1/ТБ без НДС (сброс 1-го числа в 00:00 UTC). По FUP запрещены постоянная 100% нагрузка CPU, непрерывные тесты диска и майнинг; порты 25/465/587 закрыты до KYC.",
-      "tos_notes": {
-        "kyc_note": "П. 3.2 ToS: компания вправе в любой момент запросить KYC (14 дней на предоставление); для открытия почтовых портов KYC обязателен",
-        "kyc_required": true,
-        "refund_policy": "Оплаты на 1 месяц не возвращаются; при оплате >1 мес возврат с пересчётом прошлых месяцев без скидки",
-        "tos_url": "https://waicore.com/ru/policy/fairuse",
-        "trial_note": "Бесплатного триала нет",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "Обычный VPN разрешён, но п. 8 fairuse / п. 6.6 ToS жёстко запрещают чужие домены/IP в SNI/dest/fallback (сканирование Censys → немедленный бан без возврата); нужен свой домен с DNS; блокировки РКН не компенсируются"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-04T12:36:09.128984Z"
-    },
-    {
-      "id": "ef35e044-d124-4da5-b62a-b44040d2a71b",
-      "slug": "senko",
-      "name": "Senko Digital",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps"
-      ],
-      "logo_url": null,
-      "website_url": "https://senko.digital",
-      "affiliate_url": "https://senko.digital/?ref=35773",
-      "promo_code": null,
-      "promo_text": "Бюджетные тарифы, тестовый период по запросу в поддержку",
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 3,
-      "ipv4_included": true,
-      "summary_ru": "Бюджетный VPS-хостер с возможностью получить тестовый период по запросу в службу поддержки.",
-      "summary_en": null,
-      "verdict_ru": "Недорогой вариант для старта; перед оплатой можно запросить тест через тикет.",
-      "founded_year": 2024,
-      "min_price_rub": 258,
-      "min_price_usd": 2.72,
-      "locations": [
-        "DE",
-        "FI",
-        "NL"
-      ],
-      "payment_methods": [
-        "crypto",
-        "usdt",
-        "visa_mc",
-        "paypal"
-      ],
-      "features": {
-        "no_kyc": true,
-        "red_atlas": {
-          "blocked": 1,
-          "has_cut": false,
-          "measured": 96,
-          "open_pct": 86.8,
-          "trend7": -0.7,
-          "updated_at": "2026-12-04T12:35:48.684161879+00:00",
-          "url": "https://atlas.redline.ac/h/senko/"
-        }
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 528,
-      "rf_checked_at": "2026-12-04T02:04:16.055767Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 0.0,
-      "reviews_count": 0,
-      "score_total": 0.0,
-      "score_breakdown": {},
-      "pros_summary": [],
-      "cons_summary": [],
-      "faq": [],
-      "fup_policy": "hard_cap",
-      "fup_details_ru": "Фиксированные квоты трафика на всех линейках: Budget — 4–8 ТБ (порт 125–250 Мбит/с), EPYC — 10–85 ТБ (1 Гбит/с), Ryzen 9 9950X — 12–54 ТБ (10 Гбит/с). В Разделе 4 AUP запрещено превышать лимиты Fair Use CPU и монетизировать полосу.",
-      "tos_notes": {
-        "kyc_note": "По умолчанию без KYC; при высоком риске или санкционных проверках могут запросить однократную верификацию Sumsub",
-        "kyc_required": false,
-        "refund_policy": "14 дней отказ для потребителей ЕС/Грузии/UK/Норвегии; добровольный возврат только за полные неиспользованные месяцы",
-        "tos_url": "https://senko.digital/ru/acceptable-use-policy",
-        "trial_note": "Бесплатный тест до 3 дней по тикету (до 8 vCPU, кроме линейки BUDGET)",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "Легальный VPN разрешён, но Категория B AUP прямо запрещает чужие домены в SNI/fallback для VPN/прокси (нужен свой домен); Tor exit, открытые прокси и чекеры запрещены"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-04T12:35:48.684251Z"
-    },
-    {
-      "id": "f43155f9-496a-4c61-9d9b-136ff00b32bc",
-      "slug": "kamatera",
-      "name": "Kamatera",
-      "category": "web_hosting",
-      "subcategories": [
-        "cloud",
-        "vps",
-        "enterprise",
-        "hourly",
-        "gpu"
-      ],
-      "logo_url": null,
-      "website_url": "https://kamatera.com",
-      "affiliate_url": "https://kamatera.com",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "free",
-      "hourly_billing": true,
-      "trial_days": 30,
-      "ipv4_included": true,
-      "summary_ru": "Глобальная облачная IaaS-платформа (с 1995 года) с 20+ дата-центрами по миру, посекундной/почасовой тарификацией и 30-дневным триалом.",
-      "summary_en": null,
-      "verdict_ru": "Мощный конструктор облачных серверов для международных проектов с точным выбором vCPU/RAM и бесплатным тестом на 30 дней.",
-      "founded_year": 1995,
-      "min_price_rub": 380,
-      "min_price_usd": 4.0,
-      "locations": [
-        "US",
-        "CA",
-        "NL",
-        "DE",
-        "GB",
-        "ES",
-        "IT",
-        "SE",
-        "RO",
-        "HK",
-        "JP",
-        "SG",
-        "AU",
-        "IL"
-      ],
-      "payment_methods": [
-        "visa_mc",
-        "paypal"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "ipv6": true,
-        "no_kyc": false,
-        "nvme": true,
-        "port_gbps": 10,
+        "has_nofup_plans": true,
+        "ipv6_free": true,
+        "looking_glass": true,
+        "nested_virt": true,
+        "port_10gbps": true,
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 16,
-          "open_pct": 97.9,
-          "trend7": 0.0,
-          "updated_at": "2026-12-04T12:35:48.677843725+00:00",
-          "url": "https://atlas.redline.ac/h/kamatera/"
+          "measured": 61,
+          "open_pct": 91.8,
+          "trend7": 4.8,
+          "updated_at": "2026-12-05T14:28:08.870855713+00:00",
+          "url": "https://atlas.redline.ac/h/h2nexus/"
         },
         "ripe_networks": {
           "asns": [
-            36007
+            215730
           ],
-          "holder": "KAMATERA - Kamatera, Inc.",
-          "ipv4_prefixes_count": 146,
-          "ipv6_prefixes_count": 19,
+          "holder": "H2NEXUS-AS H2NEXUS CLOUD SERVICES - FZCO",
+          "ipv4_prefixes_count": 51,
+          "ipv6_prefixes_count": 5,
           "sample_prefixes": [
-            "45.61.62.0/24",
-            "45.151.154.0/24",
-            "194.113.195.0/24",
-            "113.30.151.0/24",
-            "80.47.223.0/24",
-            "103.98.214.0/24",
-            "45.91.171.0/24",
-            "103.241.67.0/24"
+            "13.143.168.0/24",
+            "64.188.91.0/24",
+            "144.31.11.0/24",
+            "144.31.0.0/24",
+            "179.254.144.0/23",
+            "94.156.232.0/24",
+            "31.77.106.0/24",
+            "85.192.48.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.131259214+00:00"
+          "updated_at": "2026-12-05T14:28:58.849981394+00:00"
         },
-        "vless_ready": true
+        "stock_checked_at": "2026-12-05T03:31:55.950273+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 346,
-      "rf_checked_at": "2026-12-04T02:04:24.063530Z",
+      "rf_ping_ms": 452,
+      "rf_checked_at": "2026-12-05T03:31:55.950273Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Мощнейшее железо: Ryzen 7950X3D до 5.4 ГГц и Ryzen 9 9950X (подтверждено замером bench.sh 92/100, NVMe 1536 MB/s, пинг РФ 28 мс)",
+        "Ультрадоступный RED-PROMO в Германии за $1/мес (100 Мбит/с безлимит, /48 IPv6, nested virtualization, ISO до 10 ГБ, апгрейд до 4 CPU / 8 ГБ RAM / 4 Гбит/с)",
+        "Расширенная DDoS-защита (на дедиках базовая до 100 Гбит/с / 120 Mpps), бэкапы, DCImanager 6 / IPMI, Looking Glass и бесплатный тест на 15 минут",
+        "Полный root-доступ без ограничений по задачам, включая вложенную виртуализацию и свои ISO"
+      ],
+      "cons_summary": [
+        "На промо-тарифе RED-PROMO ($1/мес) нет техподдержки, Windows, RAID и возвратов, а также не работают скидки и реферальная программа",
+        "Невысокая средняя оценка на Hosting101 (3.5/5 по 2 отзывам) — стоит учитывать при выборе критичных продакшн-проектов"
+      ],
+      "faq": [
+        {
+          "a": "1 vCPU, 1 ГБ RAM, 10 ГБ NVMe, 1 IPv4 + /48 IPv6, безлимит до 100 Мбит/с и расширенная DDoS-защита в Германии, вложенная виртуализация и загрузка ISO до 10 ГБ. Ограничения: без техподдержки, без Windows, без RAID, без возврата средств и понижения ресурсов.",
+          "q": "Что входит в промо-тариф RED-PROMO за $1/мес и какие у него ограничения?"
+        },
+        {
+          "a": "Используются разогнанные AMD Ryzen 7950X3D (до 5.4 ГГц на всех ядрах) и AMD Ryzen 9 9950X, а также выделенные серверы Intel Xeon E-2388G в Варшаве (до 5.10 ГГц, 10 Гбит/с).",
+          "q": "На каких процессорах работают серверы H2NEXUS?"
+        },
+        {
+          "a": "На главной странице сайта доступна кнопка получения бесплатного тестового сервера на 15 минут, а также публичный Looking Glass и Telegram-бот rdp.bot.",
+          "q": "Есть ли бесплатный тест перед покупкой?"
+        },
+        {
+          "a": "Базовый [WAW] E-2388G ($99/мес) включает 30 ТБ на порту 10 Гбит/с (далее $1/ТБ по преобладающему направлению), а версия 10G Unmetered ($780/мес) не имеет ограничений по объёму.",
+          "q": "Как считается трафик на выделенных серверах в Польше?"
+        }
+      ],
+      "fup_policy": "none",
+      "fup_details_ru": "Линейка [Германия] RED-PROMO ($1/мес) даёт безлимитный канал 100 Мбит/с без квоты. На RED-8/16/32 порт 1 Гбит/с безлимит с гарантированной полосой 100 Мбит/с (33 ТБ). На выделенном сервере [WAW] E-2388G ($99/мес) включено 30 ТБ на 10 Гбит/с (далее $1/ТБ по преобладающему направлению), либо доступен чистый 10G Unmetered ($780/мес).",
+      "tos_notes": {
+        "asn_note": "AS215730 (H2NEXUS CLOUD SERVICES - FZCO).",
+        "promo_policy": "На RED-PROMO ($1/мес) не предоставляются техподдержка, Windows, возврат средств и гарантия RAID; возможен апгрейд до 4 vCPU / 8 ГБ / 120 ГБ / 4 Гбит/с.",
+        "vpn_policy": "Полный root-доступ и отсутствие ограничений на задачи (подходит для VPN и прокси); доступна расширенная DDoS-защита и /48 IPv6 на RED-PROMO."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 1,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:58.850119Z"
+    },
+    {
+      "id": "eb18561b-24af-4953-803a-be965b396fd5",
+      "slug": "turtleguard",
+      "name": "TurtleGuard Cloud",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high",
+        "game",
+        "ddos"
+      ],
+      "logo_url": null,
+      "website_url": "https://turtleguard.cloud",
+      "affiliate_url": "https://turtleguard.cloud/register?ref=6NZHQXBB",
+      "promo_code": null,
+      "promo_text": "Германия, Россия (слабый ТСПУ), Амстердам, Польша",
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 7,
+      "ipv4_included": true,
+      "summary_ru": "Платформа DDoS-фильтрации (5 узлов, 99.95% SLA, 7 дней бесплатно для первого сайта), облачные VPS ($6–$128/мес в DE, PL, CA, NL и RU с 9 свежими образами вплоть до Ubuntu 26.04 LTS и Debian 13), защита TCP/UDP/Minecraft/SSH/RDP от $5–$7/мес и игровые серверы от $4.49/мес.",
+      "summary_en": "DDoS mitigation platform (5 scrubbing nodes, 99.95% SLA, 7-day free trial for first website), KVM VPS ($6–$128/mo across DE, PL, CA, NL, RU with 9 OS templates including Ubuntu 26.04 LTS and Debian 13), TCP/UDP/Minecraft/SSH/RDP protection from $5–$7/mo, and game servers from $4.49/mo.",
+      "verdict_ru": "Универсальная экосистема для защищённых веб-проектов, игровых серверов и KVM VPS без скрытого FUP. Для фильтрации сайтов есть 5 узлов, SLA 99.95% и 7-дневный триал. Важно: сервис DDoS-защиты TCP/UDP запрещено использовать в качестве входной точки для VPN или прокси.",
+      "founded_year": 2024,
+      "min_price_rub": 429,
+      "min_price_usd": 4.49,
+      "locations": [
+        "DE",
+        "PL",
+        "CA",
+        "NL",
+        "RU"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "filter_nodes": 5,
+        "game_hosting": true,
+        "has_nofup_plans": true,
+        "no_kyc": true,
+        "os_images": 9,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 18,
+          "open_pct": 77.3,
+          "trend7": -11.6,
+          "updated_at": "2026-12-05T14:28:08.882889576+00:00",
+          "url": "https://atlas.redline.ac/h/turtleguard/"
+        },
+        "sla_pct": 99.95,
+        "stock_checked_at": "2026-12-05T03:31:58.658015+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 345,
+      "rf_checked_at": "2026-12-05T03:31:58.658015Z",
       "uptime_pct": 99.95,
       "avg_rating": 0.0,
       "reviews_count": 0,
       "score_total": 0.0,
       "score_breakdown": {},
       "pros_summary": [
-        "30-дневный бесплатный триал до $100 на тест",
-        "Точный калькулятор CPU/RAM/диска и почасовая оплата",
-        "Глобальная сеть дата-центров с 10 Гбит/с каналами"
+        "5 узлов DDoS-фильтрации L3/L4/L7 с договорной доступностью 99.95% и 7 днями бесплатно для первого сайта",
+        "Широкая линейка KVM VPS от 1 до 12 vCPU ($6–$128/мес) с 9 актуальными Linux-образами (вплоть до Ubuntu 26.04 LTS и Debian 13)",
+        "Отдельная защита TCP/UDP/SSH/RDP ($7/мес) и Minecraft Java/Bedrock ($5/мес)",
+        "Игровые серверы (Minecraft, CS2, Rust, Valheim, ARK) в Польше со своим IPv4 и DDoS-защитой от $4.49/мес"
       ],
       "cons_summary": [
-        "Требуется зарубежная банковская карта для регистрации",
-        "Не принимает СБП и криптовалюту"
+        "Защиту TCP/UDP запрещено использовать как вход для VPN или прокси (нарушителей приостанавливают)",
+        "Часть локаций VPS (например, Амстердам, Москва, Франкфурт 50G) периодически находятся в ожидании пополнения",
+        "Биллинг и цены привязаны к доллару США"
       ],
       "faq": [
         {
-          "a": "Да, новым пользователям предоставляется 30-дневный триал при привязке зарубежной карты.",
-          "q": "Есть ли бесплатный тест у Kamatera?"
+          "a": "В панели создания сервера доступны Франкфурт (DE), Варшава (PL), Монреаль (CA), Амстердам (NL) и Москва (RU). Наличие в отдельных регионах (NL, RU, DE 50G) зависит от пополнения пула.",
+          "q": "Какие локации VPS есть у TurtleGuard Cloud?"
+        },
+        {
+          "a": "Нет. В правилах сервиса прямо указано, что защита TCP/UDP предназначена для игровых серверов и сервисов — использовать её как вход для VPN или прокси запрещено.",
+          "q": "Можно ли запускать VPN через DDoS-защиту TCP/UDP?"
+        },
+        {
+          "a": "Доступны Minecraft Java и Bedrock от $4.49/мес, CS2 и Valheim от $7.99/мес, Rust и ARK: Survival Ascended от $14.99/мес в Польше со своим IPv4 и DDoS-защитой.",
+          "q": "Какие игровые серверы можно арендовать и сколько стоит?"
+        },
+        {
+          "a": "Да, на главном сайте заявлены 7 дней бесплатно для защиты первого сайта с договорной доступностью 99.95% через 5 узлов фильтрации.",
+          "q": "Есть ли бесплатный тестовый период?"
         }
       ],
-      "fup_policy": "hard_cap",
-      "fup_details_ru": "Включено 5 ТБ/мес (в Гонконге — 1 ТБ/мес), перерасход $0.01/ГБ. Критичное правило ToS для VPN: если входящий трафик >33% от общего (соотношение Tx:Rx < 2:1), тарифицируется весь трафик целиком. Есть также режим unmetered 50 Мбит/с.",
+      "fup_policy": "none",
+      "fup_details_ru": "На VPS-линейке безлимитный трафик без квоты по ТБ и без шейпа скорости. Сервис DDoS-фильтрации TCP/UDP предназначен строго для защиты серверов и приложений (использовать его как вход для VPN/прокси запрещено правилами).",
       "tos_notes": {
-        "kyc_note": "Обязательна верификация банковской карты (3D Secure) или prepaid-депозит $10",
-        "kyc_required": true,
-        "refund_policy": "Prepaid-депозит $10 возвращается при отмене в течение 30 дней; для активных подписок возвратов за трафик нет",
-        "tos_url": "https://www.kamatera.com/tos/",
-        "trial_note": "30-дневный бесплатный триал до $100 (1 сервер)",
+        "ddos_policy": "Защита сайтов (5 узлов, SLA 99.95%, 7 дней бесплатно), Minecraft Java/Bedrock ($5/мес), SSH/RDP/TCP/UDP ($7/мес).",
+        "kyc_note": "Регистрация только по email и паролю, без паспорта и телефона",
+        "kyc_required": false,
+        "refund_policy": "7 дней бесплатного тестирования DDoS-защиты для первого сайта; списание за VPS и игровые серверы идёт помесячно с баланса.",
+        "tos_url": "https://turtleguard.cloud/terms",
+        "trial_note": "7 дней бесплатно на защиту первого сайта; для VPS — манибэк 7 дней",
         "verified_at": "03.12.2026",
-        "vpn_policy": "VPN разрешён (официальный Use Case), но при входящем трафике >33% от общего биллится весь объём; майнинг запрещён"
+        "vpn_policy": "Обычные VPS без FUP, однако использовать DDoS-фильтрацию TCP/UDP как вход для VPN или прокси строго запрещено правилами сервиса."
       },
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:09.131339Z"
+      "updated_at": "2026-12-05T14:28:08.882967Z"
     },
     {
       "id": "40c42d7e-b289-4405-95e7-04c2b22abe0a",
@@ -3458,16 +3574,18 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 5,
-          "open_pct": 80.0,
-          "trend7": 5.0,
-          "updated_at": "2026-12-04T12:35:48.688682514+00:00",
+          "open_pct": 78.6,
+          "trend7": -1.4,
+          "updated_at": "2026-12-05T14:28:08.884458212+00:00",
           "url": "https://atlas.redline.ac/h/soulful/"
-        }
+        },
+        "stock_checked_at": "2026-12-05T03:32:00.626568+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 268,
-      "rf_checked_at": "2026-12-04T02:04:18.060557Z",
+      "rf_ping_ms": 230,
+      "rf_checked_at": "2026-12-05T03:32:00.626568Z",
       "uptime_pct": 99.9,
       "avg_rating": 0.0,
       "reviews_count": 0,
@@ -3490,123 +3608,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:35:48.688735Z"
-    },
-    {
-      "id": "c9889583-5bec-4661-afe9-5fff29e8cc46",
-      "slug": "hostvds",
-      "name": "HostVDS",
-      "category": "vpn_vps",
-      "subcategories": [
-        "cloud",
-        "vps",
-        "budget",
-        "hourly"
-      ],
-      "logo_url": null,
-      "website_url": "https://hostvds.com",
-      "affiliate_url": "https://hostvds.com/?affiliate_uuid=0f39602f-0603-4f50-be2e-28abf0850cda",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "free",
-      "hourly_billing": true,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Бюджетный облачный хостинг с безлимитным трафиком в Нидерландах, Литве и Гонконге.",
-      "summary_en": null,
-      "verdict_ru": "Лучшие локации — Литва, Нидерланды и Гонконг с безлимитом; остальные локации менее предсказуемы.",
-      "founded_year": 2019,
-      "min_price_rub": 149,
-      "min_price_usd": 1.6,
-      "locations": [
-        "LV",
-        "FI",
-        "NL",
-        "FR",
-        "US",
-        "HK"
-      ],
-      "payment_methods": [
-        "mir",
-        "crypto",
-        "usdt",
-        "visa_mc"
-      ],
-      "features": {
-        "ddos_protection": false,
-        "ipv6": true,
-        "no_kyc": true,
-        "nvme": true,
-        "port_gbps": 1,
-        "red_atlas": {
-          "blocked": 0,
-          "has_cut": false,
-          "measured": 174,
-          "open_pct": 88.5,
-          "trend7": -0.3,
-          "updated_at": "2026-12-04T12:35:48.681785061+00:00",
-          "url": "https://atlas.redline.ac/h/hostvds/"
-        },
-        "ripe_networks": {
-          "asns": [
-            209372
-          ],
-          "holder": "WSTelecom_Customers WS Telecom Inc",
-          "ipv4_prefixes_count": 278,
-          "ipv6_prefixes_count": 13,
-          "sample_prefixes": [
-            "178.171.124.0/23",
-            "158.46.155.0/24",
-            "158.46.168.0/22",
-            "178.171.88.0/24",
-            "193.56.22.0/24",
-            "45.130.185.0/24",
-            "178.171.127.0/24",
-            "92.240.217.0/24"
-          ],
-          "updated_at": "2026-12-04T12:36:09.122264584+00:00"
-        },
-        "vless_ready": true
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 449,
-      "rf_checked_at": "2026-12-04T02:04:08.854672Z",
-      "uptime_pct": 99.85,
-      "avg_rating": 0.0,
-      "reviews_count": 0,
-      "score_total": 0.0,
-      "score_breakdown": {},
-      "pros_summary": [
-        "Сверхнизкие цены (от 1.49 €/мес) и почасовой биллинг",
-        "Полноценный OpenStack: S3, балансировщики, Floating IP",
-        "Оплата криптовалютой без сложного KYC"
-      ],
-      "cons_summary": [
-        "На младших тарифах ограничен канал (от 50 Мбит/с) и квота трафика",
-        "Самостоятельное администрирование без управляемой поддержки"
-      ],
-      "faq": [
-        {
-          "a": "Стартовые инстансы начинаются примерно от 1.49 € в месяц с почасовым списанием.",
-          "q": "Сколько стоит самый дешёвый сервер у HostVDS?"
-        }
-      ],
-      "fup_policy": "soft_shape",
-      "fup_details_ru": "На Burstable и Highload включено 0.5 ТБ за каждый $1/€ стоимости (вход+исход), доп. трафик $1/€1 за 1 ТБ. На High Frequency трафик безлимитный (1 Гбит/с); можно докупить безлимитный shared-канал (100M за $0.49, 1G за $0.99, 10G за $1.99). По Shared Network FUP при пиках возможен шейп.",
-      "tos_notes": {
-        "kyc_note": "Регистрация по email/Google/GitHub/Telegram; по ToS обязательны актуальные контакты (ФИО, адрес, телефон)",
-        "kyc_required": false,
-        "refund_policy": "30-Day Money Back Guarantee для новых клиентов на первый заказ VPS/VDS; почасовой биллинг при удалении ВМ",
-        "tos_url": "https://hostvds.com/knowledge/5",
-        "trial_note": "Бесплатного триала нет (есть +5% к первому пополнению по промокоду HVDSFT5)",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "Явного запрета личного VPN/прокси в AUP нет; запрещены P2P/торренты, snowshoe-спам с туннелями, высокая постоянная нагрузка CPU"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-04T12:36:09.122462Z"
+      "updated_at": "2026-12-05T14:28:08.884536Z"
     },
     {
       "id": "f1013f11-5866-4c4c-a18b-730fb0caf282",
@@ -3668,22 +3670,24 @@
           "ipv6_prefixes_count": 0,
           "sample_prefixes": [
             "79.182.39.0/24",
-            "82.27.77.0/24",
-            "13.141.51.0/24",
-            "164.37.224.0/24",
-            "79.182.70.0/24",
-            "169.40.112.0/24",
             "82.139.231.0/24",
-            "195.206.235.0/24"
+            "79.182.70.0/24",
+            "195.206.235.0/24",
+            "82.27.77.0/24",
+            "164.37.224.0/24",
+            "13.141.51.0/24",
+            "169.40.112.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.124221977+00:00"
+          "updated_at": "2026-12-05T14:28:58.811636077+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:32:08.894103+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 469,
-      "rf_checked_at": "2026-12-04T02:04:06.723030Z",
+      "rf_ping_ms": 593,
+      "rf_checked_at": "2026-12-05T03:32:08.894103Z",
       "uptime_pct": 99.8,
       "avg_rating": 0.0,
       "reviews_count": 0,
@@ -3718,7 +3722,114 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:09.124296Z"
+      "updated_at": "2026-12-05T14:28:58.811988Z"
+    },
+    {
+      "id": "23df124a-8430-4696-948f-84f0863bc120",
+      "slug": "datagio",
+      "name": "Datagio",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high",
+        "dedicated"
+      ],
+      "logo_url": null,
+      "website_url": "https://datagio.net",
+      "affiliate_url": "https://datagio.net/auth/register?ref=e1245bcc",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Провайдер виртуальных и выделенных серверов (ООО «ДАТАГИО», г. Ереван) с 5 европейскими дата-центрами: Германия (Equinix GmbH), Польша (MEVSPACE), Нидерланды (SkyLink Data Center B.V.), Эстония (Infonet DC OÜ) и Финляндия. Тарифы стартуют от 330 ₽/мес на AMD Ryzen 9 5950X, с портом 1 Гбит/с, квотами трафика от 6 до 60 ТБ/мес, базовой AntiDDoS-защитой, Looking Glass (lg.datagio.net) и выдачей за ~2 минуты.",
+      "summary_en": "VPS and dedicated server provider (Datagio LLC, Yerevan) operating across 5 European datacenters: Germany (Equinix), Poland (MEVSPACE), Netherlands (SkyLink), Estonia (Infonet DC), and Finland. Features AMD Ryzen 9 5950X nodes from 330 RUB/mo, 1 Gbps port, 6–60 TB monthly traffic quotas, basic AntiDDoS, and Looking Glass.",
+      "verdict_ru": "Широкая европейская география (DE Equinix, PL MEVSPACE, NL SkyLink, EE Infonet, FI) на AMD Ryzen 9 5950X, низкий порог входа от 330 ₽/мес, базовая защита от DDoS и рублёвая оплата (Мир/СБП/крипта). При этом в рейтинге Bedolaga у провайдера низкая оценка (27% / 1.35 из 5 по 128 реакциям) с жалобами на простои, CPU steal и работу поддержки — имеет смысл брать на 1 месяц для теста и обязательно прогонять bench.sh.",
+      "founded_year": null,
+      "min_price_rub": 330,
+      "min_price_usd": 3.45,
+      "locations": [
+        "DE",
+        "PL",
+        "NL",
+        "EE",
+        "FI"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "crypto",
+        "card_intl"
+      ],
+      "features": {
+        "cpu_family": "AMD Ryzen 9 5950X",
+        "ddos_protection": true,
+        "dedicated_available": true,
+        "looking_glass": "https://lg.datagio.net",
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 10,
+          "open_pct": 84.8,
+          "trend7": 4.8,
+          "updated_at": "2026-12-05T14:28:08.882035075+00:00",
+          "url": "https://atlas.redline.ac/h/datagio/"
+        },
+        "rf_payments": true,
+        "stock_checked_at": "2026-12-05T03:32:02.598137+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 124,
+      "rf_checked_at": "2026-12-05T03:32:02.598137Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "5 европейских дата-центров на выбор: Германия (Equinix), Польша (MEVSPACE), Нидерланды (SkyLink), Эстония (Infonet) и Финляндия",
+        "Процессоры AMD Ryzen 9 5950X с Datacenter NVMe, портом 1 Гбит/с и стартом от 330 ₽/мес",
+        "Базовая AntiDDoS-защита, выдача сервера за ~2 минуты и собственный Looking Glass (lg.datagio.net)",
+        "Оплата из РФ картами Мир, через СБП и криптовалютой (юрлицо ООО «ДАТАГИО» в Армении)"
+      ],
+      "cons_summary": [
+        "Низкая оценка сообщества в Bedolaga VPS Rating (1.35/5 по 128 реакциям): пользователи отмечали простои, CPU steal и обращения в поддержку",
+        "Ограниченные месячные квоты трафика (от 6 ТБ на DE-1 до 60 ТБ на DE-5)",
+        "Мало независимых отзывов на международных площадках (единичные оценки на Trustpilot)"
+      ],
+      "faq": [
+        {
+          "a": "В панели заказа доступны Германия (Equinix GmbH), Польша (MEVSPACE), Нидерланды (SkyLink Data Center B.V.), Эстония (Infonet DC OÜ) и Финляндия.",
+          "q": "В каких дата-центрах размещены серверы Datagio?"
+        },
+        {
+          "a": "На линейке DE (например, DE-4 и DE-5) используются процессоры AMD Ryzen 9 5950X, память DDR4, SSD Datacenter NVMe, порт 1 Гбит/с с квотой 6–60 ТБ/мес и базовой AntiDDoS-защитой.",
+          "q": "Какое железо и сеть используются на тарифах VPS?"
+        },
+        {
+          "a": "У провайдера есть собственный Looking Glass по адресу lg.datagio.net для проверки трассировок и пинга до локаций.",
+          "q": "Как проверить пинг и маршрутизацию перед покупкой?"
+        },
+        {
+          "a": "В рейтинге Bedolaga у Datagio 27% положительных реакций (1.35/5 по 128 реакциям — встречаются жалобы на простои и CPU steal), на Trustpilot отзывов пока единицы, поэтому лучше брать минимальный период (1 месяц) и прогонять замер bench.sh.",
+          "q": "Что говорят отзывы о Datagio?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Выделенная месячная квота трафика на порту 1 Гбит/с: от 6 ТБ/мес на стартовом DE-1 до 36 ТБ на DE-4 и 60 ТБ на DE-5.",
+      "tos_notes": {
+        "ddos_policy": "Включена базовая AntiDDoS-защита на виртуальных серверах.",
+        "legal_entity": "ООО «ДАТАГИО», Рег. номер 999.110.1630024, ИНН 02962337, Республика Армения, г. Ереван, ул. П. Бузанда, д. 217, здание 239, 0010",
+        "looking_glass": "https://lg.datagio.net",
+        "vpn_policy": "Подходит для личных VPN и проектов; рекомендуется тестировать на 1 месяц и проверять CPU Steal на выбранной ноде."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:08.882133Z"
     },
     {
       "id": "559a81e6-8130-4f6c-9563-8622175ee7d7",
@@ -3769,9 +3880,9 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 142,
-          "open_pct": 89.0,
-          "trend7": 1.9,
-          "updated_at": "2026-12-04T12:35:48.681083290+00:00",
+          "open_pct": 86.8,
+          "trend7": -2.4,
+          "updated_at": "2026-12-05T14:28:08.876630209+00:00",
           "url": "https://atlas.redline.ac/h/xorek/"
         },
         "ripe_networks": {
@@ -3782,23 +3893,25 @@
           "ipv4_prefixes_count": 254,
           "ipv6_prefixes_count": 37,
           "sample_prefixes": [
-            "45.155.68.0/24",
-            "194.93.51.0/24",
-            "77.83.246.0/24",
-            "138.124.244.0/24",
-            "130.49.219.0/24",
+            "185.182.131.0/24",
+            "87.120.222.0/24",
+            "185.68.187.0/24",
+            "45.140.204.0/24",
+            "185.39.207.0/24",
+            "178.130.47.0/24",
             "147.45.86.0/24",
-            "185.73.180.0/24",
-            "147.45.200.0/23"
+            "141.98.234.0/24"
           ],
-          "updated_at": "2026-12-04T12:36:09.125049896+00:00"
+          "updated_at": "2026-12-05T14:28:58.842510037+00:00"
         },
+        "stock_checked_at": "2026-12-05T03:32:10.897339+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 666,
-      "rf_checked_at": "2026-12-04T02:04:11.164216Z",
+      "rf_ping_ms": 362,
+      "rf_checked_at": "2026-12-05T03:32:10.897339Z",
       "uptime_pct": 99.88,
       "avg_rating": 0.0,
       "reviews_count": 0,
@@ -3832,7 +3945,522 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:36:09.125129Z"
+      "updated_at": "2026-12-05T14:28:58.842687Z"
+    },
+    {
+      "id": "47486f4a-e722-44c9-8f57-9a46ace97b81",
+      "slug": "hshp",
+      "name": "HSHP",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://hshp.host",
+      "affiliate_url": "https://hshp.host/?from=150640",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Провайдер виртуальных и выделенных серверов (с 2021 года) с локациями во Франкфурте (AMD EPYC от 320 ₽/мес, 500 Мбит/с, без IPv6) и Хельсинки (AMD Ryzen от 700 ₽/мес, 500 Мбит/с, бесплатный /64 IPv6, доп. IPv4 за 100 ₽/мес). Поддерживает скидки за период 3/6/12 мес (-5%/-10%/-15%), широкий выбор ОС вплоть до Debian 13, Ubuntu 24.04, Windows Server 2025 и FreeBSD 14 ZFS, а также заявленную AntiDDoS-защиту до 2 Тбит/с.",
+      "summary_en": "VPS and dedicated server provider (since 2021) with locations in Frankfurt (AMD EPYC from 320 RUB/mo, 500 Mbps, no IPv6) and Helsinki (AMD Ryzen from 700 RUB/mo, 500 Mbps, free /64 IPv6), RUB billing, up to 15% prepay discounts, and OS images up to Debian 13 and Windows Server 2025.",
+      "verdict_ru": "Привлекательные цены в рублях на Франкфурт EPYC (от 320 ₽) и Хельсинки Ryzen (от 700 ₽) с богатым выбором свежих ОС и скидками до 15%, однако в пользовательских отзывах (Яндекс Браузер, Bedolaga 2.70/5) регулярно встречаются жалобы на задержки выдачи серверов по несколько суток вместо обещанных 120 секунд, отказы в возврате средств даже на баланс и перевод поддержки на бота. Подходит только для некритичных задач с учётом этих рисков.",
+      "founded_year": 2021,
+      "min_price_rub": 320,
+      "min_price_usd": 3.35,
+      "locations": [
+        "DE",
+        "FI"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "crypto"
+      ],
+      "features": {
+        "ddos_capacity": "до 2 Тбит/с",
+        "ddos_protection": true,
+        "dedicated_available": true,
+        "ipv6_free": true,
+        "prepay_discount_max_pct": 15,
+        "rf_payments": true,
+        "stock_checked_at": "2026-12-05T03:32:06.607283+00:00",
+        "stock_status": "available",
+        "windows_available": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 180,
+      "rf_checked_at": "2026-12-05T03:32:06.607283Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Доступные тарифы в рублях: Франкфурт на AMD EPYC от 320 ₽/мес и Хельсинки на AMD Ryzen от 700 ₽/мес",
+        "Широкий выбор свежих ОС (Debian 13, Ubuntu 24.04, Windows Server 2025, Alma/Rocky/Oracle Linux, FreeBSD 14 ZFS)",
+        "Бесплатная подсеть IPv6 /64 в Хельсинки, доп. IPv4 за 100 ₽/мес и скидки при оплате на 3/6/12 мес (-5% / -10% / -15%)",
+        "Заявленная AntiDDoS-фильтрация до 2 Тбит/с и удобный современный интерфейс панели"
+      ],
+      "cons_summary": [
+        "Много негативных отзывов (Яндекс, Bedolaga 2.70/5): жалобы на выдачу VPS по 2+ суток вместо обещанных 120 секунд",
+        "Жёсткий отказ в возвратах средств на баланс и жалобы на неэффективную поддержку (перевод на бота)",
+        "Реальный порт в панели заказа VPS — 500 Мбит/с (при заявленных на главной «до 1 Гбит/с»), а в локации DE отсутствует IPv6"
+      ],
+      "faq": [
+        {
+          "a": "В актуальной панели заказа доступны Франкфурт (Германия, AMD EPYC от 320 ₽/мес) и Хельсинки (Финляндия, AMD Ryzen от 700 ₽/мес).",
+          "q": "Какие локации и процессоры сейчас доступны при заказе VPS в HSHP?"
+        },
+        {
+          "a": "На всех тарифах в панели заказа указан порт 500 Мбит/с. В Хельсинки бесплатно выдаётся подсеть /64 IPv6 (доп. IPv4 стоит 100 ₽/мес), а во Франкфурте IPv6 на базовой линейке DE-E отсутствует.",
+          "q": "Какая скорость порта и что с IPv6?"
+        },
+        {
+          "a": "Доступны Debian 11/12/13, Ubuntu 20.04/22.04/24.04, Windows Server 2019 RUS/2022/2025, CentOS 9 Stream, AlmaLinux 8/9, Rocky Linux 8/9, Oracle Linux 8/9 и FreeBSD 13/14 ZFS.",
+          "q": "Какие ОС можно установить в панели HSHP?"
+        },
+        {
+          "a": "В отзывах на сайтах и в Яндекс Браузере пользователи отмечают задержки выдачи серверов до 2+ суток после оплаты (вместо заявленных 120 секунд), отказы в возврате на баланс и ответы бота вместо живой поддержки.",
+          "q": "На что чаще всего жалуются клиенты HSHP?"
+        }
+      ],
+      "fup_policy": "none",
+      "fup_details_ru": "На главной странице заявлен безлимитный трафик и канал до 1 Гбит/с, однако в актуальной панели заказа VPS порт зафиксирован на 500 Мбит/с в обеих локациях (Франкфурт и Хельсинки).",
+      "tos_notes": {
+        "billing_notes": "Оплата в рублях (Мир, СБП, ЮMoney) и криптой; скидки при оплате на 3/6/12 мес (-5%/-10%/-15%), доп. IPv4 — 100 ₽/мес.",
+        "refund_policy": "По отзывам клиентов возврат средств (даже на внутренний баланс) предоставляется только при подтверждённой неработоспособности по вине хостера.",
+        "vpn_policy": "Подходит для личных мостов, ботов и некритичных узлов; перед долгой арендой рекомендуется проверять стабильность ноды."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:32:06.607283Z"
+    },
+    {
+      "id": "ef35e044-d124-4da5-b62a-b44040d2a71b",
+      "slug": "senko",
+      "name": "Senko Digital",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://senko.digital",
+      "affiliate_url": "https://senko.digital/?ref=35773",
+      "promo_code": null,
+      "promo_text": "Бюджетные тарифы, тестовый период по запросу в поддержку",
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 3,
+      "ipv4_included": true,
+      "summary_ru": "Бюджетный VPS-хостер с возможностью получить тестовый период по запросу в службу поддержки.",
+      "summary_en": null,
+      "verdict_ru": "Недорогой вариант для старта; перед оплатой можно запросить тест через тикет.",
+      "founded_year": 2024,
+      "min_price_rub": 258,
+      "min_price_usd": 2.72,
+      "locations": [
+        "DE",
+        "FI",
+        "NL"
+      ],
+      "payment_methods": [
+        "crypto",
+        "usdt",
+        "visa_mc",
+        "paypal"
+      ],
+      "features": {
+        "no_kyc": true,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 96,
+          "open_pct": 89.9,
+          "trend7": 2.4,
+          "updated_at": "2026-12-05T14:28:08.874161605+00:00",
+          "url": "https://atlas.redline.ac/h/senko/"
+        },
+        "stock_checked_at": "2026-12-05T03:32:13.459585+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 943,
+      "rf_checked_at": "2026-12-05T03:32:13.459585Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [],
+      "cons_summary": [],
+      "faq": [],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Фиксированные квоты трафика на всех линейках: Budget — 4–8 ТБ (порт 125–250 Мбит/с), EPYC — 10–85 ТБ (1 Гбит/с), Ryzen 9 9950X — 12–54 ТБ (10 Гбит/с). В Разделе 4 AUP запрещено превышать лимиты Fair Use CPU и монетизировать полосу.",
+      "tos_notes": {
+        "kyc_note": "По умолчанию без KYC; при высоком риске или санкционных проверках могут запросить однократную верификацию Sumsub",
+        "kyc_required": false,
+        "refund_policy": "14 дней отказ для потребителей ЕС/Грузии/UK/Норвегии; добровольный возврат только за полные неиспользованные месяцы",
+        "tos_url": "https://senko.digital/ru/acceptable-use-policy",
+        "trial_note": "Бесплатный тест до 3 дней по тикету (до 8 vCPU, кроме линейки BUDGET)",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "Легальный VPN разрешён, но Категория B AUP прямо запрещает чужие домены в SNI/fallback для VPN/прокси (нужен свой домен); Tor exit, открытые прокси и чекеры запрещены"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:08.874235Z"
+    },
+    {
+      "id": "e884a727-84c1-4fb4-8e0b-762d901314c1",
+      "slug": "ux-cloud",
+      "name": "UX.Cloud",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://ux.cloud",
+      "affiliate_url": "https://ux.cloud/register?ref=I4VUWS0E",
+      "promo_code": null,
+      "promo_text": "Предзаказ — получение собственной подсети для доступности из РФ",
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Новый облачный провайдер на стадии запуска (предзаказ): оформляется собственная подсеть с прямой доступностью из РФ.",
+      "summary_en": null,
+      "verdict_ru": "Перспективный хостер в предзаказе со своей именной подсетью под доступность из РФ.",
+      "founded_year": 2026,
+      "min_price_rub": 180,
+      "min_price_usd": 1.9,
+      "locations": [
+        "DE",
+        "NL",
+        "RU"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "card_rf",
+        "crypto"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "no_kyc": true,
+        "stock_checked_at": "2026-12-05T03:32:04.72351+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 479,
+      "rf_checked_at": "2026-12-05T03:32:04.723510Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [],
+      "cons_summary": [],
+      "faq": [],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Фиксированные квоты трафика по тарифам: от 1 ТБ (Тестовый/Nano) до 32 ТБ (XL). Публичного FUP-шейпа (в Мбит/с) не заявлено; AUP допускает соразмерные меры защиты общих ресурсов. Локации на витрине до авторизации не раскрываются.",
+      "tos_notes": {
+        "kyc_note": "Регистрация по email без заранее заявленного паспорта/телефона (могут отклонить заказ при непрохождении проверки оплаты)",
+        "kyc_required": false,
+        "refund_policy": "Право отказа для потребителей в течение 14 дней по /legal/cancellations (pro-rata удержание за оказанное время)",
+        "tos_url": "https://ux.cloud/legal/acceptable-use",
+        "trial_note": "Бесплатного триала нет (есть стартовый тариф Тестовый за 180 ₽/мес)",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "П. 2 AUP: личный VPN/туннель для собственных законных целей разрешён; публичные VPN/прокси, exit-ноды и перепродажа доступа запрещены без спецтарифа; отдельных SNI-правил нет"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:32:04.723510Z"
+    },
+    {
+      "id": "1bf21464-e0b9-49a9-8a79-4866b0aea91d",
+      "slug": "waicore",
+      "name": "Waicore",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "high_cpu"
+      ],
+      "logo_url": null,
+      "website_url": "https://waicore.com",
+      "affiliate_url": "https://waicore.com",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Европейский KVM VPS-провайдер на современных процессорах AMD Ryzen и NVMe-накопителях в Германии, Финляндии и Польше.",
+      "summary_en": null,
+      "verdict_ru": "Добротный выбор для производительных приложений и стабильных VPN-нод в Европе на свежем железе Ryzen.",
+      "founded_year": 2023,
+      "min_price_rub": 600,
+      "min_price_usd": 6.5,
+      "locations": [
+        "DE",
+        "FI",
+        "PL"
+      ],
+      "payment_methods": [
+        "visa_mc",
+        "crypto",
+        "invoice"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "ipv6": true,
+        "no_kyc": true,
+        "nvme": true,
+        "port_gbps": 1,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 53,
+          "open_pct": 84.1,
+          "trend7": -2.9,
+          "updated_at": "2026-12-05T14:28:08.881142641+00:00",
+          "url": "https://atlas.redline.ac/h/waicore/"
+        },
+        "ripe_networks": {
+          "asns": [
+            213887,
+            219262
+          ],
+          "holder": "WAICORE-LTD WAIcore Ltd",
+          "ipv4_prefixes_count": 62,
+          "ipv6_prefixes_count": 11,
+          "sample_prefixes": [
+            "95.85.230.0/24",
+            "213.165.59.0/24",
+            "213.165.58.0/24",
+            "213.165.55.0/24",
+            "138.124.82.0/24",
+            "138.124.40.0/24",
+            "95.85.232.0/24",
+            "138.124.17.0/24"
+          ],
+          "updated_at": "2026-12-05T14:28:58.847303933+00:00"
+        },
+        "stock_checked_at": "2026-12-05T03:33:09.0187+00:00",
+        "stock_status": "available",
+        "vless_ready": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 252,
+      "rf_checked_at": "2026-12-05T03:33:09.018700Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Быстрые процессоры AMD Ryzen и NVMe-диски",
+        "Удачные локации для РФ: Финляндия, Польша, Германия",
+        "Быстрая выдача и чистая панель"
+      ],
+      "cons_summary": [
+        "Стартовая цена выше дискаунтеров (от ~6 €/мес)",
+        "Ограниченный выбор локаций за пределами 3 стран ЕС"
+      ],
+      "faq": [
+        {
+          "a": "Германия, Финляндия и Польша.",
+          "q": "В каких странах есть серверы Waicore?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Включённый трафик: 20 ТБ (Study 200 Мбит/с), 50 ТБ (EPYC), 100 ТБ (Ryzen 9 9950X); сверх лимита тарифицируется по €1/ТБ без НДС (сброс 1-го числа в 00:00 UTC). По FUP запрещены постоянная 100% нагрузка CPU, непрерывные тесты диска и майнинг; порты 25/465/587 закрыты до KYC.",
+      "tos_notes": {
+        "kyc_note": "П. 3.2 ToS: компания вправе в любой момент запросить KYC (14 дней на предоставление); для открытия почтовых портов KYC обязателен",
+        "kyc_required": true,
+        "refund_policy": "Оплаты на 1 месяц не возвращаются; при оплате >1 мес возврат с пересчётом прошлых месяцев без скидки",
+        "tos_url": "https://waicore.com/ru/policy/fairuse",
+        "trial_note": "Бесплатного триала нет",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "Обычный VPN разрешён, но п. 8 fairuse / п. 6.6 ToS жёстко запрещают чужие домены/IP в SNI/dest/fallback (сканирование Censys → немедленный бан без возврата); нужен свой домен с DNS; блокировки РКН не компенсируются"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:58.847404Z"
+    },
+    {
+      "id": "cea4a381-baea-4f1b-9a53-ac0966d30c97",
+      "slug": "alwyzon",
+      "name": "Alwyzon",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://alwyzon.com",
+      "affiliate_url": "https://alwyzon.com",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Австрийский VPS-провайдер с собственной автономной системой и оборудованием в дата-центре Вены. Серверы на AMD EPYC 7543P, DDR4 ECC и NVMe с портом 1 Гбит/с и пакетом трафика от 20 ТБ/мес. Минимальный тариф Virtual Server XS стоит от ~€4.49/мес (~465 ₽).",
+      "summary_en": "Austrian KVM VPS provider operating its own hardware in Vienna (AMD EPYC 7543P, DDR4 ECC, NVMe, 1 Gbps port, 20 TB+ traffic), starting around €4.49/mo.",
+      "verdict_ru": "Надёжная европейская площадка в Австрии (Вена) с собственным железом, низкими задержками по Центральной и Восточной Европе и высокой оценкой сообщества (5.0/5 в Bedolaga, ~4.2/5 на Trustpilot). Пользователи хвалят стабильность сети и производительность EPYC, изредка отмечая жёсткие правила продления и возвратов.",
+      "founded_year": null,
+      "min_price_rub": 465,
+      "min_price_usd": 4.85,
+      "locations": [
+        "AT"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "cpu_family": "AMD EPYC 7543P",
+        "ipv6_free": true,
+        "panel": "Custom KVM Panel",
+        "stock_checked_at": "2026-12-05T03:33:11.140218+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 462,
+      "rf_checked_at": "2026-12-05T03:33:11.140218Z",
+      "uptime_pct": 99.95,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Собственное оборудование в Вене (AT) на процессорах AMD EPYC 7543P с DDR4 ECC и NVMe",
+        "Крупная квота трафика от 20 ТБ/мес на порту 1 Гбит/с и бесплатный IPv6",
+        "Стабильная маршрутизация до ЕС и РФ, высокий рейтинг в сообществе (Bedolaga 5.0/5, Trustpilot ~4.2/5)"
+      ],
+      "cons_summary": [
+        "Жёсткая политика автопродления и возврата средств (важно вовремя отменять ненужные услуги)",
+        "Оплата только зарубежными картами или криптовалютой, нет рублёвых способов (Мир/СБП)"
+      ],
+      "faq": [
+        {
+          "a": "Основная площадка находится в Вене (Австрия). Используются серверы на AMD EPYC 7543P с оперативной памятью DDR4 ECC и NVMe-накопителями.",
+          "q": "Где расположены серверы Alwyzon и какое там железо?"
+        },
+        {
+          "a": "На базовых VPS включено от 20 ТБ трафика в месяц на порту 1 Гбит/с, чего с запасом хватает для личного VPN и веб-сервисов.",
+          "q": "Какой лимит трафика на тарифах Alwyzon?"
+        },
+        {
+          "a": "На Trustpilot рейтинг около 4.2/5, в рейтинге Bedolaga — 5.0/5. Пользователи отмечают отличную сеть и аптайм, но предупреждают о строгих правилах отмен и возвратов.",
+          "q": "Что говорят отзывы о Alwyzon?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Выделенная месячная квота трафика от 20 ТБ на тарифе 1 Гбит/с (без скрытого троттлинга внутри пакета); при исчерпании квоты скорость может быть ограничена или выставляется доплата по условиям тарифа.",
+      "tos_notes": {
+        "hardware_notes": "AMD EPYC 7543P, память DDR4 ECC, быстрые NVMe-массивы, KVM-виртуализация.",
+        "refund_policy": "Строгая политика возвратов и биллинга: просроченные счета и отмена автопродления требуют внимания заранее.",
+        "vpn_policy": "Личные VPN/прокси-узлы работают без проблем при соблюдении австрийского и европейского законодательства (без спама и DMCA-жалоб)."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:33:11.140218Z"
+    },
+    {
+      "id": "b1d61fd2-a7b5-4302-97c7-e476ac758a0f",
+      "slug": "hostup",
+      "name": "Hostup",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://hostup.se",
+      "affiliate_url": "https://hostup.se",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Шведский провайдер облачных KVM VPS в Стокгольме на базе распределённого отказоустойчивого хранилища Ceph NVMe HA. Отличается строгим соблюдением шведского и европейского GDPR, API-управлением инфраструктурой и ценами от ~€4.55/мес (~475 ₽).",
+      "summary_en": "Swedish KVM VPS provider in Stockholm with Ceph HA NVMe storage, API-first panel, and strict GDPR data residency, starting around €4.55/mo.",
+      "verdict_ru": "Качественная скандинавская локация (Стокгольм) с отказоустойчивым Ceph NVMe и понятным ценообразованием в евро. На Trustpilot рейтинг ~4.15/5: клиенты хвалят быструю техподдержку и стабильный аптайм, но отмечают ограниченный выбор платёжных шлюзов и строгие уведомления по оплате.",
+      "founded_year": null,
+      "min_price_rub": 475,
+      "min_price_usd": 4.95,
+      "locations": [
+        "SE"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "api_first": true,
+        "ceph_ha": true,
+        "ipv6_free": true,
+        "panel": "Custom API Panel",
+        "stock_checked_at": "2026-12-05T03:33:04.856376+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 214,
+      "rf_checked_at": "2026-12-05T03:33:04.856376Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Надёжное отказоустойчивое хранилище NVMe на базе Ceph HA в Стокгольме (SE)",
+        "API-ориентированная панель управления, быстрый деплой и бесплатный IPv6",
+        "Юрисдикция Швеции (GDPR) и отзывчивая поддержка (Trustpilot ~4.15/5)"
+      ],
+      "cons_summary": [
+        "Нет прямой оплаты российскими картами или СБП (только зарубежные карты и криптовалюта)",
+        "Строгие автоматические уведомления и правила продления счетов"
+      ],
+      "faq": [
+        {
+          "a": "Провайдер размещает серверы в Стокгольме на отказоустойчивом кластере Ceph NVMe HA и работает строго в правовом поле Швеции (GDPR).",
+          "q": "Чем интересен Hostup в Швеции?"
+        },
+        {
+          "a": "Да, панель управления построена по принципу API-first и позволяет автоматизировать создание и управление инстансами.",
+          "q": "Есть ли у Hostup API для автоматизации?"
+        },
+        {
+          "a": "В отзывах на Trustpilot (~4.15/5) изредка отмечают небольшой выбор способов оплаты и жёсткие напоминания об оплате счетов.",
+          "q": "Какие минусы упоминают клиенты?"
+        }
+      ],
+      "fup_policy": "unknown",
+      "fup_details_ru": "Публичная квота зависит от выбранного тарифа; порты до 1 Гбит/с в Стокгольме. Рекомендуется избегать круглосуточной утилизации канала под торренты и массовый ретранзит.",
+      "tos_notes": {
+        "hardware_notes": "KVM-виртуализация с реплицируемым хранилищем Ceph NVMe HA.",
+        "refund_policy": "Стандартный биллинг в евро; проверяйте сроки отмены до даты следующего инвойса.",
+        "vpn_policy": "Подходит для личных и корпоративных VPN-узлов при отсутствии исходящего флуда и нарушений шведского права."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:33:04.856376Z"
     },
     {
       "id": "e848b660-2906-4934-a6f1-cb3b8def3012",
@@ -3885,12 +4513,14 @@
       ],
       "features": {
         "ddos_protection": true,
-        "no_kyc": true
+        "no_kyc": true,
+        "stock_checked_at": "2026-12-05T03:32:59.224725+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 509,
-      "rf_checked_at": "2026-12-04T02:04:04.560252Z",
+      "rf_ping_ms": 812,
+      "rf_checked_at": "2026-12-05T03:32:59.224725Z",
       "uptime_pct": 99.9,
       "avg_rating": 0.0,
       "reviews_count": 0,
@@ -3913,38 +4543,416 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T02:04:04.560252Z"
+      "updated_at": "2026-12-05T03:32:59.224725Z"
     },
     {
-      "id": "eb18561b-24af-4953-803a-be965b396fd5",
-      "slug": "turtleguard",
-      "name": "TurtleGuard Cloud",
+      "id": "89b67089-03bb-4c07-a0ba-02f8f2f51151",
+      "slug": "sharptech",
+      "name": "SharpTech",
       "category": "vpn_vps",
       "subcategories": [
         "vps",
         "vds_high"
       ],
       "logo_url": null,
-      "website_url": "https://turtleguard.cloud",
-      "affiliate_url": "https://turtleguard.cloud/register?ref=6NZHQXBB",
+      "website_url": "https://shrp.no",
+      "affiliate_url": "https://shrp.no",
       "promo_code": null,
-      "promo_text": "Германия, Россия (слабый ТСПУ), Амстердам, Польша",
+      "promo_text": null,
       "ip_change_policy": "paid",
       "hourly_billing": false,
-      "trial_days": 7,
+      "trial_days": 0,
       "ipv4_included": true,
-      "summary_ru": "Облачный хостинг с серверами в Германии, России (с мягким ТСПУ), Нидерландах и Польше.",
-      "summary_en": null,
-      "verdict_ru": "Неплохой выбор для маршрутов через РФ и Европу благодаря локациям DE, NL, PL и RU со слабым ТСПУ.",
-      "founded_year": 2024,
-      "min_price_rub": 570,
-      "min_price_usd": 6.0,
+      "summary_ru": "Бутиковый норвежский облачный провайдер с локацией в Осло (billing.shrp.no). Предлагает виртуальные серверы KVM/NVMe с чистой норвежской подсетью, высокой стабильностью канала и ценами от $4.80/мес (~455 ₽).",
+      "summary_en": "Boutique Norwegian KVM/NVMe VPS provider in Oslo (shrp.no) known for clean Nordic IPs and high community rating, starting from $4.80/mo.",
+      "verdict_ru": "Редкая норвежская площадка в Осло с очень высокой лояльностью в комьюнити (96% положительных реакций / 4.80 из 5 в Bedolaga VPS Rating). Главный нюанс бутикового формата — ограниченный запас свободных нод в наличии и отсутствие массового профиля на Trustpilot.",
+      "founded_year": null,
+      "min_price_rub": 455,
+      "min_price_usd": 4.8,
       "locations": [
-        "RU",
-        "DE",
+        "NO"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "has_nofup_plans": false,
+        "limited_stock": true,
+        "panel": "billing.shrp.no",
+        "stock_checked_at": "2026-12-05T03:33:01.041567+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 135,
+      "rf_checked_at": "2026-12-05T03:33:01.041567Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Редкая европейская локация — Норвегия (Осло) с чистыми IP-адресами",
+        "Высокая оценка от реальных пользователей в профильных чатах (4.80/5 в Bedolaga Rating)",
+        "Быстрые NVMe-диски и отсутствие массового оверселлинга за счёт лимитированного стока"
+      ],
+      "cons_summary": [
+        "Свободные серверы в Осло часто распроданы (нужно ловить пополнение в биллинге)",
+        "Небольшой масштаб проекта — мало публичных отзывов на крупных агрегаторах вроде Trustpilot"
+      ],
+      "faq": [
+        {
+          "a": "Это бутиковый провайдер в Осло с ограниченным числом стоек — свободные слоты быстро разбирают пользователи из профильных чатов.",
+          "q": "Почему серверы SharpTech часто отсутствуют в наличии?"
+        },
+        {
+          "a": "На Trustpilot у сервиса пока нет крупного профиля, однако в комьюнити Bedolaga VPS Rating он получил 96% положительных оценок (27 реакций).",
+          "q": "Где посмотреть отзывы о SharpTech?"
+        },
+        {
+          "a": "Да, норвежские IP-адреса из Осло ценятся за чистоту подсетей и низкую заспамленность.",
+          "q": "Подходит ли SharpTech для VPN?"
+        }
+      ],
+      "fup_policy": "unknown",
+      "fup_details_ru": "Провайдер работает в бутиковом формате со строгим контролем нагрузки на ноды; точные лимиты трафика отображаются в карточке конкретного пула в биллинге.",
+      "tos_notes": {
+        "billing_notes": "Заказ через billing.shrp.no/products/vm, оплата зарубежными картами и криптовалютой.",
+        "vpn_policy": "Востребован под приватные VPN-узлы в Норвегии; массовый абьюз и скан-трафик быстро пресекаются."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:33:01.041567Z"
+    },
+    {
+      "id": "f95105b0-aa0d-46d3-9774-63c1f8695f13",
+      "slug": "hostdzire",
+      "name": "HostDzire",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://hostdzire.com",
+      "affiliate_url": "https://hostdzire.com",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Международный провайдер бюджетных KVM VPS на процессорах AMD EPYC с SSD/NVMe-накопителями, реселлящий мощности Leaseweb и других глобальных дата-центров в Нидерландах, США (Вашингтон), Германии и Франции. Выделяется крупными пакетами трафика и годовыми промо-тарифами.",
+      "summary_en": "Global budget KVM VPS provider on AMD EPYC reselling Leaseweb and datacenter capacity across NL, US (Washington DC), DE, and FR with large bandwidth quotas.",
+      "verdict_ru": "Интересен исключительно большими квотами трафика в локациях Leaseweb (NL, US, DE, FR) и дешёвыми годовыми/месячными пакетами (Bedolaga 5.0/5 на малых отзывах). При этом на Trustpilot рейтинг низкий (~2.4/5): клиенты жалуются на медленные ответы поддержки при сбоях, устаревшие шаблоны ОС и жёсткие санкции за «грязный» или абузный IP.",
+      "founded_year": null,
+      "min_price_rub": 1040,
+      "min_price_usd": 10.8,
+      "locations": [
         "NL",
-        "FI",
-        "SE"
+        "US",
+        "DE",
+        "FR"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "cpu_family": "AMD EPYC",
+        "leaseweb_resell": true,
+        "stock_checked_at": "2026-12-05T03:33:13.028886+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 218,
+      "rf_checked_at": "2026-12-05T03:33:13.028886Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Доступ к инфраструктуре Leaseweb в Нидерландах, США, Германии и Франции по бюджетным ценам",
+        "Процессоры AMD EPYC с NVMe и щедрые пакеты трафика для прожорливых проектов",
+        "Хорошие промо-цены при оплате за длительный период"
+      ],
+      "cons_summary": [
+        "Низкий рейтинг на Trustpilot (~2.4/5): жалобы на медленную реакцию тикетов во время сбоев",
+        "Устаревшие образы ОС в базовых шаблонах и жёсткие меры за любые сетевые жалобы (dirty IP / abuse)"
+      ],
+      "faq": [
+        {
+          "a": "HostDzire выступает реселлером мощностей Leaseweb и ряда дата-центров в Нидерландах, США (Вашингтон), Германии и Франции.",
+          "q": "Чью инфраструктуру использует HostDzire?"
+        },
+        {
+          "a": "При оценке ~2.4/5 на Trustpilot пользователи чаще всего критикуют медленную техподдержку при простоях, старые шаблоны ОС и жёсткую политику по сетевым жалобам.",
+          "q": "Почему у HostDzire низкий рейтинг на Trustpilot?"
+        },
+        {
+          "a": "Тем, кому нужен дешёвый канал Leaseweb с большой квотой трафика и кто готов самостоятельно администрировать сервер без частых обращений в саппорт.",
+          "q": "Кому подойдёт этот провайдер?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Предоставляются крупные месячные пакеты трафика в рамках квоты дата-центра; жёсткая политика анти-абуза (за жалобы или сканирование IP возможна быстрая блокировка).",
+      "tos_notes": {
+        "hardware_notes": "Реселл Leaseweb и партнёрских площадок (NL, US Washington DC, DE, FR) на AMD EPYC.",
+        "vpn_policy": "Допускается личный VPN, но при малейших жалобах на IP (сканирование, торренты, брутфорс) реселлер применяет жёсткие блокировки."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:33:13.028886Z"
+    },
+    {
+      "id": "f0977761-a3cf-493c-a3f0-79100b7b7fd5",
+      "slug": "vyrex",
+      "name": "Vyrex",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://vyrex.co",
+      "affiliate_url": "https://vyrex.co",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "VPS- и dedicated-провайдер с рублёвым биллингом и серверами в Польше (AMD Ryzen 5 3600, канал до 1 Гбит/с, от 258 ₽/мес), Нидерландах (AMD EPYC 7713, канал до 50 Гбит/с, от 439 ₽/мес) и Германии, а также выделенными серверами от ~5800 ₽/мес.",
+      "summary_en": "VPS and dedicated provider with RUB billing across Poland (Ryzen 5 3600, up to 1 Gbps, from ~258 RUB/mo), Netherlands (EPYC 7713, up to 50 Gbps, from ~439 RUB/mo), and Germany.",
+      "verdict_ru": "Гибкий конфигуратор с оплатой Мир/СБП/криптой и привлекательной стартовой ценой от 258 ₽/мес в Польше и 439 ₽/мес в Нидерландах на EPYC 7713. Важно учитывать жёсткий Fair Use по каналу: трафик формально без доплат за ГБ, но при длительной загрузке сети скорость автоматически режется до 150–800 Мбит/с (2.45/5 в Bedolaga).",
+      "founded_year": null,
+      "min_price_rub": 258,
+      "min_price_usd": 2.7,
+      "locations": [
+        "NL",
+        "DE",
+        "PL"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "crypto"
+      ],
+      "features": {
+        "custom_configurator": true,
+        "dedicated_available": true,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 8,
+          "open_pct": 76.0,
+          "trend7": -15.7,
+          "updated_at": "2026-12-05T14:28:08.885302244+00:00",
+          "url": "https://atlas.redline.ac/h/vyrex/"
+        },
+        "rf_payments": true,
+        "stock_checked_at": "2026-12-05T03:33:02.90767+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 246,
+      "rf_checked_at": "2026-12-05T03:33:02.907670Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Низкий старт в рублях: от 258 ₽/мес в Польше (Ryzen 5 3600) и от 439 ₽/мес в Нидерландах (EPYC 7713)",
+        "Гибкий конфигуратор ресурсов, выделенные серверы от ~5800 ₽/мес и высокоскоростные порты (до 50 Гбит/с на нодах NL)",
+        "Удобная оплата из РФ через Мир, СБП и криптовалюту"
+      ],
+      "cons_summary": [
+        "Автоматический Fair Use троттлинг: при постоянной загрузке канала скорость режется до 150–800 Мбит/с",
+        "Умеренная оценка сообщества (2.45/5 в Bedolaga по 43 реакциям) — перед долгой арендой стоит замерить стабильность ноды"
+      ],
+      "faq": [
+        {
+          "a": "В Польше (AMD Ryzen 5 3600) тарифы начинаются от 258 ₽/мес, в Нидерландах (AMD EPYC 7713) — от 439 ₽/мес, выделенные серверы — от ~5800 ₽/мес.",
+          "q": "Сколько стоят самые дешёвые тарифы Vyrex?"
+        },
+        {
+          "a": "Доплаты за гигабайты нет, но применяется автоматический Fair Use: при длительной высокой нагрузке скорость канала ограничивается до 150–800 Мбит/с.",
+          "q": "Есть ли у Vyrex ограничения по трафику (FUP)?"
+        },
+        {
+          "a": "В Польше стоят узлы на AMD Ryzen 5 3600 с портом до 1 Гбит/с, в Нидерландах — серверы на AMD EPYC 7713 с каналами до 50 Гбит/с.",
+          "q": "Какое железо используется в локациях PL и NL?"
+        }
+      ],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "Трафик безлимитный без списаний за гигабайты, но действует автоматический Fair Use шейпинг: при продолжительной утилизации канала скорость снижается до 150–800 Мбит/с в зависимости от тарифа и нагрузки.",
+      "tos_notes": {
+        "hardware_notes": "Польша: AMD Ryzen 5 3600 (до 1 Гбит/с); Нидерланды: AMD EPYC 7713 (порты нод до 50 Гбит/с); Dedicated от ~5800 ₽/мес.",
+        "vpn_policy": "Подходит для личных и небольших VPN-узлов; при массовом стриминге/высоком постоянном трафике срабатывает FUP-шейп канала."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:08.885372Z"
+    },
+    {
+      "id": "f43155f9-496a-4c61-9d9b-136ff00b32bc",
+      "slug": "kamatera",
+      "name": "Kamatera",
+      "category": "web_hosting",
+      "subcategories": [
+        "cloud",
+        "vps",
+        "enterprise",
+        "hourly",
+        "gpu"
+      ],
+      "logo_url": null,
+      "website_url": "https://kamatera.com",
+      "affiliate_url": "https://kamatera.com",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "free",
+      "hourly_billing": true,
+      "trial_days": 30,
+      "ipv4_included": true,
+      "summary_ru": "Глобальная облачная IaaS-платформа (с 1995 года) с 20+ дата-центрами по миру, посекундной/почасовой тарификацией и 30-дневным триалом.",
+      "summary_en": null,
+      "verdict_ru": "Мощный конструктор облачных серверов для международных проектов с точным выбором vCPU/RAM и бесплатным тестом на 30 дней.",
+      "founded_year": 1995,
+      "min_price_rub": 380,
+      "min_price_usd": 4.0,
+      "locations": [
+        "US",
+        "CA",
+        "NL",
+        "DE",
+        "GB",
+        "ES",
+        "IT",
+        "SE",
+        "RO",
+        "HK",
+        "JP",
+        "SG",
+        "AU",
+        "IL"
+      ],
+      "payment_methods": [
+        "visa_mc",
+        "paypal"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "ipv6": true,
+        "no_kyc": false,
+        "nvme": true,
+        "port_gbps": 10,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 16,
+          "open_pct": 98.3,
+          "trend7": 0.4,
+          "updated_at": "2026-12-05T14:28:08.871981939+00:00",
+          "url": "https://atlas.redline.ac/h/kamatera/"
+        },
+        "ripe_networks": {
+          "asns": [
+            36007
+          ],
+          "holder": "AS36007",
+          "ipv4_prefixes_count": 145,
+          "ipv6_prefixes_count": 19,
+          "sample_prefixes": [
+            "113.30.151.0/24",
+            "66.55.77.0/24",
+            "45.61.50.0/24",
+            "45.147.251.0/24",
+            "74.113.232.0/24",
+            "103.102.46.0/24",
+            "153.76.249.0/24",
+            "138.128.247.0/24"
+          ],
+          "updated_at": "2026-12-05T14:28:58.851284906+00:00"
+        },
+        "stock_checked_at": "2026-12-05T03:32:56.740267+00:00",
+        "stock_status": "available",
+        "vless_ready": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 307,
+      "rf_checked_at": "2026-12-05T03:32:56.740267Z",
+      "uptime_pct": 99.95,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "30-дневный бесплатный триал до $100 на тест",
+        "Точный калькулятор CPU/RAM/диска и почасовая оплата",
+        "Глобальная сеть дата-центров с 10 Гбит/с каналами"
+      ],
+      "cons_summary": [
+        "Требуется зарубежная банковская карта для регистрации",
+        "Не принимает СБП и криптовалюту"
+      ],
+      "faq": [
+        {
+          "a": "Да, новым пользователям предоставляется 30-дневный триал при привязке зарубежной карты.",
+          "q": "Есть ли бесплатный тест у Kamatera?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Включено 5 ТБ/мес (в Гонконге — 1 ТБ/мес), перерасход $0.01/ГБ. Критичное правило ToS для VPN: если входящий трафик >33% от общего (соотношение Tx:Rx < 2:1), тарифицируется весь трафик целиком. Есть также режим unmetered 50 Мбит/с.",
+      "tos_notes": {
+        "kyc_note": "Обязательна верификация банковской карты (3D Secure) или prepaid-депозит $10",
+        "kyc_required": true,
+        "refund_policy": "Prepaid-депозит $10 возвращается при отмене в течение 30 дней; для активных подписок возвратов за трафик нет",
+        "tos_url": "https://www.kamatera.com/tos/",
+        "trial_note": "30-дневный бесплатный триал до $100 (1 сервер)",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "VPN разрешён (официальный Use Case), но при входящем трафике >33% от общего биллится весь объём; майнинг запрещён"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:58.851382Z"
+    },
+    {
+      "id": "a3114784-2ae7-491c-b4af-a309ad9e19cd",
+      "slug": "freakhosting",
+      "name": "FreakHosting",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "game"
+      ],
+      "logo_url": null,
+      "website_url": "https://freakhosting.com",
+      "affiliate_url": "https://freakhosting.com",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Бюджетный провайдер KVM VPS и игровых серверов в Германии (Франкфурт) и США с базовой DDoS-защитой, мгновенным развёртыванием, добавлением SSH-ключей в современной панели и приёмом криптовалют. Минимальные тарифы стартуют от ~214 ₽/мес ($2.25).",
+      "summary_en": "Budget KVM VPS and game server provider in Frankfurt (DE) and US with instant deployment, SSH key support, DDoS protection, and crypto payments from $2.25/mo.",
+      "verdict_ru": "Один из самых доступных вариантов во Франкфурте и США с очень хорошим рейтингом на Trustpilot (~4.5/5). Пользователи отмечают быструю выдачу серверов и отзывчивый саппорт в тикетах/Discord; из минусов возможны кратковременные просадки маршрутизации при массированных DDoS-атаках на площадку.",
+      "founded_year": null,
+      "min_price_rub": 214,
+      "min_price_usd": 2.25,
+      "locations": [
+        "DE",
+        "US"
       ],
       "payment_methods": [
         "card_intl",
@@ -3952,47 +4960,418 @@
       ],
       "features": {
         "ddos_protection": true,
-        "no_kyc": true,
+        "game_hosting": true,
+        "instant_deploy": true,
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 18,
-          "open_pct": 90.7,
-          "trend7": 1.0,
-          "updated_at": "2026-12-04T12:35:48.685539943+00:00",
-          "url": "https://atlas.redline.ac/h/turtleguard/"
-        }
+          "measured": 42,
+          "open_pct": 96.5,
+          "trend7": -1.1,
+          "updated_at": "2026-12-05T14:28:08.867972642+00:00",
+          "url": "https://atlas.redline.ac/h/freakhosting/"
+        },
+        "ssh_keys": true,
+        "stock_checked_at": "2026-12-05T03:33:15.132367+00:00",
+        "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 412,
-      "rf_checked_at": "2026-12-04T02:04:13.783400Z",
+      "rf_ping_ms": 323,
+      "rf_checked_at": "2026-12-05T03:33:15.132367Z",
       "uptime_pct": 99.9,
       "avg_rating": 0.0,
       "reviews_count": 0,
       "score_total": 0.0,
       "score_breakdown": {},
-      "pros_summary": [],
-      "cons_summary": [],
-      "faq": [],
-      "fup_policy": "none",
-      "fup_details_ru": "На всех тарифах VPS заявлен безлимитный трафик без квоты по ТБ и без прописанного FUP-шейпа скорости в оферте и правилах использования.",
+      "pros_summary": [
+        "Низкий порог входа (от ~214 ₽/мес) во Франкфурте (DE) и США",
+        "Высокий рейтинг Trustpilot (~4.5/5), быстрая поддержка в тикетах и Discord",
+        "Мгновенная выдача сервера, удобная панель с поддержкой SSH-ключей, DDoS-защита и оплата криптовалютой"
+      ],
+      "cons_summary": [
+        "При мощных DDoS-атаках на игровую/бюджетную ноду возможны кратковременные скачки пинга",
+        "Нет прямого приёма российских карт и СБП"
+      ],
+      "faq": [
+        {
+          "a": "Выдача KVM VPS и игровых серверов происходит автоматически сразу после оплаты, в панели можно сразу задать SSH-ключи.",
+          "q": "Как быстро активируется сервер в FreakHosting?"
+        },
+        {
+          "a": "На Trustpilot провайдер имеет около 4.5/5 — клиенты хвалят низкую цену, простоту панели и оперативную помощь поддержки.",
+          "q": "Какой рейтинг у FreakHosting на Trustpilot?"
+        },
+        {
+          "a": "Основные площадки находятся во Франкфурте (Германия) и в США.",
+          "q": "Какие локации доступны?"
+        }
+      ],
+      "fup_policy": "unknown",
+      "fup_details_ru": "Трафик зависит от выбранного тарифа KVM/Game; защита от DDoS включена по умолчанию, при аномально тяжёлых атаках маршрутизация может временно перестраиваться.",
       "tos_notes": {
-        "kyc_note": "Регистрация только по email и паролю, без паспорта и телефона",
-        "kyc_required": false,
-        "refund_policy": "Гарантия возврата средств 7 дней для защиты и аренды VPS/VDS",
-        "tos_url": "https://turtleguard.cloud/terms",
-        "trial_note": "7 дней бесплатно на защиту первого сайта; для VPS — манибэк 7 дней",
-        "verified_at": "03.12.2026",
-        "vpn_policy": "VPN и прокси прямо разрешены на VPS/VDS (но строго запрещено проксировать VLESS/VMess/Trojan через их CDN)"
+        "ddos_policy": "Включена базовая L3/L4 защита от DDoS-атак.",
+        "vpn_policy": "Подходит для личных VPN, тестовых стендов, прокси и игровых проектов без исходящего флуда."
       },
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-04T12:35:48.685643Z"
+      "updated_at": "2026-12-05T14:28:08.868059Z"
+    },
+    {
+      "id": "79a1c737-5c81-4721-8e66-fba40137feb9",
+      "slug": "cloudcore",
+      "name": "CloudCore",
+      "category": "web_hosting",
+      "subcategories": [
+        "cloud",
+        "vps",
+        "hourly"
+      ],
+      "logo_url": null,
+      "website_url": "https://cloudcore.ru",
+      "affiliate_url": "https://cloudcore.ru",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Облачный провайдер виртуальных серверов на OpenStack с NVMe-хранилищами, быстрым развёртыванием и оплатой в рублях.",
+      "summary_en": null,
+      "verdict_ru": "Локальная облачная платформа для веб-проектов, корпоративных сервисов и масштабируемых инстансов.",
+      "founded_year": 2021,
+      "min_price_rub": 59,
+      "min_price_usd": 0.62,
+      "locations": [
+        "RU"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "crypto",
+        "invoice"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "ipv6": true,
+        "no_kyc": false,
+        "nvme": true,
+        "port_gbps": 1,
+        "stock_checked_at": "2026-12-05T03:33:06.964108+00:00",
+        "stock_status": "available",
+        "vless_ready": false
+      },
+      "vpn_ready": false,
+      "rf_accessible": true,
+      "rf_ping_ms": 420,
+      "rf_checked_at": "2026-12-05T03:33:06.964108Z",
+      "uptime_pct": 99.92,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Архитектура OpenStack и NVMe-хранилища",
+        "Оплата в рублях и работа с юрлицами",
+        "Быстрое масштабирование ресурсов"
+      ],
+      "cons_summary": [
+        "Ограниченная география локаций",
+        "Небольшое количество публичных отзывов"
+      ],
+      "faq": [
+        {
+          "a": "На облачной платформе OpenStack с NVMe-дисками.",
+          "q": "На какой платформе работает CloudCore?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Квотируемый трафик: 0.5–8 ТБ (IaaS Lite) и 2.5–60.5 ТБ (IaaS Highload); при исчерпании автоматически подключается +1 ТБ за 100 ₽. По п. 3.1 SLA на IaaS Lite нагрузка на ядро за 24 ч ограничена 10–50% (100% на Highload), диск — 100 IOPS, лимит процессов и сокетов.",
+      "tos_notes": {
+        "kyc_note": "Регистрация по email, но п. 4.1.7 оферты даёт право потребовать скан паспорта и селфи с паспортом в течение 7 дней (иначе блок)",
+        "kyc_required": true,
+        "refund_policy": "Манибэк отсутствует (п. 8.3.1, 8.5): при отказе клиента оплаченные средства и остаток баланса не возвращаются",
+        "tos_url": "https://cloudcore.ru/off.pdf",
+        "trial_note": "Публичного триала на сайте нет",
+        "verified_at": "03.12.2026",
+        "vpn_policy": "Личный VPN прямо не упомянут, но запрещены Tor, сетевые сканеры, Java-приложения и потоковое вещание (п. 4.1.13–14); блокировки по требованиям органов РФ"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:33:06.964108Z"
+    },
+    {
+      "id": "a3487d9d-6c78-498e-9dab-3edb7472b805",
+      "slug": "fourplex",
+      "name": "Fourplex",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://www.fourplex.net",
+      "affiliate_url": "https://www.fourplex.net",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Американский бутиковый провайдер с площадкой в Нью-Йорке, популярный в сообществе LowEndTalk. Предлагает две ключевые линейки: высокопроизводительные KVM VPS на AMD Ryzen 9 9900X (DDR5, NVMe RAID-1, порт 10 Гбит/с) от $3.50/мес и Storage VPS на Xeon (ZFS RAIDZ3, от 1 ТБ HDD за $5/мес).",
+      "summary_en": "US NYC-based boutique KVM provider popular on LowEndTalk, featuring AMD Ryzen 9 9900X (DDR5, NVMe RAID-1, 10 Gbps) VPS and ZFS RAIDZ3 Storage VPS from $5/mo.",
+      "verdict_ru": "Удачный выбор в США (Нью-Йорк) для прокси, ботов, хранилищ и даже выходных узлов Tor (провайдер лоялен к Tor-exit при наличии ресурсов). Мощные 12-ядерные ноды на Ryzen 9 9900X с DDR5 и 10-гигабитным портом сочетаются с честной политикой Fair Use и выделенной подсетью /64 IPv6.",
+      "founded_year": null,
+      "min_price_rub": 285,
+      "min_price_usd": 3.0,
+      "locations": [
+        "US"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "cpu_family": "AMD Ryzen 9 9900X",
+        "ipv6_free": true,
+        "port_10gbps": true,
+        "stock_checked_at": "2026-12-05T03:33:20.129849+00:00",
+        "stock_status": "available",
+        "tor_exit_friendly": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 999,
+      "rf_checked_at": "2026-12-05T03:33:20.129849Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Топовое железо на KVM-линейке: AMD Ryzen 9 9900X, память DDR5, NVMe RAID-1 и порт 10 Гбит/с в Нью-Йорке",
+        "Доступные Storage VPS на ZFS RAIDZ3 от $5/мес за 1 ТБ диска",
+        "1 IPv4 + подсеть /64 IPv6 в комплекте и лояльное отношение к Tor-exit узлам"
+      ],
+      "cons_summary": [
+        "Единственная локация (Нью-Йорк, США) — высокий пинг до РФ по сравнению с европейскими площадками",
+        "Нет оплаты российскими картами/СБП (требуется иностранная карта или криптовалюта)"
+      ],
+      "faq": [
+        {
+          "a": "Вычислительная линейка в Нью-Йорке построена на 12-ядерных узлах AMD Ryzen 9 9900X с оперативной памятью DDR5, NVMe RAID-1 и каналом 10 Гбит/с.",
+          "q": "На каком процессоре работают обычные VPS в Fourplex?"
+        },
+        {
+          "a": "Да, линейка Storage VPS на базе Intel Xeon и ZFS RAIDZ3 предлагает от 1 ТБ дискового пространства всего от $5/мес.",
+          "q": "Есть ли у Fourplex серверы с большим диском?"
+        },
+        {
+          "a": "На каждый VPS выделяется 1 публичный IPv4 и подсеть /64 IPv6.",
+          "q": "Какие IP-адреса выдаются при заказе?"
+        }
+      ],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "Трафик без жёсткой доплаты за ГБ по модели Fair Use (unmetered fair-use): при длительной непрерывной загрузке 10 Гбит/с канала скорость может шейпиться.",
+      "tos_notes": {
+        "hardware_notes": "Compute VPS: AMD Ryzen 9 9900X (12-core ноды), DDR5, NVMe RAID-1, 10 Gbps; Storage VPS: Intel Xeon + ZFS RAIDZ3.",
+        "vpn_policy": "Разрешены личные и коммерческие VPN, а также выходные узлы Tor (Tor-exit friendly) при соблюдении законодательства США."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:33:20.129849Z"
+    },
+    {
+      "id": "9148dae8-ef6d-4477-8ce2-dff2b282d7b0",
+      "slug": "datalix",
+      "name": "Datalix",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://datalix.eu",
+      "affiliate_url": "https://datalix.eu",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Немецкий хостинг-провайдер в дата-центрах Equinix во Франкфурте-на-Майне. Предлагает гибкие линейки KVM VPS на AMD Ryzen (5900X/5950X) и AMD EPYC с RAID-10 NVMe, портом 1 Гбит/с и встроенной DDoS-защитой по ценам от ~415 ₽/мес.",
+      "summary_en": "German hosting provider in Equinix Frankfurt offering KVM VPS on AMD Ryzen 5900X/5950X and EPYC with RAID-10 NVMe, 1 Gbps port, and DDoS protection.",
+      "verdict_ru": "Один из самых сбалансированных немецких провайдеров во Франкфурте (Trustpilot ~4.5/5 по ~100 отзывам и 5.0/5 в Bedolaga). Линейки на Ryzen и EPYC дают отличное соотношение RAM/CPU к цене и быструю тикет-поддержку; старые серверы на Xeon стоит брать только под нетребовательные задачи.",
+      "founded_year": null,
+      "min_price_rub": 415,
+      "min_price_usd": 4.3,
+      "locations": [
+        "DE"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "cpu_family": "AMD Ryzen 5900X/5950X & EPYC",
+        "datacenter": "Equinix Frankfurt",
+        "ddos_protection": true,
+        "ipv6_free": true,
+        "stock_checked_at": "2026-12-05T03:33:17.125109+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 241,
+      "rf_checked_at": "2026-12-05T03:33:17.125109Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Размещение в топ-ЦОД Equinix Франкфурт (DE) с высокой связностью в Европе",
+        "Выбор между высокочастотными AMD Ryzen (5900X/5950X) и многопоточными EPYC с RAID-10 NVMe",
+        "Высокий рейтинг Trustpilot (~4.5/5 на базе ~100 отзывов), DDoS-защита и гибкий апгрейд"
+      ],
+      "cons_summary": [
+        "Устаревшие бюджетные линейки на Intel Xeon заметно слабее по однопоточной нагрузке",
+        "Нет прямой оплаты картами РФ и СБП — нужна зарубежная карта или криптовалюта"
+      ],
+      "faq": [
+        {
+          "a": "Для VPN, игровых серверов и активных бэкендов лучше брать тарифы на AMD Ryzen (5900X/5950X) или EPYC — они значительно быстрее старых Xeon-конфигураций.",
+          "q": "Какую линейку лучше выбрать у Datalix?"
+        },
+        {
+          "a": "Мощности размещены в дата-центрах Equinix во Франкфурте-на-Майне (Германия).",
+          "q": "В каком дата-центре находятся серверы Datalix?"
+        },
+        {
+          "a": "На Trustpilot провайдер имеет оценку около 4.5/5 примерно по 100 отзывам: пользователи хвалят соотношение цены и ресурсов и быстрые ответы поддержки.",
+          "q": "Какой рейтинг у Datalix на Trustpilot?"
+        }
+      ],
+      "fup_policy": "none",
+      "fup_details_ru": "На стандартных линейках во Франкфурте заявлен безлимитный трафик на порту 1 Гбит/с с DDoS-фильтрацией в рамках добросовестного использования.",
+      "tos_notes": {
+        "ddos_policy": "Встроенная L3/L4 защита от DDoS-атак во Франкфурте.",
+        "hardware_notes": "Equinix Frankfurt, массивы RAID-10 NVMe, линейки Ryzen 5900X/5950X и AMD EPYC.",
+        "vpn_policy": "Разрешено использование под личные VPN и прокси-сервисы при соблюдении немецкого законодательства."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T03:33:17.125109Z"
+    },
+    {
+      "id": "ac208859-8297-445f-b5f7-451281371e62",
+      "slug": "xytor",
+      "name": "Xytor",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://xytor.cloud",
+      "affiliate_url": "https://xytor.cloud",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Облачный VPS-провайдер с серверами в Польше на базе KVM/NVMe и панели VMmanager 6, ориентированный на русскоязычную аудиторию. Принимает карты Мир, СБП и криптовалюту, предлагает быстрый старт для личных VPN-нод, Docker и Telegram-ботов.",
+      "summary_en": "Poland-based KVM/NVMe VPS provider running VMmanager 6, tailored for Russian-speaking users with Mir, SBP, and crypto payments.",
+      "verdict_ru": "Удобный польский хостер с оплатой в рублях (Мир/СБП) и привычной панелью VMmanager 6. В рейтинге Bedolaga набрал 55% (2.75/5 по 65 реакциям): хорошо подходит для некритичных личных VPN и ботов, но как бюджетный провайдер может проседать по CPU при пиковой нагрузке на соседях.",
+      "founded_year": null,
+      "min_price_rub": 690,
+      "min_price_usd": 7.25,
+      "locations": [
+        "PL"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "crypto"
+      ],
+      "features": {
+        "panel": "VMmanager 6",
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 2,
+          "open_pct": 81.5,
+          "trend7": -18.5,
+          "updated_at": "2026-12-05T14:28:08.888002748+00:00",
+          "url": "https://atlas.redline.ac/h/xytor/"
+        },
+        "rf_payments": true,
+        "stock_checked_at": "2026-12-05T03:32:54.696117+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 319,
+      "rf_checked_at": "2026-12-05T03:32:54.696117Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 0.0,
+      "reviews_count": 0,
+      "score_total": 0.0,
+      "score_breakdown": {},
+      "pros_summary": [
+        "Удобная оплата из РФ: карты Мир, СБП и криптовалюта",
+        "Востребованная локация в Польше с низким пингом до европейской части России",
+        "Быстрое развёртывание на KVM/NVMe через понятную панель VMmanager 6"
+      ],
+      "cons_summary": [
+        "Смешанная оценка сообщества (2.75/5 в Bedolaga) из-за типичных для бюджетного сегмента просадок при оверселлинге в пик",
+        "Отсутствует независимый профиль с большим числом отзывов на Trustpilot"
+      ],
+      "faq": [
+        {
+          "a": "Биллинг поддерживает российские карты Мир, переводы через СБП и основные криптовалюты.",
+          "q": "Как можно оплатить сервер в Xytor из России?"
+        },
+        {
+          "a": "Для управления KVM VPS используется панель VMmanager 6 с переустановкой Linux-образов и VNC-доступом.",
+          "q": "Какая панель управления используется у Xytor?"
+        },
+        {
+          "a": "В комьюнити отмечают хороший старт и удобство оплаты, но на длительный продакшн рекомендуется проверять CPU Steal и диск на конкретной ноде.",
+          "q": "Что стоит учитывать перед покупкой?"
+        }
+      ],
+      "fup_policy": "unknown",
+      "fup_details_ru": "Условия ограничения скорости не выделены в отдельный публичный регламент; при сильной нагрузке на процессор или канал возможны ограничения в рамках правил бюджетного KVM.",
+      "tos_notes": {
+        "panel": "VMmanager 6 — быстрая переустановка ОС и доступ к VNC-консоли.",
+        "vpn_policy": "Часто используется для личных VPN-туннелей (VLESS/WireGuard) и Telegram-ботов."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-05T14:28:08.888141Z"
     }
   ],
   "benchmarks": [
+    {
+      "short_id": "73ad0d18f0",
+      "hoster_slug": "procloud",
+      "hoster_name": "ProCloud",
+      "plan_name": null,
+      "location": "Moscow (RU)",
+      "ip_masked": "45.139.*.*",
+      "trust_tier": "unverified",
+      "source_asn": 34959,
+      "cpu_model": "Intel(R) Xeon(R) Platinum 8276 CPU @ 2.20GHz",
+      "disk_read_mbs": 104,
+      "rf_ping_ms": 1,
+      "computed_score": 76.4,
+      "created_at": "2026-12-04T17:16:21.126486Z"
+    },
     {
       "short_id": "2ef4a0c527",
       "hoster_slug": "ps-kz",
@@ -4054,6 +5433,21 @@
       "created_at": "2026-12-04T00:00:01.258134Z"
     },
     {
+      "short_id": "bca880a339",
+      "hoster_slug": "hostvds",
+      "hoster_name": "HostVDS",
+      "plan_name": null,
+      "location": "Hong Kong",
+      "ip_masked": "45.39.*.*",
+      "trust_tier": "community_asn",
+      "source_asn": 211273,
+      "cpu_model": "Intel Xeon Processor (Skylake, IBRS)",
+      "disk_read_mbs": 812,
+      "rf_ping_ms": 219,
+      "computed_score": 62.9,
+      "created_at": "2026-12-03T23:59:28.746433Z"
+    },
+    {
       "short_id": "2fbd2c5584",
       "hoster_slug": "aeza",
       "hoster_name": "Aeza",
@@ -4067,6 +5461,51 @@
       "rf_ping_ms": 124,
       "computed_score": 74.5,
       "created_at": "2026-12-03T23:59:24.951552Z"
+    },
+    {
+      "short_id": "e788aaaa8e",
+      "hoster_slug": "h2nexus",
+      "hoster_name": "H2NEXUS",
+      "plan_name": null,
+      "location": "Georgia",
+      "ip_masked": "2.27.*.*",
+      "trust_tier": "community_asn",
+      "source_asn": 215730,
+      "cpu_model": "AMD Ryzen 9 9950X 16-Core Processor",
+      "disk_read_mbs": 1536,
+      "rf_ping_ms": 28,
+      "computed_score": 92.1,
+      "created_at": "2026-12-03T23:59:07.509099Z"
+    },
+    {
+      "short_id": "bccd6b665e",
+      "hoster_slug": "beget",
+      "hoster_name": "Beget",
+      "plan_name": null,
+      "location": "Russia/SPB",
+      "ip_masked": "31.207.*.*",
+      "trust_tier": "unverified",
+      "source_asn": 198610,
+      "cpu_model": "AMD EPYC 7763 64-Core Processor",
+      "disk_read_mbs": 2355,
+      "rf_ping_ms": 9,
+      "computed_score": 79.2,
+      "created_at": "2026-12-03T23:59:00.479801Z"
+    },
+    {
+      "short_id": "94867f973a",
+      "hoster_slug": "akenai",
+      "hoster_name": "Akenai",
+      "plan_name": null,
+      "location": "Netherlands",
+      "ip_masked": "31.77.*.*",
+      "trust_tier": "community_asn",
+      "source_asn": 219064,
+      "cpu_model": "AMD Ryzen 9 9950X 16-Core Processor",
+      "disk_read_mbs": 465,
+      "rf_ping_ms": 42,
+      "computed_score": 83.6,
+      "created_at": "2026-12-03T23:58:22.215427Z"
     },
     {
       "short_id": "2ee5c2affc",
@@ -4160,8 +5599,8 @@
     },
     {
       "short_id": "445fd9ed5d",
-      "hoster_slug": "procloud",
-      "hoster_name": "ProCloud",
+      "hoster_slug": "novahosting",
+      "hoster_name": "NovaHosting",
       "plan_name": null,
       "location": "Russia, Novosibirsk",
       "ip_masked": "46.8.*.*",
@@ -4172,6 +5611,21 @@
       "rf_ping_ms": 42,
       "computed_score": 81.1,
       "created_at": "2026-12-03T23:56:34.409667Z"
+    },
+    {
+      "short_id": "59de170536",
+      "hoster_slug": "beget",
+      "hoster_name": "Beget",
+      "plan_name": null,
+      "location": "Russia, Saint Petersburg",
+      "ip_masked": "62.113.*.*",
+      "trust_tier": "unverified",
+      "source_asn": 198610,
+      "cpu_model": "AMD EPYC 7763 64-Core Processor",
+      "disk_read_mbs": 660,
+      "rf_ping_ms": 8,
+      "computed_score": 75.4,
+      "created_at": "2026-12-03T23:56:14.766401Z"
     },
     {
       "short_id": "580075d934",

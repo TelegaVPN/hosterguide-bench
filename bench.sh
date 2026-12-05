@@ -230,14 +230,25 @@ log "$(printf ' %-14s %s | %-14s %s | %-14s %s' 'geojs.io' "$(fmt_cc "$GEO_GEOJS
 log "$(printf ' %-14s %s | %-14s %s | %-14s %s' 'api.myip.com' "$(fmt_cc "$GEO_MYIP")" '2ip.io' "$(fmt_cc "$GEO_2IP")" 'ripe-maxmind' "$(fmt_cc "$GEO_RIPE")")"
 
 # ------------------------------------------------------------------------------
-# 4. Пинги (unicast РФ + Мир) и скорость канала
+# 4. Пинги (unicast РФ + Мир) и скорость канала (параллельно с жёсткими таймаутами)
 # ------------------------------------------------------------------------------
+show_progress() {
+  if [[ "$JSON_ONLY" -eq 0 && -t 2 ]]; then
+    printf '\r\033[K%s %s%s' "$DIM" "$1" "$NC" >&2
+  fi
+}
+clear_progress() {
+  if [[ "$JSON_ONLY" -eq 0 && -t 2 ]]; then
+    printf '\r\033[K' >&2
+  fi
+}
+
 ping_host() {
   local target="$1"
   local port="${2:-443}"
   if need_cmd ping; then
     local val
-    val=$(ping -4 -c 3 -W 2 "$target" 2>/dev/null | awk -F'/' '/rtt|round-trip/ {printf "%d", $5}' || echo "")
+    val=$(ping -4 -c 2 -W 1 -i 0.2 "$target" 2>/dev/null | awk -F'/' '/rtt|round-trip/ {printf "%d", $5}' || echo "")
     if [[ -n "$val" && "$val" =~ ^[0-9]+$ ]]; then
       echo "$val"
       return
@@ -245,7 +256,7 @@ ping_host() {
   fi
   if need_cmd curl; then
     local ms
-    ms=$(curl -4 -sS -o /dev/null --max-time 3 -w '%{time_connect}' "http://${target}:${port}" 2>/dev/null || echo "")
+    ms=$(curl -4 -sS -o /dev/null --connect-timeout 2 --max-time 2 -w '%{time_connect}' "http://${target}:${port}" 2>/dev/null || echo "")
     if [[ -n "$ms" && "$ms" != "0.000000" && "$ms" != "0" ]]; then
       awk -v t="$ms" 'BEGIN {printf "%d", t*1000}'
       return
@@ -254,29 +265,53 @@ ping_host() {
   echo "null"
 }
 
-PING_MSK=$(ping_host "spd-rudp.hostkey.ru" "5201")
-[[ "$PING_MSK" == "null" ]] && PING_MSK=$(ping_host "selectel.ru" "443")
-PING_SPB=$(ping_host "st.spb.ertelecom.ru" "5201")
-[[ "$PING_SPB" == "null" ]] && PING_SPB=$(ping_host "sprinthost.ru" "443")
-PING_KZN=$(ping_host "st.kzn.ertelecom.ru" "5201")
-PING_EKB=$(ping_host "st.ekat.ertelecom.ru" "5201")
-PING_NSK=$(ping_host "adman.com" "443")
-PING_VRN=$(ping_host "voronezh-speedtest.corbina.net" "5201")
+show_progress "[3/5] Замер пингов (12 узлов РФ и Мир)..."
+PING_TMP=$(mktemp -d)
 
-PING_FRA=$(ping_host "speedtest.fra1.de.leaseweb.net" "5201")
-PING_AMS=$(ping_host "iperf-ams-nl.eranium.net" "5201")
-PING_PAR=$(ping_host "iperf3.moji.fr" "5200")
-PING_NYC=$(ping_host "speedtest.nyc1.us.leaseweb.net" "5201")
-PING_SGP=$(ping_host "speedtest.sin1.sg.leaseweb.net" "5201")
-PING_TYO=$(ping_host "speedtest.tyo11.jp.leaseweb.net" "5201")
+(v=$(ping_host "spd-rudp.hostkey.ru" "5201"); [[ "$v" == "null" ]] && v=$(ping_host "selectel.ru" "443"); echo "$v" > "$PING_TMP/msk") &
+(v=$(ping_host "st.spb.ertelecom.ru" "5201"); [[ "$v" == "null" ]] && v=$(ping_host "sprinthost.ru" "443"); echo "$v" > "$PING_TMP/spb") &
+(ping_host "st.kzn.ertelecom.ru" "5201" > "$PING_TMP/kzn") &
+(ping_host "st.ekat.ertelecom.ru" "5201" > "$PING_TMP/ekb") &
+(ping_host "adman.com" "443" > "$PING_TMP/nsk") &
+(ping_host "voronezh-speedtest.corbina.net" "5201" > "$PING_TMP/vrn") &
+(ping_host "speedtest.fra1.de.leaseweb.net" "5201" > "$PING_TMP/fra") &
+(ping_host "iperf-ams-nl.eranium.net" "5201" > "$PING_TMP/ams") &
+(ping_host "iperf3.moji.fr" "5200" > "$PING_TMP/par") &
+(ping_host "speedtest.nyc1.us.leaseweb.net" "5201" > "$PING_TMP/nyc") &
+(ping_host "speedtest.sin1.sg.leaseweb.net" "5201" > "$PING_TMP/sgp") &
+(ping_host "speedtest.tyo11.jp.leaseweb.net" "5201" > "$PING_TMP/tyo") &
+wait || true
+
+read_tmp_val() {
+  local f="$PING_TMP/$1"
+  if [[ -f "$f" ]]; then
+    cat "$f"
+  else
+    echo "null"
+  fi
+}
+
+PING_MSK=$(read_tmp_val "msk")
+PING_SPB=$(read_tmp_val "spb")
+PING_KZN=$(read_tmp_val "kzn")
+PING_EKB=$(read_tmp_val "ekb")
+PING_NSK=$(read_tmp_val "nsk")
+PING_VRN=$(read_tmp_val "vrn")
+PING_FRA=$(read_tmp_val "fra")
+PING_AMS=$(read_tmp_val "ams")
+PING_PAR=$(read_tmp_val "par")
+PING_NYC=$(read_tmp_val "nyc")
+PING_SGP=$(read_tmp_val "sgp")
+PING_TYO=$(read_tmp_val "tyo")
 
 RF_PING_MS="$PING_MSK"
 RF_ACCESSIBLE="false"
 [[ "$RF_PING_MS" != "null" || "$PING_SPB" != "null" || "$PING_NSK" != "null" ]] && RF_ACCESSIBLE="true"
 
+show_progress "[3/5] Замер скорости канала CDN и iPerf3 РФ..."
 NET_DOWN_MBPS="null"
 if need_cmd curl; then
-  BPS=$(curl -4 -sS -o /dev/null --max-time 10 -w '%{speed_download}' "https://speed.cloudflare.com/__down?bytes=25000000" 2>/dev/null || echo "0")
+  BPS=$(curl -4 -sS -o /dev/null --connect-timeout 3 --max-time 7 -w '%{speed_download}' "https://speed.cloudflare.com/__down?bytes=25000000" 2>/dev/null || echo "0")
   MBPS=$(awk -v b="$BPS" 'BEGIN {printf "%d", (b*8)/1000000}')
   [[ -n "$MBPS" && "$MBPS" =~ ^[0-9]+$ && "$MBPS" -gt 0 ]] && NET_DOWN_MBPS="$MBPS"
 fi
@@ -288,30 +323,31 @@ IPERF_MSK="—"; IPERF_SPB="—"; IPERF_NN="—"
 IPERF_MSK_JSON="null"; IPERF_SPB_JSON="null"; IPERF_NN_JSON="null"
 
 if ! need_cmd iperf3 && [[ "${EUID:-$(id -u)}" -eq 0 ]]; then
+  show_progress "[3/5] Установка iperf3 (таймаут 20с)..."
   if need_cmd apt-get; then
-    DEBIAN_FRONTEND=noninteractive apt-get update -qq >/dev/null 2>&1 && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq iperf3 >/dev/null 2>&1 || true
+    timeout 20 bash -c 'DEBIAN_FRONTEND=noninteractive apt-get update -qq -o Acquire::http::Timeout=5 >/dev/null 2>&1 && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq -o Acquire::http::Timeout=5 -o DPkg::Lock::Timeout=2 iperf3 >/dev/null 2>&1' || true
   elif need_cmd dnf; then
-    dnf install -y -q iperf3 >/dev/null 2>&1 || true
+    timeout 20 dnf install -y -q iperf3 >/dev/null 2>&1 || true
   elif need_cmd apk; then
-    apk add --no-cache -q iperf3 >/dev/null 2>&1 || true
+    timeout 20 apk add --no-cache -q iperf3 >/dev/null 2>&1 || true
   fi
 fi
 
 test_ru_iperf_node() {
   local hosts="$1" port="" host="" found_host=""
   for h in $hosts; do
-    for p in 5201 5202 5203 5204 5205; do
-      if timeout 4 iperf3 -4 -c "$h" -p "$p" -t 1 >/dev/null 2>&1; then
+    for p in 5201 5202; do
+      if timeout 3 iperf3 -4 -c "$h" -p "$p" --connect-timeout 2000 -t 1 >/dev/null 2>&1; then
         found_host="$h"; port="$p"; break 2
       fi
     done
   done
   [[ -z "$found_host" ]] && echo "null|null" && return
   local down_mbps="null" up_mbps="null" out_d out_u
-  out_d=$(timeout 8 iperf3 -4 -c "$found_host" -p "$port" -t 3 -P 4 -R 2>/dev/null || echo "")
+  out_d=$(timeout 6 iperf3 -4 -c "$found_host" -p "$port" --connect-timeout 2000 -t 2 -P 4 -R 2>/dev/null || echo "")
   down_mbps=$(echo "$out_d" | awk '/\[SUM\].*receiver/ {for(i=1;i<=NF;i++) if($(i+1)=="Mbits/sec"){printf "%d",$i; exit} else if($(i+1)=="Gbits/sec"){printf "%d",$i*1000; exit}}' || echo "")
   [[ -z "$down_mbps" ]] && down_mbps=$(echo "$out_d" | awk '/receiver/ {for(i=1;i<=NF;i++) if($(i+1)=="Mbits/sec"){printf "%d",$i; exit} else if($(i+1)=="Gbits/sec"){printf "%d",$i*1000; exit}}' || echo "")
-  out_u=$(timeout 8 iperf3 -4 -c "$found_host" -p "$port" -t 3 -P 4 2>/dev/null || echo "")
+  out_u=$(timeout 6 iperf3 -4 -c "$found_host" -p "$port" --connect-timeout 2000 -t 2 -P 4 2>/dev/null || echo "")
   up_mbps=$(echo "$out_u" | awk '/\[SUM\].*sender/ {for(i=1;i<=NF;i++) if($(i+1)=="Mbits/sec"){printf "%d",$i; exit} else if($(i+1)=="Gbits/sec"){printf "%d",$i*1000; exit}}' || echo "")
   [[ -z "$up_mbps" ]] && up_mbps=$(echo "$out_u" | awk '/sender/ {for(i=1;i<=NF;i++) if($(i+1)=="Mbits/sec"){printf "%d",$i; exit} else if($(i+1)=="Gbits/sec"){printf "%d",$i*1000; exit}}' || echo "")
   [[ -z "$down_mbps" ]] && down_mbps="null"
@@ -320,9 +356,15 @@ test_ru_iperf_node() {
 }
 
 if need_cmd iperf3 && need_cmd timeout; then
-  R_IP_MSK=$(test_ru_iperf_node "spd-rudp.hostkey.ru st.tver.ertelecom.ru")
-  R_IP_SPB=$(test_ru_iperf_node "st.spb.ertelecom.ru st.yar.ertelecom.ru")
-  R_IP_NN=$(test_ru_iperf_node "st.nn.ertelecom.ru speed-nn.vtt.net")
+  show_progress "[3/5] Параллельный замер iPerf3 до РФ (МСК / СПб / Н.Новгород)..."
+  (test_ru_iperf_node "spd-rudp.hostkey.ru st.tver.ertelecom.ru" > "$PING_TMP/ip_msk") &
+  (test_ru_iperf_node "st.spb.ertelecom.ru st.yar.ertelecom.ru" > "$PING_TMP/ip_spb") &
+  (test_ru_iperf_node "st.nn.ertelecom.ru speed-nn.vtt.net" > "$PING_TMP/ip_nn") &
+  wait || true
+
+  R_IP_MSK=$(read_tmp_val "ip_msk"); [[ "$R_IP_MSK" == "null" ]] && R_IP_MSK="null|null"
+  R_IP_SPB=$(read_tmp_val "ip_spb"); [[ "$R_IP_SPB" == "null" ]] && R_IP_SPB="null|null"
+  R_IP_NN=$(read_tmp_val "ip_nn"); [[ "$R_IP_NN" == "null" ]] && R_IP_NN="null|null"
 
   sum_d=0; cnt_d=0; sum_u=0; cnt_u=0
   for pair_var in "IPERF_MSK:IPERF_MSK_JSON:$R_IP_MSK" "IPERF_SPB:IPERF_SPB_JSON:$R_IP_SPB" "IPERF_NN:IPERF_NN_JSON:$R_IP_NN"; do
@@ -338,6 +380,9 @@ if need_cmd iperf3 && need_cmd timeout; then
   (( cnt_d > 0 )) && IPERF_RF_DOWN_MBPS=$((sum_d / cnt_d))
   (( cnt_u > 0 )) && IPERF_RF_UP_MBPS=$((sum_u / cnt_u))
 fi
+
+rm -rf "$PING_TMP" 2>/dev/null || true
+clear_progress
 
 fmt_ms_col() {
   local v="$1"
