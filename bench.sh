@@ -965,6 +965,7 @@ BODY=$(echo "$RESP" | sed '$d')
 
 if [[ "$HTTP_CODE" == "201" || "$HTTP_CODE" == "200" ]]; then
   REPORT_URL=$(echo "$BODY" | sed -n 's/.*"report_url"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')
+  SHORT_ID=$(echo "$BODY" | sed -n 's/.*"short_id"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')
   MATCHED=$(echo "$BODY" | sed -n 's/.*"hoster_matched"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')
   NOTE_MSG=$(echo "$BODY" | sed -n 's/.*"note"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p')
   SCORE=$(echo "$BODY" | sed -n 's/.*"computed_score"[[:space:]]*:[[:space:]]*\([0-9.]*\).*/\1/p')
@@ -972,6 +973,7 @@ if [[ "$HTTP_CODE" == "201" || "$HTTP_CODE" == "200" ]]; then
   log "  Хостер:  ${BOLD}${MATCHED:-auto}${NC} | Балл: ${BOLD}${SCORE:-—}/100${NC}"
   [[ -n "$NOTE_MSG" ]] && log "  Прим.:   ${YELLOW}${NOTE_MSG}${NC}"
   log "  Отчёт:   ${BLUE}${REPORT_URL:-https://hosterguide.com}${NC}"
+  [[ -n "$SHORT_ID" ]] && log "  Репост в ТГ: ${CYAN}https://t.me/hosterguide_app?start=repost_bench_${SHORT_ID}${NC}"
 else
   log "${YELLOW}Не удалось отправить отчёт (HTTP ${HTTP_CODE}).${NC}"
   [[ -n "$BODY" ]] && log "${DIM}Ответ сервера: ${BODY}${NC}"
