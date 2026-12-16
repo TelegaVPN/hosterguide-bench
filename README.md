@@ -2,14 +2,14 @@
 
 > **🇷🇺 Русский** | [🇬🇧 English](./README.en.md)
 
-[![Сайт HosterGuide](https://img.shields.io/badge/HosterGuide-52_провайдеров-3B82F6)](https://hosterguide.com/) [![Мини-зеркало](https://img.shields.io/badge/GitHub_Pages-Зеркало-10B981)](https://telegavpn.github.io/hosterguide-bench/) [![Отчёты bench.sh](https://img.shields.io/badge/Тесты_bench.sh-47+-6366F1)](https://hosterguide.com/benchmarks) [![Обновлено](https://img.shields.io/badge/UTC-2026-12-15_01:20_UTC-334155)](#общий-рейтинг-провайдеров)
+[![Сайт HosterGuide](https://img.shields.io/badge/HosterGuide-52_провайдеров-3B82F6)](https://hosterguide.com/) [![Мини-зеркало](https://img.shields.io/badge/GitHub_Pages-Зеркало-10B981)](https://telegavpn.github.io/hosterguide-bench/) [![Отчёты bench.sh](https://img.shields.io/badge/Тесты_bench.sh-47+-6366F1)](https://hosterguide.com/benchmarks) [![Обновлено](https://img.shields.io/badge/UTC-2026-12-16_02:10_UTC-334155)](#общий-рейтинг-провайдеров)
 
 Актуальный независимый рейтинг для тех, кто выбирает **аренду VPS/VDS в 2026 году** (Россия, Европа, США, Азия): реальные замеры NVMe/CPU и Steal через открытый скрипт [`bench.sh`](./bench.sh), проверка доступности подсетей из РФ (ТСПУ), FUP-условия по трафику, поддержка оплаты СБП/Мир/крипто и честные отзывы.
 
 - **Основной сайт и скринер тарифов:** https://hosterguide.com/plans
 - **Мини-зеркало (GitHub Pages):** https://telegavpn.github.io/hosterguide-bench/
 - **Провайдеров в базе:** `52` | **VPS для VPN из РФ:** `33` | **Бюджетных до 300 ₽:** `19` | **Без FUP:** `7`
-- **Отзывов пользователей:** `356` | **Обновлено (UTC):** `2026-12-15 01:20 UTC`
+- **Отзывов пользователей:** `356` | **Обновлено (UTC):** `2026-12-16 02:10 UTC`
 
 ## Оглавление
 - [Топ VPS для VPN (VLESS / Reality / AmneziaWG) с доступом из РФ](#топ-vps-для-vpn-vless--reality--amneziawg-с-доступом-из-рф)
@@ -30,20 +30,20 @@
 | # | Провайдер | Рейтинг | Отзывы | Цена от | Пинг РФ | FUP | Локации | Оплата |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
 | 1 | [ProCloud](https://hosterguide.com/hoster/procloud) | **5.00** | 4 | 300 ₽ | 999 мс | Лимит канала | RU, PL, US, PH | Мир, Карты РФ, Безнал |
-| 2 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **5.00** | 3 | 299 ₽ | 966 мс | Без FUP | FR, DE, NL, PL | СБП, Crypto, usdt |
-| 3 | [Infrawire](https://hosterguide.com/hoster/infrawire) | **5.00** | 1 | 855 ₽ | 347 мс | Шейп | FR, DE, NL, GB +5 | СБП, Мир, Карты РФ |
-| 4 | [AuroraHost](https://hosterguide.com/hoster/aurorahost) | **5.00** | 1 | 290 ₽ | 163 мс | Шейп | NL, DE, FI, ES +8 | Crypto, usdt, Visa/MC |
-| 5 | [Waicore](https://hosterguide.com/hoster/waicore) | **5.00** | 1 | 450 ₽ | 358 мс | Квота ТБ | DE, FI, PL | Карты РФ, Crypto, Безнал |
-| 6 | [Fornex](https://hosterguide.com/hoster/fornex) | **4.95** | 21 | 490 ₽ | 142 мс | Н/Д | DE, NL, CH, ES +1 | card_rf, Visa/MC, Crypto |
-| 7 | [HostVDS](https://hosterguide.com/hoster/hostvds) | **4.79** | 19 | 155 ₽ | 812 мс | Квота ТБ | HK, LV, NL, US +2 | Мир, Crypto, usdt |
-| 8 | [Play2Go](https://hosterguide.com/hoster/play2go) | **4.71** | 7 | 189 ₽ | 391 мс | Шейп | DE, FI, SE, NL +1 | Мир, СБП, Карты РФ |
-| 9 | [Hetzner Cloud](https://hosterguide.com/hoster/hetzner) | **4.71** | 7 | 549 ₽ | 755 мс | Квота ТБ | DE, FI, US, SG | Карты РФ, paypal |
+| 2 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **5.00** | 3 | 299 ₽ | 999 мс | Без FUP | FR, DE, NL, PL | СБП, Crypto, usdt |
+| 3 | [Infrawire](https://hosterguide.com/hoster/infrawire) | **5.00** | 1 | 855 ₽ | 627 мс | Шейп | FR, DE, NL, GB +5 | СБП, Мир, Карты РФ |
+| 4 | [AuroraHost](https://hosterguide.com/hoster/aurorahost) | **5.00** | 1 | 290 ₽ | 156 мс | Шейп | NL, DE, FI, ES +8 | Crypto, usdt, Visa/MC |
+| 5 | [Waicore](https://hosterguide.com/hoster/waicore) | **5.00** | 1 | 450 ₽ | 999 мс | Квота ТБ | DE, FI, PL | Карты РФ, Crypto, Безнал |
+| 6 | [Fornex](https://hosterguide.com/hoster/fornex) | **4.95** | 21 | 490 ₽ | 169 мс | Н/Д | DE, NL, CH, ES +1 | card_rf, Visa/MC, Crypto |
+| 7 | [HostVDS](https://hosterguide.com/hoster/hostvds) | **4.79** | 19 | 155 ₽ | 999 мс | Квота ТБ | HK, LV, NL, US +2 | Мир, Crypto, usdt |
+| 8 | [Play2Go](https://hosterguide.com/hoster/play2go) | **4.71** | 7 | 189 ₽ | 466 мс | Шейп | DE, FI, SE, NL +1 | Мир, СБП, Карты РФ |
+| 9 | [Hetzner Cloud](https://hosterguide.com/hoster/hetzner) | **4.71** | 7 | 549 ₽ | 999 мс | Квота ТБ | DE, FI, US, SG | Карты РФ, paypal |
 | 10 | [Timeweb Cloud](https://hosterguide.com/hoster/timeweb-cloud) | **4.52** | 27 | 300 ₽ | 999 мс | Fair Use | RU, KZ, NL, DE +1 | Мир, СБП, Карты РФ |
-| 11 | [Datalix](https://hosterguide.com/hoster/datalix) | **4.50** | 4 | 415 ₽ | 485 мс | Без FUP | DE | Visa/MC, Crypto |
-| 12 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | **4.43** | 0 | 695 ₽ | 452 мс | Шейп | NL, EE | Crypto, usdt, Карты РФ |
-| 13 | [Rawi Host](https://hosterguide.com/hoster/rawi) | **4.29** | 0 | 523 ₽ | 392 мс | Шейп | PL, NL | Мир, СБП, Карты РФ |
-| 14 | [Senko Digital](https://hosterguide.com/hoster/senko) | **4.25** | 4 | 258 ₽ | 904 мс | Квота ТБ | DE, FI, NL | Crypto, usdt, Карты РФ |
-| 15 | [Alwyzon](https://hosterguide.com/hoster/alwyzon) | **4.25** | 4 | 465 ₽ | 437 мс | Квота ТБ | AT | Visa/MC, Crypto |
+| 11 | [Datalix](https://hosterguide.com/hoster/datalix) | **4.50** | 4 | 415 ₽ | 999 мс | Без FUP | DE | Visa/MC, Crypto |
+| 12 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | **4.43** | 0 | 695 ₽ | 557 мс | Шейп | NL, EE | Crypto, usdt, Карты РФ |
+| 13 | [Rawi Host](https://hosterguide.com/hoster/rawi) | **4.29** | 0 | 523 ₽ | 610 мс | Шейп | PL, NL | Мир, СБП, Карты РФ |
+| 14 | [Senko Digital](https://hosterguide.com/hoster/senko) | **4.25** | 4 | 258 ₽ | 877 мс | Квота ТБ | DE, FI, NL | Crypto, usdt, Карты РФ |
+| 15 | [Alwyzon](https://hosterguide.com/hoster/alwyzon) | **4.25** | 4 | 465 ₽ | 595 мс | Квота ТБ | AT | Visa/MC, Crypto |
 
 ---
 
@@ -53,19 +53,19 @@
 
 | # | Провайдер | Рейтинг | Отзывы | Цена от | Пинг РФ | FUP | Локации | Оплата |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| 1 | [CloudCore](https://hosterguide.com/hoster/cloudcore) | **1.00** | 1 | 59 ₽ | 999 мс | Квота ТБ | RU | Мир, СБП, Crypto |
-| 2 | [H2NEXUS](https://hosterguide.com/hoster/h2nexus) | **1.00** | 3 | 95 ₽ | 812 мс | Без FUP | DE, PL, FI, GE | Visa/MC, Crypto |
-| 3 | [ProfitServer](https://hosterguide.com/hoster/profitserver) | **4.67** | 6 | 100 ₽ | 977 мс | Шейп | RU, NL, DE, GB +12 | СБП, Мир, Карты РФ |
+| 1 | [CloudCore](https://hosterguide.com/hoster/cloudcore) | **1.00** | 1 | 59 ₽ | 524 мс | Квота ТБ | RU | Мир, СБП, Crypto |
+| 2 | [H2NEXUS](https://hosterguide.com/hoster/h2nexus) | **1.00** | 3 | 95 ₽ | 888 мс | Без FUP | DE, PL, FI, GE | Visa/MC, Crypto |
+| 3 | [ProfitServer](https://hosterguide.com/hoster/profitserver) | **4.67** | 6 | 100 ₽ | 785 мс | Шейп | RU, NL, DE, GB +12 | СБП, Мир, Карты РФ |
 | 4 | [RUVDS](https://hosterguide.com/hoster/ruvds) | **4.09** | 22 | 149 ₽ | 999 мс | Шейп | RU, KZ, BY, AM +5 | Мир, СБП, Карты РФ |
-| 5 | [XorekCloud (horek.cloud)](https://hosterguide.com/hoster/xorek) | **2.00** | 2 | 149 ₽ | 837 мс | Шейп | RU, DE, NL, FI | Мир, СБП, Карты РФ |
-| 6 | [HostVDS](https://hosterguide.com/hoster/hostvds) | **4.79** | 19 | 155 ₽ | 812 мс | Квота ТБ | HK, LV, NL, US +2 | Мир, Crypto, usdt |
-| 7 | [UX.Cloud](https://hosterguide.com/hoster/ux-cloud) | **4.07** | 0 | 180 ₽ | 558 мс | Квота ТБ | DE, NL, RU | Мир, СБП, card_rf |
-| 8 | [Play2Go](https://hosterguide.com/hoster/play2go) | **4.71** | 7 | 189 ₽ | 391 мс | Шейп | DE, FI, SE, NL +1 | Мир, СБП, Карты РФ |
+| 5 | [XorekCloud (horek.cloud)](https://hosterguide.com/hoster/xorek) | **2.00** | 2 | 149 ₽ | 656 мс | Шейп | RU, DE, NL, FI | Мир, СБП, Карты РФ |
+| 6 | [HostVDS](https://hosterguide.com/hoster/hostvds) | **4.79** | 19 | 155 ₽ | 999 мс | Квота ТБ | HK, LV, NL, US +2 | Мир, Crypto, usdt |
+| 7 | [UX.Cloud](https://hosterguide.com/hoster/ux-cloud) | **4.07** | 0 | 180 ₽ | 999 мс | Квота ТБ | DE, NL, RU | Мир, СБП, card_rf |
+| 8 | [Play2Go](https://hosterguide.com/hoster/play2go) | **4.71** | 7 | 189 ₽ | 466 мс | Шейп | DE, FI, SE, NL +1 | Мир, СБП, Карты РФ |
 | 9 | [Aeza](https://hosterguide.com/hoster/aeza) | **4.13** | 24 | 199 ₽ | 999 мс | Без FUP | PL, RU, DE, FR +8 | Карты РФ, Мир, СБП |
-| 10 | [FreakHosting](https://hosterguide.com/hoster/freakhosting) | **4.00** | 4 | 214 ₽ | 399 мс | Н/Д | DE, US | Visa/MC, Crypto |
+| 10 | [FreakHosting](https://hosterguide.com/hoster/freakhosting) | **4.00** | 4 | 214 ₽ | 425 мс | Н/Д | DE, US | Visa/MC, Crypto |
 | 11 | [JustHost](https://hosterguide.com/hoster/justhost) | **4.80** | 15 | 229 ₽ | 999 мс | Fair Use | RU, NL, DE, FI +10 | Мир, Карты РФ, Безнал |
-| 12 | [Senko Digital](https://hosterguide.com/hoster/senko) | **4.25** | 4 | 258 ₽ | 904 мс | Квота ТБ | DE, FI, NL | Crypto, usdt, Карты РФ |
-| 13 | [Vyrex](https://hosterguide.com/hoster/vyrex) | **4.03** | 0 | 258 ₽ | 397 мс | Шейп | NL, DE, PL | Мир, СБП, Crypto |
+| 12 | [Senko Digital](https://hosterguide.com/hoster/senko) | **4.25** | 4 | 258 ₽ | 877 мс | Квота ТБ | DE, FI, NL | Crypto, usdt, Карты РФ |
+| 13 | [Vyrex](https://hosterguide.com/hoster/vyrex) | **4.03** | 0 | 258 ₽ | 350 мс | Шейп | NL, DE, PL | Мир, СБП, Crypto |
 | 14 | [Selectel](https://hosterguide.com/hoster/selectel) | **4.77** | 22 | 281 ₽ | 999 мс | Квота ТБ | RU, KZ, UZ, KE | Мир, Карты РФ, Безнал |
 | 15 | [Fourplex](https://hosterguide.com/hoster/fourplex) | **4.03** | 0 | 285 ₽ | 999 мс | Шейп | US | Visa/MC, Crypto |
 
@@ -77,13 +77,13 @@
 
 | # | Провайдер | Рейтинг | Отзывы | Цена от | Пинг РФ | FUP | Локации | Оплата |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| 1 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **5.00** | 3 | 299 ₽ | 966 мс | Без FUP | FR, DE, NL, PL | СБП, Crypto, usdt |
-| 2 | [Datalix](https://hosterguide.com/hoster/datalix) | **4.50** | 4 | 415 ₽ | 485 мс | Без FUP | DE | Visa/MC, Crypto |
+| 1 | [Pirs.host](https://hosterguide.com/hoster/pirs) | **5.00** | 3 | 299 ₽ | 999 мс | Без FUP | FR, DE, NL, PL | СБП, Crypto, usdt |
+| 2 | [Datalix](https://hosterguide.com/hoster/datalix) | **4.50** | 4 | 415 ₽ | 999 мс | Без FUP | DE | Visa/MC, Crypto |
 | 3 | [Aeza](https://hosterguide.com/hoster/aeza) | **4.13** | 24 | 199 ₽ | 999 мс | Без FUP | PL, RU, DE, FR +8 | Карты РФ, Мир, СБП |
-| 4 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | **4.07** | 0 | 429 ₽ | 388 мс | Без FUP | DE, PL, CA, NL +1 | Visa/MC, Crypto |
-| 5 | [Serverspace](https://hosterguide.com/hoster/serverspace) | **4.00** | 6 | 630 ₽ | 119 мс | Без FUP | RU, US, CA, BR +4 | Мир, СБП, Карты РФ |
-| 6 | [HSHP](https://hosterguide.com/hoster/hshp) | **3.25** | 4 | 320 ₽ | 351 мс | Без FUP | DE, FI | Мир, СБП, Crypto |
-| 7 | [H2NEXUS](https://hosterguide.com/hoster/h2nexus) | **1.00** | 3 | 95 ₽ | 812 мс | Без FUP | DE, PL, FI, GE | Visa/MC, Crypto |
+| 4 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | **4.07** | 0 | 429 ₽ | 447 мс | Без FUP | DE, PL, CA, NL +1 | Visa/MC, Crypto |
+| 5 | [Serverspace](https://hosterguide.com/hoster/serverspace) | **4.00** | 6 | 630 ₽ | 134 мс | Без FUP | RU, US, CA, BR +4 | Мир, СБП, Карты РФ |
+| 6 | [HSHP](https://hosterguide.com/hoster/hshp) | **3.25** | 4 | 320 ₽ | 251 мс | Без FUP | DE, FI | Мир, СБП, Crypto |
+| 7 | [H2NEXUS](https://hosterguide.com/hoster/h2nexus) | **1.00** | 3 | 95 ₽ | 888 мс | Без FUP | DE, PL, FI, GE | Visa/MC, Crypto |
 
 ---
 
@@ -94,57 +94,57 @@
 | # | Провайдер | Категория | Рейтинг | Отзывы | Цена от | Пинг РФ | VPN-ready | FUP |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | 1 | [ProCloud](https://hosterguide.com/hoster/procloud) | Хостинг | **5.00** | 4 | 300 ₽ | 999 мс | Да | Лимит канала |
-| 2 | [Pirs.host](https://hosterguide.com/hoster/pirs) | VPN-VPS | **5.00** | 3 | 299 ₽ | 966 мс | Да | Без FUP |
-| 3 | [Infrawire](https://hosterguide.com/hoster/infrawire) | VPN-VPS | **5.00** | 1 | 855 ₽ | 347 мс | Да | Шейп |
-| 4 | [AuroraHost](https://hosterguide.com/hoster/aurorahost) | VPN-VPS | **5.00** | 1 | 290 ₽ | 163 мс | Да | Шейп |
-| 5 | [Waicore](https://hosterguide.com/hoster/waicore) | VPN-VPS | **5.00** | 1 | 450 ₽ | 358 мс | Да | Квота ТБ |
-| 6 | [Fornex](https://hosterguide.com/hoster/fornex) | VPN-VPS | **4.95** | 21 | 490 ₽ | 142 мс | Да | Н/Д |
+| 2 | [Pirs.host](https://hosterguide.com/hoster/pirs) | VPN-VPS | **5.00** | 3 | 299 ₽ | 999 мс | Да | Без FUP |
+| 3 | [Infrawire](https://hosterguide.com/hoster/infrawire) | VPN-VPS | **5.00** | 1 | 855 ₽ | 627 мс | Да | Шейп |
+| 4 | [AuroraHost](https://hosterguide.com/hoster/aurorahost) | VPN-VPS | **5.00** | 1 | 290 ₽ | 156 мс | Да | Шейп |
+| 5 | [Waicore](https://hosterguide.com/hoster/waicore) | VPN-VPS | **5.00** | 1 | 450 ₽ | 999 мс | Да | Квота ТБ |
+| 6 | [Fornex](https://hosterguide.com/hoster/fornex) | VPN-VPS | **4.95** | 21 | 490 ₽ | 169 мс | Да | Н/Д |
 | 7 | [JustHost](https://hosterguide.com/hoster/justhost) | VPN-VPS | **4.80** | 15 | 229 ₽ | 999 мс | Нет | Fair Use |
-| 8 | [HostVDS](https://hosterguide.com/hoster/hostvds) | VPN-VPS | **4.79** | 19 | 155 ₽ | 812 мс | Да | Квота ТБ |
-| 9 | [FirstVDS](https://hosterguide.com/hoster/firstvds) | Хостинг | **4.78** | 9 | 729 ₽ | 862 мс | Нет | Шейп |
+| 8 | [HostVDS](https://hosterguide.com/hoster/hostvds) | VPN-VPS | **4.79** | 19 | 155 ₽ | 999 мс | Да | Квота ТБ |
+| 9 | [FirstVDS](https://hosterguide.com/hoster/firstvds) | Хостинг | **4.78** | 9 | 729 ₽ | 999 мс | Нет | Шейп |
 | 10 | [Selectel](https://hosterguide.com/hoster/selectel) | Хостинг | **4.77** | 22 | 281 ₽ | 999 мс | Нет | Квота ТБ |
 | 11 | [FastVPS](https://hosterguide.com/hoster/fastvps) | VPN-VPS | **4.77** | 13 | 490 ₽ | 999 мс | Нет | Н/Д |
 | 12 | [Sprinthost](https://hosterguide.com/hoster/sprinthost) | Хостинг | **4.75** | 16 | 399 ₽ | 999 мс | Нет | Шейп |
-| 13 | [Play2Go](https://hosterguide.com/hoster/play2go) | VPN-VPS | **4.71** | 7 | 189 ₽ | 391 мс | Да | Шейп |
-| 14 | [Hetzner Cloud](https://hosterguide.com/hoster/hetzner) | VPN-VPS | **4.71** | 7 | 549 ₽ | 755 мс | Да | Квота ТБ |
-| 15 | [ProfitServer](https://hosterguide.com/hoster/profitserver) | VPN-VPS | **4.67** | 6 | 100 ₽ | 977 мс | Нет | Шейп |
+| 13 | [Play2Go](https://hosterguide.com/hoster/play2go) | VPN-VPS | **4.71** | 7 | 189 ₽ | 466 мс | Да | Шейп |
+| 14 | [Hetzner Cloud](https://hosterguide.com/hoster/hetzner) | VPN-VPS | **4.71** | 7 | 549 ₽ | 999 мс | Да | Квота ТБ |
+| 15 | [ProfitServer](https://hosterguide.com/hoster/profitserver) | VPN-VPS | **4.67** | 6 | 100 ₽ | 785 мс | Нет | Шейп |
 | 16 | [Timeweb Cloud](https://hosterguide.com/hoster/timeweb-cloud) | Хостинг | **4.52** | 27 | 300 ₽ | 999 мс | Да | Fair Use |
-| 17 | [Datalix](https://hosterguide.com/hoster/datalix) | VPN-VPS | **4.50** | 4 | 415 ₽ | 485 мс | Да | Без FUP |
-| 18 | [Beget](https://hosterguide.com/hoster/beget) | Хостинг | **4.44** | 25 | 330 ₽ | 999 мс | Нет | Шейп |
-| 19 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | VPN-VPS | **4.43** | 0 | 695 ₽ | 452 мс | Да | Шейп |
-| 20 | [REG.RU](https://hosterguide.com/hoster/reg-ru) | Хостинг | **4.33** | 15 | 513 ₽ | 610 мс | Нет | Fair Use |
-| 21 | [Rawi Host](https://hosterguide.com/hoster/rawi) | VPN-VPS | **4.29** | 0 | 523 ₽ | 392 мс | Да | Шейп |
-| 22 | [Senko Digital](https://hosterguide.com/hoster/senko) | VPN-VPS | **4.25** | 4 | 258 ₽ | 904 мс | Да | Квота ТБ |
-| 23 | [Alwyzon](https://hosterguide.com/hoster/alwyzon) | VPN-VPS | **4.25** | 4 | 465 ₽ | 437 мс | Да | Квота ТБ |
-| 24 | [Akenai](https://hosterguide.com/hoster/akenai) | VPN-VPS | **4.22** | 0 | 595 ₽ | 333 мс | Да | Шейп |
-| 25 | [NovaHosting](https://hosterguide.com/hoster/novahosting) | VPN-VPS | **4.20** | 0 | 334 ₽ | 843 мс | Да | Fair Use |
-| 26 | [DoubleServers](https://hosterguide.com/hoster/doubleservers) | VPN-VPS | **4.18** | 0 | 599 ₽ | 219 мс | Да | Fair Use |
+| 17 | [Datalix](https://hosterguide.com/hoster/datalix) | VPN-VPS | **4.50** | 4 | 415 ₽ | 999 мс | Да | Без FUP |
+| 18 | [Beget](https://hosterguide.com/hoster/beget) | Хостинг | **4.44** | 25 | 330 ₽ | 981 мс | Нет | Шейп |
+| 19 | [AlfaHost](https://hosterguide.com/hoster/alfahost) | VPN-VPS | **4.43** | 0 | 695 ₽ | 557 мс | Да | Шейп |
+| 20 | [REG.RU](https://hosterguide.com/hoster/reg-ru) | Хостинг | **4.33** | 15 | 513 ₽ | 918 мс | Нет | Fair Use |
+| 21 | [Rawi Host](https://hosterguide.com/hoster/rawi) | VPN-VPS | **4.29** | 0 | 523 ₽ | 610 мс | Да | Шейп |
+| 22 | [Senko Digital](https://hosterguide.com/hoster/senko) | VPN-VPS | **4.25** | 4 | 258 ₽ | 877 мс | Да | Квота ТБ |
+| 23 | [Alwyzon](https://hosterguide.com/hoster/alwyzon) | VPN-VPS | **4.25** | 4 | 465 ₽ | 595 мс | Да | Квота ТБ |
+| 24 | [Akenai](https://hosterguide.com/hoster/akenai) | VPN-VPS | **4.22** | 0 | 595 ₽ | 361 мс | Да | Шейп |
+| 25 | [NovaHosting](https://hosterguide.com/hoster/novahosting) | VPN-VPS | **4.20** | 0 | 334 ₽ | 867 мс | Да | Fair Use |
+| 26 | [DoubleServers](https://hosterguide.com/hoster/doubleservers) | VPN-VPS | **4.18** | 0 | 599 ₽ | 999 мс | Да | Fair Use |
 | 27 | [Aeza](https://hosterguide.com/hoster/aeza) | VPN-VPS | **4.13** | 24 | 199 ₽ | 999 мс | Да | Без FUP |
 | 28 | [RUVDS](https://hosterguide.com/hoster/ruvds) | VPN-VPS | **4.09** | 22 | 149 ₽ | 999 мс | Нет | Шейп |
-| 29 | [UX.Cloud](https://hosterguide.com/hoster/ux-cloud) | VPN-VPS | **4.07** | 0 | 180 ₽ | 558 мс | Да | Квота ТБ |
-| 30 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | VPN-VPS | **4.07** | 0 | 429 ₽ | 388 мс | Да | Без FUP |
-| 31 | [Soulful Host](https://hosterguide.com/hoster/soulful) | VPN-VPS | **4.07** | 0 | 450 ₽ | 420 мс | Да | Шейп |
-| 32 | [H1Cloud](https://hosterguide.com/hoster/h1cloud) | VPN-VPS | **4.07** | 0 | 350 ₽ | 461 мс | Да | Шейп |
-| 33 | [Datagio](https://hosterguide.com/hoster/datagio) | VPN-VPS | **4.03** | 0 | 330 ₽ | 165 мс | Да | Квота ТБ |
-| 34 | [Fourplex](https://hosterguide.com/hoster/fourplex) | VPN-VPS | **4.03** | 0 | 285 ₽ | 999 мс | Нет | Шейп |
-| 35 | [Xytor](https://hosterguide.com/hoster/xytor) | VPN-VPS | **4.03** | 0 | 690 ₽ | 428 мс | Да | Н/Д |
-| 36 | [Vyrex](https://hosterguide.com/hoster/vyrex) | VPN-VPS | **4.03** | 0 | 258 ₽ | 397 мс | Да | Шейп |
-| 37 | [SharpTech](https://hosterguide.com/hoster/sharptech) | VPN-VPS | **4.03** | 0 | 455 ₽ | 294 мс | Да | Н/Д |
-| 38 | [Serverspace](https://hosterguide.com/hoster/serverspace) | VPN-VPS | **4.00** | 6 | 630 ₽ | 119 мс | Нет | Без FUP |
-| 39 | [U1Host](https://hosterguide.com/hoster/u1host) | VPN-VPS | **4.00** | 4 | 429 ₽ | 999 мс | Нет | Квота ТБ |
-| 40 | [FreakHosting](https://hosterguide.com/hoster/freakhosting) | VPN-VPS | **4.00** | 4 | 214 ₽ | 399 мс | Да | Н/Д |
-| 41 | [Hostup](https://hosterguide.com/hoster/hostup) | VPN-VPS | **3.75** | 4 | 475 ₽ | 261 мс | Да | Н/Д |
-| 42 | [HostDzire](https://hosterguide.com/hoster/hostdzire) | VPN-VPS | **3.75** | 4 | 1040 ₽ | 563 мс | Нет | Квота ТБ |
+| 29 | [TurtleGuard Cloud](https://hosterguide.com/hoster/turtleguard) | VPN-VPS | **4.07** | 0 | 429 ₽ | 447 мс | Да | Без FUP |
+| 30 | [H1Cloud](https://hosterguide.com/hoster/h1cloud) | VPN-VPS | **4.07** | 0 | 350 ₽ | 628 мс | Да | Шейп |
+| 31 | [Soulful Host](https://hosterguide.com/hoster/soulful) | VPN-VPS | **4.07** | 0 | 450 ₽ | 977 мс | Да | Шейп |
+| 32 | [UX.Cloud](https://hosterguide.com/hoster/ux-cloud) | VPN-VPS | **4.07** | 0 | 180 ₽ | 999 мс | Да | Квота ТБ |
+| 33 | [Datagio](https://hosterguide.com/hoster/datagio) | VPN-VPS | **4.03** | 0 | 330 ₽ | 194 мс | Да | Квота ТБ |
+| 34 | [Xytor](https://hosterguide.com/hoster/xytor) | VPN-VPS | **4.03** | 0 | 690 ₽ | 405 мс | Да | Н/Д |
+| 35 | [Vyrex](https://hosterguide.com/hoster/vyrex) | VPN-VPS | **4.03** | 0 | 258 ₽ | 350 мс | Да | Шейп |
+| 36 | [SharpTech](https://hosterguide.com/hoster/sharptech) | VPN-VPS | **4.03** | 0 | 455 ₽ | 194 мс | Да | Н/Д |
+| 37 | [Fourplex](https://hosterguide.com/hoster/fourplex) | VPN-VPS | **4.03** | 0 | 285 ₽ | 999 мс | Нет | Шейп |
+| 38 | [Serverspace](https://hosterguide.com/hoster/serverspace) | VPN-VPS | **4.00** | 6 | 630 ₽ | 134 мс | Нет | Без FUP |
+| 39 | [U1Host](https://hosterguide.com/hoster/u1host) | VPN-VPS | **4.00** | 4 | 429 ₽ | 736 мс | Нет | Квота ТБ |
+| 40 | [FreakHosting](https://hosterguide.com/hoster/freakhosting) | VPN-VPS | **4.00** | 4 | 214 ₽ | 425 мс | Да | Н/Д |
+| 41 | [Hostup](https://hosterguide.com/hoster/hostup) | VPN-VPS | **3.75** | 4 | 475 ₽ | 430 мс | Да | Н/Д |
+| 42 | [HostDzire](https://hosterguide.com/hoster/hostdzire) | VPN-VPS | **3.75** | 4 | 1040 ₽ | 849 мс | Нет | Квота ТБ |
 | 43 | [PS.kz](https://hosterguide.com/hoster/ps-kz) | Хостинг | **3.67** | 3 | 715 ₽ | 999 мс | Нет | Шейп |
-| 44 | [AdminVPS](https://hosterguide.com/hoster/adminvps) | VPN-VPS | **3.64** | 22 | 349 ₽ | 834 мс | Нет | Fair Use |
+| 44 | [AdminVPS](https://hosterguide.com/hoster/adminvps) | VPN-VPS | **3.64** | 22 | 349 ₽ | 926 мс | Нет | Fair Use |
 | 45 | [HostKey](https://hosterguide.com/hoster/hostkey) | VPN-VPS | **3.60** | 10 | 343 ₽ | 999 мс | Нет | Квота ТБ |
-| 46 | [Kamatera](https://hosterguide.com/hoster/kamatera) | Хостинг | **3.50** | 4 | 380 ₽ | 564 мс | Нет | Квота ТБ |
-| 47 | [HSHP](https://hosterguide.com/hoster/hshp) | VPN-VPS | **3.25** | 4 | 320 ₽ | 351 мс | Да | Без FUP |
+| 46 | [Kamatera](https://hosterguide.com/hoster/kamatera) | Хостинг | **3.50** | 4 | 380 ₽ | 697 мс | Нет | Квота ТБ |
+| 47 | [HSHP](https://hosterguide.com/hoster/hshp) | VPN-VPS | **3.25** | 4 | 320 ₽ | 251 мс | Да | Без FUP |
 | 48 | [ishosting](https://hosterguide.com/hoster/ishosting) | VPN-VPS | **3.17** | 12 | 485 ₽ | 999 мс | Нет | Шейп |
-| 49 | [4VPS](https://hosterguide.com/hoster/4vps) | VPN-VPS | **2.33** | 3 | 590 ₽ | 631 мс | Да | Fair Use |
-| 50 | [XorekCloud (horek.cloud)](https://hosterguide.com/hoster/xorek) | VPN-VPS | **2.00** | 2 | 149 ₽ | 837 мс | Да | Шейп |
-| 51 | [H2NEXUS](https://hosterguide.com/hoster/h2nexus) | VPN-VPS | **1.00** | 3 | 95 ₽ | 812 мс | Да | Без FUP |
-| 52 | [CloudCore](https://hosterguide.com/hoster/cloudcore) | Хостинг | **1.00** | 1 | 59 ₽ | 999 мс | Нет | Квота ТБ |
+| 49 | [4VPS](https://hosterguide.com/hoster/4vps) | VPN-VPS | **2.33** | 3 | 590 ₽ | 812 мс | Да | Fair Use |
+| 50 | [XorekCloud (horek.cloud)](https://hosterguide.com/hoster/xorek) | VPN-VPS | **2.00** | 2 | 149 ₽ | 656 мс | Да | Шейп |
+| 51 | [H2NEXUS](https://hosterguide.com/hoster/h2nexus) | VPN-VPS | **1.00** | 3 | 95 ₽ | 888 мс | Да | Без FUP |
+| 52 | [CloudCore](https://hosterguide.com/hoster/cloudcore) | Хостинг | **1.00** | 1 | 59 ₽ | 524 мс | Нет | Квота ТБ |
 
 ---
 
