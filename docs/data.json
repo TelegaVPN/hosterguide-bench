@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 12:27 UTC",
+  "updated_utc": "2026-12-19 11:50 UTC",
   "source": "https://hosterguide.com",
   "total_hosters": 52,
   "benchmarks_sample_count": 47,
@@ -55,7 +55,7 @@
           "measured": 14,
           "open_pct": 100.0,
           "trend7": 0.0,
-          "updated_at": "2026-12-18T11:51:02.366377840+00:00",
+          "updated_at": "2026-12-19T10:54:21.286131769+00:00",
           "url": "https://atlas.redline.ac/h/procloud/"
         },
         "ripe_networks": {
@@ -68,23 +68,23 @@
           "ipv6_prefixes_count": 1,
           "sample_prefixes": [
             "45.139.24.0/22",
-            "194.55.244.0/23",
-            "185.147.26.0/23",
-            "5.59.204.0/22",
             "194.55.234.0/23",
-            "82.215.85.0/24",
-            "185.231.66.0/24"
+            "185.147.26.0/23",
+            "194.55.244.0/23",
+            "5.59.204.0/22",
+            "185.231.66.0/24",
+            "82.215.85.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.851610139+00:00"
+          "updated_at": "2026-12-19T10:54:59.235689727+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:43:55.562234+00:00",
+        "stock_checked_at": "2026-12-19T04:50:23.18976+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 945,
-      "rf_checked_at": "2026-12-18T04:43:55.562234Z",
+      "rf_ping_ms": 935,
+      "rf_checked_at": "2026-12-19T04:50:23.189760Z",
       "uptime_pct": 99.94,
       "avg_rating": 5.0,
       "reviews_count": 4,
@@ -136,7 +136,7 @@
       "featured_rank": 85,
       "benchmarks_count": 3,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.851784Z"
+      "updated_at": "2026-12-19T10:54:59.235892Z"
     },
     {
       "id": "d0e2beec-fce4-4658-858e-d526f2ccd687",
@@ -188,7 +188,7 @@
           "measured": 7,
           "open_pct": 74.3,
           "trend7": 4.3,
-          "updated_at": "2026-12-18T11:51:02.401293882+00:00",
+          "updated_at": "2026-12-19T10:54:21.321886229+00:00",
           "url": "https://atlas.redline.ac/h/pirs/"
         },
         "ripe_networks": {
@@ -197,28 +197,28 @@
             219506
           ],
           "holder": "ESIMPSON-ASN ESIMPSON LLC",
-          "ipv4_prefixes_count": 33,
+          "ipv4_prefixes_count": 34,
           "ipv6_prefixes_count": 3,
           "sample_prefixes": [
-            "212.17.225.0/24",
-            "91.109.43.0/24",
-            "201.8.89.0/24",
-            "194.122.84.0/24",
             "82.24.142.0/24",
+            "201.8.89.0/24",
+            "212.17.225.0/24",
             "212.102.102.0/24",
+            "91.109.43.0/24",
+            "194.122.84.0/24",
             "178.93.235.0/24",
-            "217.60.30.0/24"
+            "178.94.217.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.827437162+00:00"
+          "updated_at": "2026-12-19T10:54:59.205756951+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:43:50.094098+00:00",
+        "stock_checked_at": "2026-12-19T04:50:17.824451+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:43:50.094098Z",
+      "rf_ping_ms": 995,
+      "rf_checked_at": "2026-12-19T04:50:17.824451Z",
       "uptime_pct": 99.9,
       "avg_rating": 5.0,
       "reviews_count": 3,
@@ -273,7 +273,7 @@
       "featured_rank": 95,
       "benchmarks_count": 5,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.827628Z"
+      "updated_at": "2026-12-19T10:54:59.206155Z"
     },
     {
       "id": "2e9a9bcc-1b4b-4bc7-a04c-fd565c43a97e",
@@ -338,25 +338,25 @@
           "ipv4_prefixes_count": 28,
           "ipv6_prefixes_count": 12,
           "sample_prefixes": [
-            "31.185.105.0/24",
-            "193.108.56.0/24",
-            "164.37.239.0/24",
-            "200.181.82.0/24",
-            "109.122.46.0/24",
-            "201.7.19.0/24",
+            "189.31.208.0/24",
             "87.76.211.0/24",
-            "145.79.177.0/24"
+            "193.108.56.0/24",
+            "187.7.205.0/24",
+            "185.46.112.0/24",
+            "109.122.46.0/24",
+            "200.181.82.0/24",
+            "62.144.33.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.814285629+00:00"
+          "updated_at": "2026-12-19T10:54:59.207241298+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:43:57.993586+00:00",
+        "stock_checked_at": "2026-12-19T04:50:25.335155+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 639,
-      "rf_checked_at": "2026-12-18T04:43:57.993586Z",
+      "rf_ping_ms": 376,
+      "rf_checked_at": "2026-12-19T04:50:25.335155Z",
       "uptime_pct": 99.92,
       "avg_rating": 5.0,
       "reviews_count": 1,
@@ -408,7 +408,7 @@
       "featured_rank": 80,
       "benchmarks_count": 3,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.814757Z"
+      "updated_at": "2026-12-19T10:54:59.207670Z"
     },
     {
       "id": "1bf21464-e0b9-49a9-8a79-4866b0aea91d",
@@ -456,9 +456,9 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 53,
-          "open_pct": 81.9,
-          "trend7": -5.7,
-          "updated_at": "2026-12-18T11:51:02.390004170+00:00",
+          "open_pct": 84.4,
+          "trend7": -2.5,
+          "updated_at": "2026-12-19T10:54:21.307625491+00:00",
           "url": "https://atlas.redline.ac/h/waicore/"
         },
         "ripe_networks": {
@@ -470,25 +470,25 @@
           "ipv4_prefixes_count": 62,
           "ipv6_prefixes_count": 10,
           "sample_prefixes": [
-            "95.85.230.0/24",
-            "138.124.83.0/24",
-            "138.124.42.0/24",
+            "95.85.232.0/24",
+            "138.124.9.0/24",
+            "138.124.37.0/24",
+            "213.165.56.0/24",
             "138.124.28.0/24",
-            "138.124.47.0/24",
-            "193.233.134.0/24",
-            "138.124.17.0/24",
-            "193.233.254.0/24"
+            "95.85.231.0/24",
+            "109.122.198.0/24",
+            "178.17.49.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.841557075+00:00"
+          "updated_at": "2026-12-19T10:54:59.225858102+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:07.859578+00:00",
+        "stock_checked_at": "2026-12-19T04:50:36.704007+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 482,
-      "rf_checked_at": "2026-12-18T04:44:07.859578Z",
+      "rf_ping_ms": 308,
+      "rf_checked_at": "2026-12-19T04:50:36.704007Z",
       "uptime_pct": 99.9,
       "avg_rating": 5.0,
       "reviews_count": 1,
@@ -543,7 +543,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.841735Z"
+      "updated_at": "2026-12-19T10:54:59.226034Z"
     },
     {
       "id": "adbb8e9d-5b5e-4567-8d22-238547407ea5",
@@ -603,25 +603,25 @@
           "ipv4_prefixes_count": 672,
           "ipv6_prefixes_count": 7,
           "sample_prefixes": [
-            "202.71.13.0/24",
-            "78.17.135.0/24",
-            "46.34.54.0/24",
-            "77.67.89.0/24",
-            "78.17.131.0/24",
-            "66.151.43.0/24",
-            "191.101.177.0/24",
-            "82.22.132.0/24"
+            "89.125.123.0/24",
+            "151.244.251.0/24",
+            "192.109.206.0/24",
+            "212.192.212.0/24",
+            "141.11.211.0/24",
+            "179.254.75.0/24",
+            "194.41.113.0/24",
+            "82.21.153.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.839862158+00:00"
+          "updated_at": "2026-12-19T10:54:59.223974137+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:09.828461+00:00",
+        "stock_checked_at": "2026-12-19T04:50:34.467308+00:00",
         "stock_status": "available",
         "telegram_panel": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 187,
-      "rf_checked_at": "2026-12-18T04:44:09.828461Z",
+      "rf_ping_ms": 177,
+      "rf_checked_at": "2026-12-19T04:50:34.467308Z",
       "uptime_pct": 99.9,
       "avg_rating": 5.0,
       "reviews_count": 1,
@@ -679,7 +679,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.839982Z"
+      "updated_at": "2026-12-19T10:54:59.224087Z"
     },
     {
       "id": "75d766fd-604d-4984-8810-4443f78f5b03",
@@ -723,34 +723,34 @@
         "ddos_protection": true,
         "no_kyc": true,
         "red_atlas": {
-          "blocked": 0,
+          "blocked": 1,
           "has_cut": false,
           "measured": 169,
-          "open_pct": 90.4,
-          "trend7": -2.5,
-          "updated_at": "2026-12-18T11:51:02.371577416+00:00",
+          "open_pct": 91.5,
+          "trend7": -1.4,
+          "updated_at": "2026-12-19T10:54:21.287851863+00:00",
           "url": "https://atlas.redline.ac/h/fornex/"
         },
-        "stock_checked_at": "2026-12-18T04:45:08.210271+00:00",
+        "stock_checked_at": "2026-12-19T04:51:27.664102+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 138,
-      "rf_checked_at": "2026-12-18T04:45:08.210271Z",
+      "rf_ping_ms": 108,
+      "rf_checked_at": "2026-12-19T04:51:27.664102Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.95,
-      "reviews_count": 21,
+      "reviews_count": 22,
       "score_total": 87.8,
       "score_breakdown": {
-        "community_reviews": 98.0,
+        "community_reviews": 98.1,
         "community_runs": 0,
         "hardware": 78.0,
         "ip_unlock_quality": 74.0,
         "lab_runs": 0,
         "profile": "vpn_vps",
         "rating_5": 4.39,
-        "reviews_used": 21,
+        "reviews_used": 22,
         "rf_connectivity": 76.0,
         "telegram_runs": 0,
         "total_100": 87.8,
@@ -777,7 +777,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.371713Z"
+      "updated_at": "2026-12-19T10:54:21.288086Z"
     },
     {
       "id": "ceb2a5c2-f97f-4e88-bea2-545f81112a42",
@@ -828,13 +828,13 @@
       "features": {
         "ddos_protection": false,
         "no_kyc": true,
-        "stock_checked_at": "2026-12-18T04:45:12.171057+00:00",
+        "stock_checked_at": "2026-12-19T04:51:30.774749+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:45:12.171057Z",
+      "rf_checked_at": "2026-12-19T04:51:30.774749Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.8,
       "reviews_count": 15,
@@ -878,7 +878,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:12.171057Z"
+      "updated_at": "2026-12-19T04:51:30.774749Z"
     },
     {
       "id": "c9889583-5bec-4661-afe9-5fff29e8cc46",
@@ -931,12 +931,12 @@
         "port_10gbps": true,
         "port_gbps": 1,
         "red_atlas": {
-          "blocked": 0,
+          "blocked": 1,
           "has_cut": false,
           "measured": 177,
-          "open_pct": 89.7,
-          "trend7": -0.8,
-          "updated_at": "2026-12-18T11:51:02.369682321+00:00",
+          "open_pct": 92.7,
+          "trend7": 2.3,
+          "updated_at": "2026-12-19T10:54:21.282262537+00:00",
           "url": "https://atlas.redline.ac/h/hostvds/"
         },
         "ripe_networks": {
@@ -945,28 +945,28 @@
             211273
           ],
           "holder": "WSTelecom_Customers WS Telecom Inc",
-          "ipv4_prefixes_count": 339,
+          "ipv4_prefixes_count": 343,
           "ipv6_prefixes_count": 13,
           "sample_prefixes": [
-            "84.22.151.0/24",
-            "193.222.251.0/24",
-            "91.108.255.0/24",
-            "178.171.71.0/24",
+            "72.56.163.0/24",
             "185.89.40.0/24",
-            "31.204.51.0/24",
-            "92.51.52.0/24",
-            "72.56.163.0/24"
+            "78.136.250.0/24",
+            "85.31.52.0/24",
+            "158.46.156.0/24",
+            "213.209.133.0/24",
+            "72.56.188.0/22",
+            "193.222.251.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.838055821+00:00"
+          "updated_at": "2026-12-19T10:54:59.222372548+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:13.192666+00:00",
-        "stock_status": "limited",
+        "stock_checked_at": "2026-12-19T04:50:39.579145+00:00",
+        "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 804,
-      "rf_checked_at": "2026-12-18T04:44:13.192666Z",
+      "rf_ping_ms": 692,
+      "rf_checked_at": "2026-12-19T04:50:39.579145Z",
       "uptime_pct": 99.85,
       "avg_rating": 4.79,
       "reviews_count": 19,
@@ -1029,7 +1029,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.838232Z"
+      "updated_at": "2026-12-19T10:54:59.222529Z"
     },
     {
       "id": "6d6be1b6-f9fc-4c20-87b6-829937ee8206",
@@ -1078,18 +1078,18 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 230,
-          "open_pct": 99.1,
-          "trend7": 15.1,
-          "updated_at": "2026-12-18T11:51:02.330661531+00:00",
+          "open_pct": 99.0,
+          "trend7": 0.6,
+          "updated_at": "2026-12-19T10:54:21.278471344+00:00",
           "url": "https://atlas.redline.ac/h/firstvds/"
         },
-        "stock_checked_at": "2026-12-18T04:45:14.893326+00:00",
+        "stock_checked_at": "2026-12-19T04:51:33.43544+00:00",
         "stock_status": "out_of_stock"
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 875,
-      "rf_checked_at": "2026-12-18T04:45:14.893326Z",
+      "rf_ping_ms": 858,
+      "rf_checked_at": "2026-12-19T04:51:33.435440Z",
       "uptime_pct": 99.95,
       "avg_rating": 4.78,
       "reviews_count": 9,
@@ -1144,7 +1144,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.331406Z"
+      "updated_at": "2026-12-19T10:54:21.278607Z"
     },
     {
       "id": "daf1ee95-9a20-42b2-ace8-c72f940a228a",
@@ -1199,8 +1199,8 @@
           "has_cut": false,
           "measured": 2003,
           "open_pct": 98.9,
-          "trend7": -0.1,
-          "updated_at": "2026-12-18T11:51:02.362416013+00:00",
+          "trend7": 0.0,
+          "updated_at": "2026-12-19T10:54:21.262913655+00:00",
           "url": "https://atlas.redline.ac/h/selectel/"
         },
         "ripe_networks": {
@@ -1212,25 +1212,25 @@
           "ipv4_prefixes_count": 1250,
           "ipv6_prefixes_count": 23,
           "sample_prefixes": [
-            "46.161.54.0/24",
-            "5.189.224.0/20",
+            "188.68.218.0/23",
+            "45.143.244.0/22",
+            "95.213.140.0/24",
             "37.200.65.0/24",
-            "95.213.128.0/17",
-            "109.234.155.0/24",
-            "136.234.20.0/23",
-            "5.178.83.0/24",
-            "188.68.204.0/23"
+            "89.248.192.0/24",
+            "95.213.173.0/24",
+            "80.93.187.0/24",
+            "45.132.20.0/22"
           ],
-          "updated_at": "2026-12-18T11:52:10.811519931+00:00"
+          "updated_at": "2026-12-19T10:54:59.219751094+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:38.898671+00:00",
+        "stock_checked_at": "2026-12-19T04:50:58.94561+00:00",
         "stock_status": "available",
         "trial_days": 0
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 971,
-      "rf_checked_at": "2026-12-18T04:44:38.898671Z",
+      "rf_ping_ms": 984,
+      "rf_checked_at": "2026-12-19T04:50:58.945610Z",
       "uptime_pct": 99.98,
       "avg_rating": 4.77,
       "reviews_count": 22,
@@ -1285,7 +1285,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.812048Z"
+      "updated_at": "2026-12-19T10:54:59.219871Z"
     },
     {
       "id": "c1c50fa6-e9a9-4499-a3ad-9901daf46f8e",
@@ -1328,13 +1328,13 @@
       "features": {
         "ddos_protection": true,
         "no_kyc": false,
-        "stock_checked_at": "2026-12-18T04:45:18.571261+00:00",
+        "stock_checked_at": "2026-12-19T04:51:39.918787+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:45:18.571261Z",
+      "rf_checked_at": "2026-12-19T04:51:39.918787Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.77,
       "reviews_count": 13,
@@ -1376,7 +1376,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:18.571261Z"
+      "updated_at": "2026-12-19T04:51:39.918787Z"
     },
     {
       "id": "a6b6308f-2d8e-45d9-a7da-ad5a4ea8afeb",
@@ -1428,14 +1428,14 @@
         "free_ssl": true,
         "no_kyc": false,
         "nvme": true,
-        "stock_checked_at": "2026-12-18T04:45:22.98156+00:00",
+        "stock_checked_at": "2026-12-19T04:51:43.681377+00:00",
         "stock_status": "available",
         "trial_days": 30
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:45:22.981560Z",
+      "rf_checked_at": "2026-12-19T04:51:43.681377Z",
       "uptime_pct": 99.95,
       "avg_rating": 4.75,
       "reviews_count": 16,
@@ -1490,7 +1490,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:22.981560Z"
+      "updated_at": "2026-12-19T04:51:43.681377Z"
     },
     {
       "id": "3638de62-d4d5-4dd5-b916-232ac1946a6f",
@@ -1537,12 +1537,12 @@
         "nvme": true,
         "port_gbps": 1,
         "red_atlas": {
-          "blocked": 2,
+          "blocked": 1,
           "has_cut": false,
           "measured": 255,
-          "open_pct": 86.4,
-          "trend7": -3.0,
-          "updated_at": "2026-12-18T11:51:02.381413750+00:00",
+          "open_pct": 88.3,
+          "trend7": -1.5,
+          "updated_at": "2026-12-19T10:54:21.298050173+00:00",
           "url": "https://atlas.redline.ac/h/play2go/"
         },
         "ripe_networks": {
@@ -1554,25 +1554,25 @@
           "ipv4_prefixes_count": 247,
           "ipv6_prefixes_count": 7,
           "sample_prefixes": [
-            "2.27.22.0/24",
-            "87.120.186.0/24",
-            "193.35.17.0/24",
-            "150.241.70.0/24",
-            "2.26.52.0/24",
-            "144.31.30.0/24",
-            "31.76.29.0/24",
-            "185.216.71.0/24"
+            "94.156.237.0/24",
+            "144.31.235.0/24",
+            "31.77.131.0/24",
+            "31.77.128.0/24",
+            "45.8.93.0/24",
+            "2.26.0.0/24",
+            "2.26.103.0/24",
+            "31.77.151.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.845868725+00:00"
+          "updated_at": "2026-12-19T10:54:59.229411213+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:43:52.712106+00:00",
+        "stock_checked_at": "2026-12-19T04:50:20.3679+00:00",
         "stock_status": "out_of_stock",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 364,
-      "rf_checked_at": "2026-12-18T04:43:52.712106Z",
+      "rf_ping_ms": 351,
+      "rf_checked_at": "2026-12-19T04:50:20.367900Z",
       "uptime_pct": 99.85,
       "avg_rating": 4.71,
       "reviews_count": 7,
@@ -1623,7 +1623,7 @@
       "featured_rank": 90,
       "benchmarks_count": 5,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.846055Z"
+      "updated_at": "2026-12-19T10:54:59.229544Z"
     },
     {
       "id": "954e8581-e866-4599-bf82-5c37f3ae4ee6",
@@ -1673,7 +1673,7 @@
           "measured": 607,
           "open_pct": 99.0,
           "trend7": -0.2,
-          "updated_at": "2026-12-18T11:51:02.364420867+00:00",
+          "updated_at": "2026-12-19T10:54:21.273589541+00:00",
           "url": "https://atlas.redline.ac/h/hetzner/"
         },
         "ripe_networks": {
@@ -1685,25 +1685,25 @@
           "ipv4_prefixes_count": 484,
           "ipv6_prefixes_count": 6,
           "sample_prefixes": [
-            "171.25.225.0/24",
-            "178.212.75.0/24",
-            "2.28.0.0/16",
-            "78.46.0.0/15",
-            "194.42.180.0/22",
-            "185.50.120.0/23",
-            "194.42.184.0/22",
-            "88.99.0.0/16"
+            "23.88.0.0/17",
+            "178.104.0.0/15",
+            "193.105.82.0/24",
+            "185.107.52.0/22",
+            "185.189.228.0/24",
+            "188.34.128.0/17",
+            "185.12.65.0/24",
+            "2.29.0.0/16"
           ],
-          "updated_at": "2026-12-18T11:52:10.831489623+00:00"
+          "updated_at": "2026-12-19T10:54:59.210354004+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:45:25.448931+00:00",
+        "stock_checked_at": "2026-12-19T04:51:46.202326+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 705,
-      "rf_checked_at": "2026-12-18T04:45:25.448931Z",
+      "rf_ping_ms": 740,
+      "rf_checked_at": "2026-12-19T04:51:46.202326Z",
       "uptime_pct": 99.97,
       "avg_rating": 4.71,
       "reviews_count": 7,
@@ -1750,7 +1750,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.831652Z"
+      "updated_at": "2026-12-19T10:54:59.210761Z"
     },
     {
       "id": "e848b660-2906-4934-a6f1-cb3b8def3012",
@@ -1804,13 +1804,13 @@
       "features": {
         "ddos_protection": true,
         "no_kyc": true,
-        "stock_checked_at": "2026-12-18T04:45:28.204661+00:00",
+        "stock_checked_at": "2026-12-19T04:51:48.936076+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:45:28.204661Z",
+      "rf_checked_at": "2026-12-19T04:51:48.936076Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.67,
       "reviews_count": 6,
@@ -1854,7 +1854,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:28.204661Z"
+      "updated_at": "2026-12-19T04:51:48.936076Z"
     },
     {
       "id": "1ea56a85-76cf-4470-a64e-19c423d10273",
@@ -1912,9 +1912,9 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 940,
-          "open_pct": 99.9,
-          "trend7": -0.1,
-          "updated_at": "2026-12-18T11:51:02.343401264+00:00",
+          "open_pct": 99.8,
+          "trend7": -0.2,
+          "updated_at": "2026-12-19T10:54:21.255221580+00:00",
           "url": "https://atlas.redline.ac/h/timeweb/"
         },
         "ripe_networks": {
@@ -1926,25 +1926,25 @@
           "ipv4_prefixes_count": 994,
           "ipv6_prefixes_count": 31,
           "sample_prefixes": [
-            "5.42.116.0/24",
-            "45.8.98.0/24",
-            "200.169.180.0/24",
-            "185.178.44.0/24",
-            "201.51.11.0/24",
-            "194.32.236.0/24",
-            "92.53.104.0/24",
-            "89.23.97.0/24"
+            "217.25.88.0/24",
+            "147.45.105.0/24",
+            "94.198.223.0/24",
+            "200.165.238.0/24",
+            "188.225.43.0/24",
+            "83.217.200.0/24",
+            "109.71.247.0/24",
+            "92.53.98.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.824645966+00:00"
+          "updated_at": "2026-12-19T10:54:59.213598029+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:41.817583+00:00",
+        "stock_checked_at": "2026-12-19T04:51:01.940332+00:00",
         "stock_status": "available",
         "trial_days": 0
       },
       "vpn_ready": true,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:44:41.817583Z",
+      "rf_checked_at": "2026-12-19T04:51:01.940332Z",
       "uptime_pct": 99.94,
       "avg_rating": 4.54,
       "reviews_count": 28,
@@ -1995,7 +1995,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.824912Z"
+      "updated_at": "2026-12-19T10:54:59.213744Z"
     },
     {
       "id": "9148dae8-ef6d-4477-8ce2-dff2b282d7b0",
@@ -2033,13 +2033,13 @@
         "datacenter": "Equinix Frankfurt",
         "ddos_protection": true,
         "ipv6_free": true,
-        "stock_checked_at": "2026-12-18T04:45:30.382121+00:00",
+        "stock_checked_at": "2026-12-19T04:51:51.661441+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 333,
-      "rf_checked_at": "2026-12-18T04:45:30.382121Z",
+      "rf_ping_ms": 918,
+      "rf_checked_at": "2026-12-19T04:51:51.661441Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.5,
       "reviews_count": 4,
@@ -2086,7 +2086,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:30.382121Z"
+      "updated_at": "2026-12-19T04:51:51.661441Z"
     },
     {
       "id": "dc6577b5-3bce-439a-830c-56b455681534",
@@ -2140,8 +2140,8 @@
           "has_cut": false,
           "measured": 444,
           "open_pct": 99.5,
-          "trend7": 0.2,
-          "updated_at": "2026-12-18T11:51:02.356233161+00:00",
+          "trend7": 0.1,
+          "updated_at": "2026-12-19T10:54:21.258004070+00:00",
           "url": "https://atlas.redline.ac/h/beget/"
         },
         "ripe_networks": {
@@ -2152,25 +2152,25 @@
           "ipv4_prefixes_count": 535,
           "ipv6_prefixes_count": 5,
           "sample_prefixes": [
-            "45.146.164.0/22",
-            "159.194.196.0/22",
-            "31.207.75.0/24",
-            "5.181.110.0/24",
-            "45.11.92.0/24",
-            "155.212.188.0/24",
-            "217.114.9.0/24",
-            "193.168.47.0/24"
+            "194.156.118.0/24",
+            "45.141.76.0/22",
+            "95.214.61.0/24",
+            "159.194.205.0/24",
+            "141.133.201.0/24",
+            "45.84.227.0/24",
+            "45.144.176.0/24",
+            "45.90.32.0/22"
           ],
-          "updated_at": "2026-12-18T11:52:10.836687916+00:00"
+          "updated_at": "2026-12-19T10:54:59.220998852+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:33.289275+00:00",
+        "stock_checked_at": "2026-12-19T04:50:53.380488+00:00",
         "stock_status": "available",
         "trial_days": 30
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:44:33.289275Z",
+      "rf_ping_ms": 856,
+      "rf_checked_at": "2026-12-19T04:50:53.380488Z",
       "uptime_pct": 99.96,
       "avg_rating": 4.44,
       "reviews_count": 25,
@@ -2225,7 +2225,7 @@
       "featured_rank": 0,
       "benchmarks_count": 2,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.836805Z"
+      "updated_at": "2026-12-19T10:54:59.221183Z"
     },
     {
       "id": "8985eab8-3707-455a-bec7-e113fea79dcb",
@@ -2269,7 +2269,7 @@
           "measured": 2,
           "open_pct": 100.0,
           "trend7": 16.7,
-          "updated_at": "2026-12-18T11:51:02.395339203+00:00",
+          "updated_at": "2026-12-19T10:54:21.312980431+00:00",
           "url": "https://atlas.redline.ac/h/alfahost/"
         },
         "ripe_networks": {
@@ -2277,27 +2277,27 @@
             206715
           ],
           "holder": "UXHOST UXHOST LTD",
-          "ipv4_prefixes_count": 23,
+          "ipv4_prefixes_count": 24,
           "ipv6_prefixes_count": 4,
           "sample_prefixes": [
+            "144.31.178.0/24",
             "144.31.173.0/24",
             "91.108.250.0/24",
+            "104.165.205.0/24",
             "92.242.165.0/24",
-            "144.31.174.0/24",
-            "144.31.177.0/24",
-            "144.31.178.0/24",
-            "89.125.94.0/24",
-            "48.102.246.0/24"
+            "144.31.172.0/24",
+            "150.251.142.0/24",
+            "93.89.216.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.833478245+00:00"
+          "updated_at": "2026-12-19T10:54:59.218206543+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:15.956194+00:00",
+        "stock_checked_at": "2026-12-19T04:50:42.044704+00:00",
         "stock_status": "limited"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 660,
-      "rf_checked_at": "2026-12-18T04:44:15.956194Z",
+      "rf_ping_ms": 470,
+      "rf_checked_at": "2026-12-19T04:50:42.044704Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.43,
       "reviews_count": 0,
@@ -2341,7 +2341,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.833636Z"
+      "updated_at": "2026-12-19T10:54:59.218380Z"
     },
     {
       "id": "43c0442a-a60f-428b-9c02-ec3aecf36f92",
@@ -2392,19 +2392,19 @@
         "red_atlas": {
           "blocked": 1,
           "has_cut": false,
-          "measured": 469,
+          "measured": 470,
           "open_pct": 99.4,
-          "trend7": 12.5,
-          "updated_at": "2026-12-18T11:51:02.337161183+00:00",
+          "trend7": 0.3,
+          "updated_at": "2026-12-19T10:54:21.268155180+00:00",
           "url": "https://atlas.redline.ac/h/regru/"
         },
-        "stock_checked_at": "2026-12-18T04:45:35.640012+00:00",
+        "stock_checked_at": "2026-12-19T04:52:00.479203+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 208,
-      "rf_checked_at": "2026-12-18T04:45:35.640012Z",
+      "rf_ping_ms": 999,
+      "rf_checked_at": "2026-12-19T04:52:00.479203Z",
       "uptime_pct": 99.93,
       "avg_rating": 4.33,
       "reviews_count": 15,
@@ -2459,7 +2459,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.337817Z"
+      "updated_at": "2026-12-19T10:54:21.268801Z"
     },
     {
       "id": "ef9de8c4-eb79-439d-b94d-46125548b297",
@@ -2500,9 +2500,9 @@
           "blocked": 2,
           "has_cut": false,
           "measured": 20,
-          "open_pct": 79.2,
-          "trend7": 0.8,
-          "updated_at": "2026-12-18T11:51:02.393969945+00:00",
+          "open_pct": 82.5,
+          "trend7": 0.0,
+          "updated_at": "2026-12-19T10:54:21.309436618+00:00",
           "url": "https://atlas.redline.ac/h/rawi/"
         },
         "ripe_networks": {
@@ -2513,24 +2513,24 @@
           "ipv4_prefixes_count": 21,
           "ipv6_prefixes_count": 4,
           "sample_prefixes": [
+            "48.103.233.0/24",
+            "78.17.177.0/24",
+            "48.103.203.0/24",
             "179.253.177.0/24",
-            "201.10.90.0/24",
-            "179.253.176.0/24",
-            "48.103.201.0/24",
             "31.77.178.0/24",
             "78.17.171.0/24",
-            "31.77.179.0/24",
-            "179.253.163.0/24"
+            "31.77.253.0/24",
+            "31.77.60.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.853162835+00:00"
+          "updated_at": "2026-12-19T10:54:59.237318757+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:18.522748+00:00",
+        "stock_checked_at": "2026-12-19T04:50:44.34184+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 582,
-      "rf_checked_at": "2026-12-18T04:44:18.522748Z",
+      "rf_ping_ms": 361,
+      "rf_checked_at": "2026-12-19T04:50:44.341840Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.29,
       "reviews_count": 0,
@@ -2574,7 +2574,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.853316Z"
+      "updated_at": "2026-12-19T10:54:59.237487Z"
     },
     {
       "id": "ef35e044-d124-4da5-b62a-b44040d2a71b",
@@ -2616,18 +2616,18 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 96,
-          "open_pct": 84.7,
-          "trend7": -5.2,
-          "updated_at": "2026-12-18T11:51:02.388322299+00:00",
+          "open_pct": 87.2,
+          "trend7": -2.8,
+          "updated_at": "2026-12-19T10:54:21.306328581+00:00",
           "url": "https://atlas.redline.ac/h/senko/"
         },
-        "stock_checked_at": "2026-12-18T04:44:44.325562+00:00",
+        "stock_checked_at": "2026-12-19T04:51:04.720292+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 801,
-      "rf_checked_at": "2026-12-18T04:44:44.325562Z",
+      "rf_ping_ms": 939,
+      "rf_checked_at": "2026-12-19T04:51:04.720292Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.25,
       "reviews_count": 4,
@@ -2671,7 +2671,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.388620Z"
+      "updated_at": "2026-12-19T10:54:21.306479Z"
     },
     {
       "id": "cea4a381-baea-4f1b-9a53-ac0966d30c97",
@@ -2708,13 +2708,13 @@
         "cpu_family": "AMD EPYC 7543P",
         "ipv6_free": true,
         "panel": "Custom KVM Panel",
-        "stock_checked_at": "2026-12-18T04:45:38.083167+00:00",
+        "stock_checked_at": "2026-12-19T04:52:02.702817+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 680,
-      "rf_checked_at": "2026-12-18T04:45:38.083167Z",
+      "rf_ping_ms": 493,
+      "rf_checked_at": "2026-12-19T04:52:02.702817Z",
       "uptime_pct": 99.95,
       "avg_rating": 4.25,
       "reviews_count": 4,
@@ -2761,7 +2761,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:38.083167Z"
+      "updated_at": "2026-12-19T04:52:02.702817Z"
     },
     {
       "id": "7f3dfe70-a347-48ee-8580-e1db579c30d1",
@@ -2805,9 +2805,9 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 34,
-          "open_pct": 80.4,
-          "trend7": -2.3,
-          "updated_at": "2026-12-18T11:51:02.392140824+00:00",
+          "open_pct": 79.4,
+          "trend7": -3.3,
+          "updated_at": "2026-12-19T10:54:21.310837746+00:00",
           "url": "https://atlas.redline.ac/h/akenai/"
         },
         "ripe_networks": {
@@ -2818,24 +2818,24 @@
           "ipv4_prefixes_count": 22,
           "ipv6_prefixes_count": 6,
           "sample_prefixes": [
+            "31.59.178.0/24",
             "48.102.240.0/24",
-            "31.77.154.0/24",
+            "31.77.114.0/24",
+            "48.102.237.0/24",
+            "31.77.201.0/24",
             "31.77.29.0/24",
-            "31.77.152.0/23",
-            "94.183.179.0/24",
-            "31.76.249.0/24",
-            "48.102.238.0/24",
-            "31.77.114.0/24"
+            "31.76.91.0/24",
+            "31.77.152.0/23"
           ],
-          "updated_at": "2026-12-18T11:52:10.828803666+00:00"
+          "updated_at": "2026-12-19T10:54:59.216479025+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:20.396278+00:00",
+        "stock_checked_at": "2026-12-19T04:50:46.255161+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 163,
-      "rf_checked_at": "2026-12-18T04:44:20.396278Z",
+      "rf_ping_ms": 166,
+      "rf_checked_at": "2026-12-19T04:50:46.255161Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.22,
       "reviews_count": 0,
@@ -2893,7 +2893,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.829809Z"
+      "updated_at": "2026-12-19T10:54:59.216649Z"
     },
     {
       "id": "35f91281-a51d-46bd-bbcd-b6a729f3d111",
@@ -2942,25 +2942,25 @@
           "ipv4_prefixes_count": 124,
           "ipv6_prefixes_count": 1,
           "sample_prefixes": [
-            "91.227.68.0/24",
-            "129.101.119.0/24",
-            "129.101.113.0/24",
-            "185.175.158.0/24",
             "31.130.133.0/24",
-            "153.80.83.0/24",
-            "179.66.186.0/24",
-            "82.147.67.0/24"
+            "186.246.31.0/24",
+            "83.217.202.0/24",
+            "147.45.102.0/24",
+            "177.177.213.0/24",
+            "147.45.147.0/24",
+            "46.8.97.0/24",
+            "185.177.216.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.822941853+00:00"
+          "updated_at": "2026-12-19T10:54:59.208930794+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:05.374983+00:00",
+        "stock_checked_at": "2026-12-19T04:50:32.580094+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 913,
-      "rf_checked_at": "2026-12-18T04:44:05.374983Z",
+      "rf_ping_ms": 851,
+      "rf_checked_at": "2026-12-19T04:50:32.580094Z",
       "uptime_pct": 99.85,
       "avg_rating": 4.2,
       "reviews_count": 0,
@@ -3010,7 +3010,7 @@
       "featured_rank": 0,
       "benchmarks_count": 2,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.823338Z"
+      "updated_at": "2026-12-19T10:54:59.209273Z"
     },
     {
       "id": "353a2972-a93e-402d-a583-bbf4c3f928eb",
@@ -3061,16 +3061,16 @@
           "measured": 4,
           "open_pct": 89.4,
           "trend7": -8.3,
-          "updated_at": "2026-12-18T11:51:02.398809738+00:00",
+          "updated_at": "2026-12-19T10:54:21.317009597+00:00",
           "url": "https://atlas.redline.ac/h/doubleservers/"
         },
-        "stock_checked_at": "2026-12-18T04:43:59.993228+00:00",
+        "stock_checked_at": "2026-12-19T04:50:27.266234+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 204,
-      "rf_checked_at": "2026-12-18T04:43:59.993228Z",
+      "rf_ping_ms": 190,
+      "rf_checked_at": "2026-12-19T04:50:27.266234Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.18,
       "reviews_count": 0,
@@ -3114,7 +3114,7 @@
       "featured_rank": 75,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.399002Z"
+      "updated_at": "2026-12-19T10:54:21.317179Z"
     },
     {
       "id": "f41c034b-433b-4feb-80f8-ce41052ffcb7",
@@ -3172,12 +3172,12 @@
         "policy_badge": "Торренты запрещены",
         "port_gbps": 1,
         "red_atlas": {
-          "blocked": 3,
+          "blocked": 4,
           "has_cut": false,
           "measured": 339,
-          "open_pct": 82.8,
-          "trend7": -3.1,
-          "updated_at": "2026-12-18T11:51:02.384739981+00:00",
+          "open_pct": 85.7,
+          "trend7": -0.3,
+          "updated_at": "2026-12-19T10:54:21.304430950+00:00",
           "url": "https://atlas.redline.ac/h/aeza/"
         },
         "ripe_networks": {
@@ -3193,25 +3193,25 @@
           "ipv4_prefixes_count": 612,
           "ipv6_prefixes_count": 48,
           "sample_prefixes": [
-            "45.15.160.0/24",
-            "82.148.242.0/24",
-            "45.89.110.0/24",
-            "45.15.166.0/24",
-            "82.148.250.0/24",
-            "95.181.173.0/24",
-            "82.148.243.0/24",
-            "45.133.209.0/24"
+            "45.15.142.0/24",
+            "45.86.69.0/24",
+            "185.203.6.0/24",
+            "91.211.13.0/24",
+            "45.130.254.0/24",
+            "194.76.137.0/24",
+            "45.159.144.0/24",
+            "83.141.84.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.835109901+00:00"
+          "updated_at": "2026-12-19T10:54:59.203236008+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:43:46.786353+00:00",
+        "stock_checked_at": "2026-12-19T04:50:14.583839+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:43:46.786353Z",
+      "rf_ping_ms": 820,
+      "rf_checked_at": "2026-12-19T04:50:14.583839Z",
       "uptime_pct": 99.85,
       "avg_rating": 4.13,
       "reviews_count": 24,
@@ -3267,7 +3267,7 @@
       "featured_rank": 100,
       "benchmarks_count": 13,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.835244Z"
+      "updated_at": "2026-12-19T10:54:59.203882Z"
     },
     {
       "id": "2f8b4313-80e2-441d-8147-d19f1976479f",
@@ -3320,16 +3320,16 @@
           "measured": 0,
           "open_pct": null,
           "trend7": null,
-          "updated_at": "2026-12-18T11:51:02.409453013+00:00",
+          "updated_at": "2026-12-19T10:54:21.325378435+00:00",
           "url": "https://atlas.redline.ac/h/ruvds/"
         },
-        "stock_checked_at": "2026-12-18T04:45:42.738393+00:00",
+        "stock_checked_at": "2026-12-19T04:52:06.652127+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:45:42.738393Z",
+      "rf_checked_at": "2026-12-19T04:52:06.652127Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.09,
       "reviews_count": 22,
@@ -3373,321 +3373,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.409655Z"
-    },
-    {
-      "id": "e884a727-84c1-4fb4-8e0b-762d901314c1",
-      "slug": "ux-cloud",
-      "name": "UX.Cloud",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps",
-        "vds_high"
-      ],
-      "logo_url": null,
-      "website_url": "https://ux.cloud",
-      "affiliate_url": "https://ux.cloud/register?ref=I4VUWS0E",
-      "promo_code": "I4VUWS0E",
-      "promo_text": "Предзаказ — Хостинг начинает работу  14.12.2026 и имеет свежие подсети.",
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Новый облачный провайдер на стадии запуска (предзаказ): оформляется собственная подсеть с прямой доступностью из РФ.",
-      "summary_en": null,
-      "verdict_ru": "Перспективный хостер в предзаказе со своей именной подсетью под доступность из РФ.",
-      "founded_year": 2026,
-      "min_price_rub": 180,
-      "min_price_usd": 1.9,
-      "locations": [
-        "DE",
-        "NL",
-        "RU"
-      ],
-      "payment_methods": [
-        "mir",
-        "sbp",
-        "card_rf",
-        "crypto"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "no_kyc": true,
-        "stock_checked_at": "2026-12-18T04:44:54.268264+00:00",
-        "stock_status": "available"
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 537,
-      "rf_checked_at": "2026-12-18T04:44:54.268264Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 4.07,
-      "reviews_count": 0,
-      "score_total": 81.5,
-      "score_breakdown": {
-        "community_reviews": 84.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 4.07,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 81.5,
-        "value_convenience": 100.0
-      },
-      "pros_summary": [],
-      "cons_summary": [],
-      "faq": [
-        {
-          "a": "У провайдера UX.Cloud представлены следующие локации: DE, NL, RU. Минимальный тариф — от 180 ₽/мес. Доступность из РФ: открывается напрямую (зафиксированный пинг ~503 мс).",
-          "q": "В каких странах размещаются серверы UX.Cloud и сколько стоят тарифы?"
-        },
-        {
-          "a": "Провайдер UX.Cloud поддерживает оплату: Мир, СБП, card_rf, криптовалюта. Предзаказ — получение собственной подсети для доступности из РФ.",
-          "q": "Какие способы оплаты принимает UX.Cloud из России?"
-        }
-      ],
-      "fup_policy": "hard_cap",
-      "fup_details_ru": "Фиксированные квоты трафика по тарифам: от 1 ТБ (Тестовый/Nano) до 32 ТБ (XL). Публичного FUP-шейпа (в Мбит/с) не заявлено; AUP допускает соразмерные меры защиты общих ресурсов. Локации на витрине до авторизации не раскрываются.",
-      "tos_notes": {
-        "kyc_note": "Регистрация по email без заранее заявленного паспорта/телефона (могут отклонить заказ при непрохождении проверки оплаты)",
-        "kyc_required": false,
-        "refund_policy": "Право отказа для потребителей в течение 14 дней по /legal/cancellations (pro-rata удержание за оказанное время)",
-        "tos_url": "https://ux.cloud/legal/acceptable-use",
-        "trial_note": "Бесплатного триала нет (есть стартовый тариф Тестовый за 180 ₽/мес)",
-        "verified_at": "03.12.2026"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-18T04:44:54.268264Z"
-    },
-    {
-      "id": "f1013f11-5866-4c4c-a18b-730fb0caf282",
-      "slug": "h1cloud",
-      "name": "H1Cloud",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps",
-        "budget"
-      ],
-      "logo_url": null,
-      "website_url": "https://h1cloud.pro",
-      "affiliate_url": "https://my.h1cloud.pro/?ref=528126853",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Ультрабюджетный облачный VPS-провайдер с моментальным развёртыванием серверов под боты, веб-проекты и тестовые задачи.",
-      "summary_en": null,
-      "verdict_ru": "Практичный вариант с минимальным порогом входа для быстрых облачных узлов и тестовых стендов.",
-      "founded_year": 2023,
-      "min_price_rub": 350,
-      "min_price_usd": 0.58,
-      "locations": [
-        "DE",
-        "NL",
-        "PL",
-        "FI",
-        "SE",
-        "RU",
-        "TR",
-        "US",
-        "LT",
-        "EE",
-        "CH",
-        "IL",
-        "GE"
-      ],
-      "payment_methods": [
-        "sbp",
-        "mir",
-        "crypto",
-        "usdt"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "ipv6": true,
-        "no_kyc": true,
-        "nvme": true,
-        "port_gbps": 1,
-        "ripe_networks": {
-          "asns": [
-            218736
-          ],
-          "holder": "H1CLOUD H1CLOUD LTD",
-          "ipv4_prefixes_count": 16,
-          "ipv6_prefixes_count": 1,
-          "sample_prefixes": [
-            "82.27.77.0/24",
-            "13.141.36.0/23",
-            "195.206.235.0/24",
-            "13.141.51.0/24",
-            "79.182.39.0/24",
-            "82.139.231.0/24",
-            "164.37.224.0/24",
-            "169.40.112.0/24"
-          ],
-          "updated_at": "2026-12-18T11:52:10.847424036+00:00"
-        },
-        "stock_checked_at": "2026-12-18T04:44:47.023172+00:00",
-        "stock_status": "available",
-        "vless_ready": true
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 859,
-      "rf_checked_at": "2026-12-18T04:44:47.023172Z",
-      "uptime_pct": 99.8,
-      "avg_rating": 4.07,
-      "reviews_count": 0,
-      "score_total": 81.5,
-      "score_breakdown": {
-        "community_reviews": 84.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 4.07,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 81.5,
-        "value_convenience": 100.0
-      },
-      "pros_summary": [
-        "Очень низкий порог входа и быстрая активация",
-        "Удобная оплата из РФ (СБП, криптовалюта)",
-        "Широкая география размещения серверов"
-      ],
-      "cons_summary": [
-        "Молодой провайдер без корпоративного SLA",
-        "На ультрабюджетных тарифах плотный шаринг CPU"
-      ],
-      "faq": [
-        {
-          "a": "У провайдера H1Cloud представлены следующие локации: DE, NL, PL, FI, SE, RU, TR, US, LT, EE, CH, IL, GE. Минимальный тариф — от 350 ₽/мес. Доступность из РФ: открывается напрямую (зафиксированный пинг ~999 мс).",
-          "q": "В каких странах размещаются серверы H1Cloud и сколько стоят тарифы?"
-        }
-      ],
-      "fup_policy": "soft_shape",
-      "fup_details_ru": "Месячной квоты ТБ нет, но п. 8.8 Соглашения вводит чёткий FUP: при непрерывном трафике >50 МБ/с (~400 Мбит/с) дольше 30 мин скорость ограничивается до 20 МБ/с (~160 Мбит/с), пока нагрузка не снизится <10 МБ/с (~80 Мбит/с) на 1 час.",
-      "tos_notes": {
-        "kyc_note": "Вход по email, Google или Telegram без паспорта; по п. 4.7 возможен запрос подтверждения платежа при антифроде",
-        "kyc_required": false,
-        "refund_policy": "При удалении сервера остаток дней автоматически возвращается на внутренний баланс; вывод на карту не осуществляется",
-        "tos_url": "https://h1cloud.pro/docs/terms.html",
-        "trial_note": "Бесплатного триала нет (минимальный сервер от 55 ₽/мес)",
-        "verified_at": "03.12.2026"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-18T11:52:10.847581Z"
-    },
-    {
-      "id": "40c42d7e-b289-4405-95e7-04c2b22abe0a",
-      "slug": "soulful",
-      "name": "Soulful Host",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps",
-        "vds_high"
-      ],
-      "logo_url": null,
-      "website_url": "https://my.soulful.host",
-      "affiliate_url": "https://my.soulful.host/?from=557",
-      "promo_code": null,
-      "promo_text": "Высокая скорость в DE / EE / PL",
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Быстрые VPS в Германии, Эстонии и Польше. Безлимит на части тарифов в Германии, на остальных после лимита скорость снижается до 200 Мбит/с.",
-      "summary_en": null,
-      "verdict_ru": "Отличная скорость сети в Европе; перед покупкой проверяйте лимит трафика на выбранном тарифе (после исчерпания — 200 Мбит/с).",
-      "founded_year": 2023,
-      "min_price_rub": 450,
-      "min_price_usd": 4.9,
-      "locations": [
-        "DE",
-        "PL",
-        "NL"
-      ],
-      "payment_methods": [
-        "visa_mc",
-        "crypto"
-      ],
-      "features": {
-        "ddos_protection": true,
-        "has_nofup_plans": true,
-        "no_kyc": true,
-        "red_atlas": {
-          "blocked": 0,
-          "has_cut": false,
-          "measured": 5,
-          "open_pct": 73.3,
-          "trend7": 6.7,
-          "updated_at": "2026-12-18T11:51:02.403555884+00:00",
-          "url": "https://atlas.redline.ac/h/soulful/"
-        },
-        "stock_checked_at": "2026-12-18T04:44:49.258172+00:00",
-        "stock_status": "available"
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 437,
-      "rf_checked_at": "2026-12-18T04:44:49.258172Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 4.07,
-      "reviews_count": 0,
-      "score_total": 81.5,
-      "score_breakdown": {
-        "community_reviews": 84.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 4.07,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 81.5,
-        "value_convenience": 100.0
-      },
-      "pros_summary": [],
-      "cons_summary": [],
-      "faq": [
-        {
-          "a": "У провайдера Soulful Host представлены следующие локации: DE, PL, NL. Минимальный тариф — от 450 ₽/мес. Доступность из РФ: открывается напрямую (зафиксированный пинг ~417 мс).",
-          "q": "В каких странах размещаются серверы Soulful Host и сколько стоят тарифы?"
-        },
-        {
-          "a": "Провайдер Soulful Host поддерживает оплату: visa_mc, криптовалюта. Высокая скорость в DE / EE / PL.",
-          "q": "Какие способы оплаты принимает Soulful Host из России?"
-        }
-      ],
-      "fup_policy": "soft_shape",
-      "fup_details_ru": "На линейке Comet (250–500 Мбит/с) FUP отсутствует — честный безлимит. На Nebula и Stellar (1–10 Гбит/с) входящий трафик бесплатен, а на исходящий действует лимит 3–44 ТБ (в Германии выше, в других локациях ниже), после чего скорость режется до 10 Мбит/с (докуп €1/ТБ) или до 200 Мбит/с при постоянной высокой нагрузке.",
-      "tos_notes": {
-        "kyc_note": "По Privacy Policy требуются имя, email и страна; паспорт в ToS не указан (биллинг BILLmanager)",
-        "kyc_required": false,
-        "refund_policy": "Безусловного возврата нет; возврат за неиспользованные дни возможен только при простое по вине провайдера",
-        "tos_url": "https://soulful.host/legal",
-        "trial_note": "Бесплатного триала нет",
-        "verified_at": "03.12.2026"
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-18T11:51:02.403694Z"
+      "updated_at": "2026-12-19T10:54:21.325530Z"
     },
     {
       "id": "eb18561b-24af-4953-803a-be965b396fd5",
@@ -3740,20 +3426,20 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 23,
-          "open_pct": 93.4,
-          "trend7": 3.2,
-          "updated_at": "2026-12-18T11:51:02.372949540+00:00",
+          "open_pct": 94.8,
+          "trend7": 4.1,
+          "updated_at": "2026-12-19T10:54:21.291584544+00:00",
           "url": "https://atlas.redline.ac/h/turtleguard/"
         },
         "sla_pct": 99.95,
-        "stock_checked_at": "2026-12-18T04:44:51.999219+00:00",
+        "stock_checked_at": "2026-12-19T04:51:14.52664+00:00",
         "stock_status": "available",
         "waf": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 412,
-      "rf_checked_at": "2026-12-18T04:44:51.999219Z",
+      "rf_ping_ms": 377,
+      "rf_checked_at": "2026-12-19T04:51:14.526640Z",
       "uptime_pct": 99.95,
       "avg_rating": 4.07,
       "reviews_count": 0,
@@ -3821,7 +3507,321 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.373129Z"
+      "updated_at": "2026-12-19T10:54:21.291856Z"
+    },
+    {
+      "id": "40c42d7e-b289-4405-95e7-04c2b22abe0a",
+      "slug": "soulful",
+      "name": "Soulful Host",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://my.soulful.host",
+      "affiliate_url": "https://my.soulful.host/?from=557",
+      "promo_code": null,
+      "promo_text": "Высокая скорость в DE / EE / PL",
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Быстрые VPS в Германии, Эстонии и Польше. Безлимит на части тарифов в Германии, на остальных после лимита скорость снижается до 200 Мбит/с.",
+      "summary_en": null,
+      "verdict_ru": "Отличная скорость сети в Европе; перед покупкой проверяйте лимит трафика на выбранном тарифе (после исчерпания — 200 Мбит/с).",
+      "founded_year": 2023,
+      "min_price_rub": 450,
+      "min_price_usd": 4.9,
+      "locations": [
+        "DE",
+        "PL",
+        "NL"
+      ],
+      "payment_methods": [
+        "visa_mc",
+        "crypto"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "has_nofup_plans": true,
+        "no_kyc": true,
+        "red_atlas": {
+          "blocked": 0,
+          "has_cut": false,
+          "measured": 5,
+          "open_pct": 76.7,
+          "trend7": 10.0,
+          "updated_at": "2026-12-19T10:54:21.320536719+00:00",
+          "url": "https://atlas.redline.ac/h/soulful/"
+        },
+        "stock_checked_at": "2026-12-19T04:51:06.889533+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 393,
+      "rf_checked_at": "2026-12-19T04:51:06.889533Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 4.07,
+      "reviews_count": 0,
+      "score_total": 81.5,
+      "score_breakdown": {
+        "community_reviews": 84.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 4.07,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 81.5,
+        "value_convenience": 100.0
+      },
+      "pros_summary": [],
+      "cons_summary": [],
+      "faq": [
+        {
+          "a": "У провайдера Soulful Host представлены следующие локации: DE, PL, NL. Минимальный тариф — от 450 ₽/мес. Доступность из РФ: открывается напрямую (зафиксированный пинг ~417 мс).",
+          "q": "В каких странах размещаются серверы Soulful Host и сколько стоят тарифы?"
+        },
+        {
+          "a": "Провайдер Soulful Host поддерживает оплату: visa_mc, криптовалюта. Высокая скорость в DE / EE / PL.",
+          "q": "Какие способы оплаты принимает Soulful Host из России?"
+        }
+      ],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "На линейке Comet (250–500 Мбит/с) FUP отсутствует — честный безлимит. На Nebula и Stellar (1–10 Гбит/с) входящий трафик бесплатен, а на исходящий действует лимит 3–44 ТБ (в Германии выше, в других локациях ниже), после чего скорость режется до 10 Мбит/с (докуп €1/ТБ) или до 200 Мбит/с при постоянной высокой нагрузке.",
+      "tos_notes": {
+        "kyc_note": "По Privacy Policy требуются имя, email и страна; паспорт в ToS не указан (биллинг BILLmanager)",
+        "kyc_required": false,
+        "refund_policy": "Безусловного возврата нет; возврат за неиспользованные дни возможен только при простое по вине провайдера",
+        "tos_url": "https://soulful.host/legal",
+        "trial_note": "Бесплатного триала нет",
+        "verified_at": "03.12.2026"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-19T10:54:21.320706Z"
+    },
+    {
+      "id": "e884a727-84c1-4fb4-8e0b-762d901314c1",
+      "slug": "ux-cloud",
+      "name": "UX.Cloud",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://ux.cloud",
+      "affiliate_url": "https://ux.cloud/register?ref=I4VUWS0E",
+      "promo_code": "I4VUWS0E",
+      "promo_text": "Предзаказ — Хостинг начинает работу  14.12.2026 и имеет свежие подсети.",
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Новый облачный провайдер на стадии запуска (предзаказ): оформляется собственная подсеть с прямой доступностью из РФ.",
+      "summary_en": null,
+      "verdict_ru": "Перспективный хостер в предзаказе со своей именной подсетью под доступность из РФ.",
+      "founded_year": 2026,
+      "min_price_rub": 180,
+      "min_price_usd": 1.9,
+      "locations": [
+        "DE",
+        "NL",
+        "RU"
+      ],
+      "payment_methods": [
+        "mir",
+        "sbp",
+        "card_rf",
+        "crypto"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "no_kyc": true,
+        "stock_checked_at": "2026-12-19T04:51:11.68155+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 553,
+      "rf_checked_at": "2026-12-19T04:51:11.681550Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 4.07,
+      "reviews_count": 0,
+      "score_total": 81.5,
+      "score_breakdown": {
+        "community_reviews": 84.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 4.07,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 81.5,
+        "value_convenience": 100.0
+      },
+      "pros_summary": [],
+      "cons_summary": [],
+      "faq": [
+        {
+          "a": "У провайдера UX.Cloud представлены следующие локации: DE, NL, RU. Минимальный тариф — от 180 ₽/мес. Доступность из РФ: открывается напрямую (зафиксированный пинг ~503 мс).",
+          "q": "В каких странах размещаются серверы UX.Cloud и сколько стоят тарифы?"
+        },
+        {
+          "a": "Провайдер UX.Cloud поддерживает оплату: Мир, СБП, card_rf, криптовалюта. Предзаказ — получение собственной подсети для доступности из РФ.",
+          "q": "Какие способы оплаты принимает UX.Cloud из России?"
+        }
+      ],
+      "fup_policy": "hard_cap",
+      "fup_details_ru": "Фиксированные квоты трафика по тарифам: от 1 ТБ (Тестовый/Nano) до 32 ТБ (XL). Публичного FUP-шейпа (в Мбит/с) не заявлено; AUP допускает соразмерные меры защиты общих ресурсов. Локации на витрине до авторизации не раскрываются.",
+      "tos_notes": {
+        "kyc_note": "Регистрация по email без заранее заявленного паспорта/телефона (могут отклонить заказ при непрохождении проверки оплаты)",
+        "kyc_required": false,
+        "refund_policy": "Право отказа для потребителей в течение 14 дней по /legal/cancellations (pro-rata удержание за оказанное время)",
+        "tos_url": "https://ux.cloud/legal/acceptable-use",
+        "trial_note": "Бесплатного триала нет (есть стартовый тариф Тестовый за 180 ₽/мес)",
+        "verified_at": "03.12.2026"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-19T04:51:11.681550Z"
+    },
+    {
+      "id": "f1013f11-5866-4c4c-a18b-730fb0caf282",
+      "slug": "h1cloud",
+      "name": "H1Cloud",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "budget"
+      ],
+      "logo_url": null,
+      "website_url": "https://h1cloud.pro",
+      "affiliate_url": "https://my.h1cloud.pro/?ref=528126853",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Ультрабюджетный облачный VPS-провайдер с моментальным развёртыванием серверов под боты, веб-проекты и тестовые задачи.",
+      "summary_en": null,
+      "verdict_ru": "Практичный вариант с минимальным порогом входа для быстрых облачных узлов и тестовых стендов.",
+      "founded_year": 2023,
+      "min_price_rub": 350,
+      "min_price_usd": 0.58,
+      "locations": [
+        "DE",
+        "NL",
+        "PL",
+        "FI",
+        "SE",
+        "RU",
+        "TR",
+        "US",
+        "LT",
+        "EE",
+        "CH",
+        "IL",
+        "GE"
+      ],
+      "payment_methods": [
+        "sbp",
+        "mir",
+        "crypto",
+        "usdt"
+      ],
+      "features": {
+        "ddos_protection": true,
+        "ipv6": true,
+        "no_kyc": true,
+        "nvme": true,
+        "port_gbps": 1,
+        "ripe_networks": {
+          "asns": [
+            218736
+          ],
+          "holder": "H1CLOUD H1CLOUD LTD",
+          "ipv4_prefixes_count": 16,
+          "ipv6_prefixes_count": 1,
+          "sample_prefixes": [
+            "79.182.39.0/24",
+            "82.27.77.0/24",
+            "13.141.51.0/24",
+            "164.37.224.0/24",
+            "82.139.231.0/24",
+            "195.206.235.0/24",
+            "79.182.70.0/24",
+            "13.141.36.0/23"
+          ],
+          "updated_at": "2026-12-19T10:54:59.230873358+00:00"
+        },
+        "stock_checked_at": "2026-12-19T04:51:09.413608+00:00",
+        "stock_status": "available",
+        "vless_ready": true
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 727,
+      "rf_checked_at": "2026-12-19T04:51:09.413608Z",
+      "uptime_pct": 99.8,
+      "avg_rating": 4.07,
+      "reviews_count": 0,
+      "score_total": 81.5,
+      "score_breakdown": {
+        "community_reviews": 84.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 4.07,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 81.5,
+        "value_convenience": 100.0
+      },
+      "pros_summary": [
+        "Очень низкий порог входа и быстрая активация",
+        "Удобная оплата из РФ (СБП, криптовалюта)",
+        "Широкая география размещения серверов"
+      ],
+      "cons_summary": [
+        "Молодой провайдер без корпоративного SLA",
+        "На ультрабюджетных тарифах плотный шаринг CPU"
+      ],
+      "faq": [
+        {
+          "a": "У провайдера H1Cloud представлены следующие локации: DE, NL, PL, FI, SE, RU, TR, US, LT, EE, CH, IL, GE. Минимальный тариф — от 350 ₽/мес. Доступность из РФ: открывается напрямую (зафиксированный пинг ~999 мс).",
+          "q": "В каких странах размещаются серверы H1Cloud и сколько стоят тарифы?"
+        }
+      ],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "Месячной квоты ТБ нет, но п. 8.8 Соглашения вводит чёткий FUP: при непрерывном трафике >50 МБ/с (~400 Мбит/с) дольше 30 мин скорость ограничивается до 20 МБ/с (~160 Мбит/с), пока нагрузка не снизится <10 МБ/с (~80 Мбит/с) на 1 час.",
+      "tos_notes": {
+        "kyc_note": "Вход по email, Google или Telegram без паспорта; по п. 4.7 возможен запрос подтверждения платежа при антифроде",
+        "kyc_required": false,
+        "refund_policy": "При удалении сервера остаток дней автоматически возвращается на внутренний баланс; вывод на карту не осуществляется",
+        "tos_url": "https://h1cloud.pro/docs/terms.html",
+        "trial_note": "Бесплатного триала нет (минимальный сервер от 55 ₽/мес)",
+        "verified_at": "03.12.2026"
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-19T10:54:59.231089Z"
     },
     {
       "id": "23df124a-8430-4696-948f-84f0863bc120",
@@ -3872,17 +3872,17 @@
           "measured": 10,
           "open_pct": 85.0,
           "trend7": -6.7,
-          "updated_at": "2026-12-18T11:51:02.396812920+00:00",
+          "updated_at": "2026-12-19T10:54:21.314964236+00:00",
           "url": "https://atlas.redline.ac/h/datagio/"
         },
         "rf_payments": true,
-        "stock_checked_at": "2026-12-18T04:44:56.364623+00:00",
+        "stock_checked_at": "2026-12-19T04:51:16.592493+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 137,
-      "rf_checked_at": "2026-12-18T04:44:56.364623Z",
+      "rf_ping_ms": 133,
+      "rf_checked_at": "2026-12-19T04:51:16.592493Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.03,
       "reviews_count": 0,
@@ -3940,189 +3940,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.396938Z"
-    },
-    {
-      "id": "a3487d9d-6c78-498e-9dab-3edb7472b805",
-      "slug": "fourplex",
-      "name": "Fourplex",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps"
-      ],
-      "logo_url": null,
-      "website_url": "https://www.fourplex.net",
-      "affiliate_url": "https://www.fourplex.net",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Американский бутиковый провайдер с площадкой в Нью-Йорке, популярный в сообществе LowEndTalk. Предлагает две ключевые линейки: высокопроизводительные KVM VPS на AMD Ryzen 9 9900X (DDR5, NVMe RAID-1, порт 10 Гбит/с) от $3.50/мес и Storage VPS на Xeon (ZFS RAIDZ3, от 1 ТБ HDD за $5/мес).",
-      "summary_en": "US NYC-based boutique KVM provider popular on LowEndTalk, featuring AMD Ryzen 9 9900X (DDR5, NVMe RAID-1, 10 Gbps) VPS and ZFS RAIDZ3 Storage VPS from $5/mo.",
-      "verdict_ru": "Удачный выбор в США (Нью-Йорк) для прокси, ботов, хранилищ и даже выходных узлов Tor (провайдер лоялен к Tor-exit при наличии ресурсов). Мощные 12-ядерные ноды на Ryzen 9 9900X с DDR5 и 10-гигабитным портом сочетаются с честной политикой Fair Use и выделенной подсетью /64 IPv6.",
-      "founded_year": null,
-      "min_price_rub": 285,
-      "min_price_usd": 3.0,
-      "locations": [
-        "US"
-      ],
-      "payment_methods": [
-        "card_intl",
-        "crypto"
-      ],
-      "features": {
-        "cpu_family": "AMD Ryzen 9 9900X",
-        "ipv6_free": true,
-        "port_10gbps": true,
-        "stock_checked_at": "2026-12-18T04:45:46.027663+00:00",
-        "stock_status": "available",
-        "tor_exit_friendly": true
-      },
-      "vpn_ready": false,
-      "rf_accessible": true,
-      "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:45:46.027663Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 4.03,
-      "reviews_count": 0,
-      "score_total": 80.7,
-      "score_breakdown": {
-        "community_reviews": 84.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 4.03,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 80.7,
-        "value_convenience": 90.0
-      },
-      "pros_summary": [
-        "Топовое железо на KVM-линейке: AMD Ryzen 9 9900X, память DDR5, NVMe RAID-1 и порт 10 Гбит/с в Нью-Йорке",
-        "Доступные Storage VPS на ZFS RAIDZ3 от $5/мес за 1 ТБ диска",
-        "1 IPv4 + подсеть /64 IPv6 в комплекте и лояльное отношение к Tor-exit узлам"
-      ],
-      "cons_summary": [
-        "Единственная локация (Нью-Йорк, США) — высокий пинг до РФ по сравнению с европейскими площадками",
-        "Нет оплаты российскими картами/СБП (требуется иностранная карта или криптовалюта)"
-      ],
-      "faq": [
-        {
-          "a": "Вычислительная линейка в Нью-Йорке построена на 12-ядерных узлах AMD Ryzen 9 9900X с оперативной памятью DDR5, NVMe RAID-1 и каналом 10 Гбит/с.",
-          "q": "На каком процессоре работают обычные VPS в Fourplex?"
-        },
-        {
-          "a": "Да, линейка Storage VPS на базе Intel Xeon и ZFS RAIDZ3 предлагает от 1 ТБ дискового пространства всего от $5/мес.",
-          "q": "Есть ли у Fourplex серверы с большим диском?"
-        },
-        {
-          "a": "На каждый VPS выделяется 1 публичный IPv4 и подсеть /64 IPv6.",
-          "q": "Какие IP-адреса выдаются при заказе?"
-        }
-      ],
-      "fup_policy": "soft_shape",
-      "fup_details_ru": "Трафик без жёсткой доплаты за ГБ по модели Fair Use (unmetered fair-use): при длительной непрерывной загрузке 10 Гбит/с канала скорость может шейпиться.",
-      "tos_notes": {
-        "hardware_notes": "Compute VPS: AMD Ryzen 9 9900X (12-core ноды), DDR5, NVMe RAID-1, 10 Gbps; Storage VPS: Intel Xeon + ZFS RAIDZ3."
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-18T04:45:46.027663Z"
-    },
-    {
-      "id": "89b67089-03bb-4c07-a0ba-02f8f2f51151",
-      "slug": "sharptech",
-      "name": "SharpTech",
-      "category": "vpn_vps",
-      "subcategories": [
-        "vps",
-        "vds_high"
-      ],
-      "logo_url": null,
-      "website_url": "https://shrp.no",
-      "affiliate_url": "https://shrp.no",
-      "promo_code": null,
-      "promo_text": null,
-      "ip_change_policy": "paid",
-      "hourly_billing": false,
-      "trial_days": 0,
-      "ipv4_included": true,
-      "summary_ru": "Бутиковый норвежский облачный провайдер с локацией в Осло (billing.shrp.no). Предлагает виртуальные серверы KVM/NVMe с чистой норвежской подсетью, высокой стабильностью канала и ценами от $4.80/мес (~455 ₽).",
-      "summary_en": "Boutique Norwegian KVM/NVMe VPS provider in Oslo (shrp.no) known for clean Nordic IPs and high community rating, starting from $4.80/mo.",
-      "verdict_ru": "Редкая норвежская площадка в Осло с очень высокой лояльностью в комьюнити (96% положительных реакций / 4.80 из 5 в Bedolaga VPS Rating). Главный нюанс бутикового формата — ограниченный запас свободных нод в наличии и отсутствие массового профиля на Trustpilot.",
-      "founded_year": null,
-      "min_price_rub": 455,
-      "min_price_usd": 4.8,
-      "locations": [
-        "NO"
-      ],
-      "payment_methods": [
-        "card_intl",
-        "crypto"
-      ],
-      "features": {
-        "has_nofup_plans": false,
-        "limited_stock": true,
-        "panel": "billing.shrp.no",
-        "stock_checked_at": "2026-12-18T04:45:50.087838+00:00",
-        "stock_status": "available"
-      },
-      "vpn_ready": true,
-      "rf_accessible": true,
-      "rf_ping_ms": 178,
-      "rf_checked_at": "2026-12-18T04:45:50.087838Z",
-      "uptime_pct": 99.9,
-      "avg_rating": 4.03,
-      "reviews_count": 0,
-      "score_total": 80.7,
-      "score_breakdown": {
-        "community_reviews": 84.0,
-        "community_runs": 0,
-        "hardware": 78.0,
-        "ip_unlock_quality": 74.0,
-        "lab_runs": 0,
-        "profile": "vpn_vps",
-        "rating_5": 4.03,
-        "reviews_used": 0,
-        "rf_connectivity": 76.0,
-        "telegram_runs": 0,
-        "total_100": 80.7,
-        "value_convenience": 90.0
-      },
-      "pros_summary": [
-        "Редкая европейская локация — Норвегия (Осло) с чистыми IP-адресами",
-        "Высокая оценка от реальных пользователей в профильных чатах (4.80/5 в Bedolaga Rating)",
-        "Быстрые NVMe-диски и отсутствие массового оверселлинга за счёт лимитированного стока"
-      ],
-      "cons_summary": [
-        "Свободные серверы в Осло часто распроданы (нужно ловить пополнение в биллинге)",
-        "Небольшой масштаб проекта — мало публичных отзывов на крупных агрегаторах вроде Trustpilot"
-      ],
-      "faq": [
-        {
-          "a": "Это бутиковый провайдер в Осло с ограниченным числом стоек — свободные слоты быстро разбирают пользователи из профильных чатов.",
-          "q": "Почему серверы SharpTech часто отсутствуют в наличии?"
-        },
-        {
-          "a": "На Trustpilot у сервиса пока нет крупного профиля, однако в комьюнити Bedolaga VPS Rating он получил 96% положительных оценок (27 реакций).",
-          "q": "Где посмотреть отзывы о SharpTech?"
-        }
-      ],
-      "fup_policy": "unknown",
-      "fup_details_ru": "Провайдер работает в бутиковом формате со строгим контролем нагрузки на ноды; точные лимиты трафика отображаются в карточке конкретного пула в биллинге.",
-      "tos_notes": {
-        "billing_notes": "Заказ через billing.shrp.no/products/vm, оплата зарубежными картами и криптовалютой."
-      },
-      "featured_rank": 0,
-      "benchmarks_count": 0,
-      "status": "active",
-      "updated_at": "2026-12-18T04:45:50.087838Z"
+      "updated_at": "2026-12-19T10:54:21.315120Z"
     },
     {
       "id": "f0977761-a3cf-493c-a3f0-79100b7b7fd5",
@@ -4164,19 +3982,19 @@
           "blocked": 1,
           "has_cut": false,
           "measured": 9,
-          "open_pct": 77.8,
-          "trend7": -18.0,
-          "updated_at": "2026-12-18T11:51:02.404896257+00:00",
+          "open_pct": 81.5,
+          "trend7": -14.3,
+          "updated_at": "2026-12-19T10:54:21.318538116+00:00",
           "url": "https://atlas.redline.ac/h/vyrex/"
         },
         "rf_payments": true,
-        "stock_checked_at": "2026-12-18T04:45:52.884222+00:00",
+        "stock_checked_at": "2026-12-19T04:52:15.98623+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 730,
-      "rf_checked_at": "2026-12-18T04:45:52.884222Z",
+      "rf_ping_ms": 320,
+      "rf_checked_at": "2026-12-19T04:52:15.986230Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.03,
       "reviews_count": 0,
@@ -4226,7 +4044,189 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.405092Z"
+      "updated_at": "2026-12-19T10:54:21.318745Z"
+    },
+    {
+      "id": "a3487d9d-6c78-498e-9dab-3edb7472b805",
+      "slug": "fourplex",
+      "name": "Fourplex",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps"
+      ],
+      "logo_url": null,
+      "website_url": "https://www.fourplex.net",
+      "affiliate_url": "https://www.fourplex.net",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Американский бутиковый провайдер с площадкой в Нью-Йорке, популярный в сообществе LowEndTalk. Предлагает две ключевые линейки: высокопроизводительные KVM VPS на AMD Ryzen 9 9900X (DDR5, NVMe RAID-1, порт 10 Гбит/с) от $3.50/мес и Storage VPS на Xeon (ZFS RAIDZ3, от 1 ТБ HDD за $5/мес).",
+      "summary_en": "US NYC-based boutique KVM provider popular on LowEndTalk, featuring AMD Ryzen 9 9900X (DDR5, NVMe RAID-1, 10 Gbps) VPS and ZFS RAIDZ3 Storage VPS from $5/mo.",
+      "verdict_ru": "Удачный выбор в США (Нью-Йорк) для прокси, ботов, хранилищ и даже выходных узлов Tor (провайдер лоялен к Tor-exit при наличии ресурсов). Мощные 12-ядерные ноды на Ryzen 9 9900X с DDR5 и 10-гигабитным портом сочетаются с честной политикой Fair Use и выделенной подсетью /64 IPv6.",
+      "founded_year": null,
+      "min_price_rub": 285,
+      "min_price_usd": 3.0,
+      "locations": [
+        "US"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "cpu_family": "AMD Ryzen 9 9900X",
+        "ipv6_free": true,
+        "port_10gbps": true,
+        "stock_checked_at": "2026-12-19T04:52:09.678099+00:00",
+        "stock_status": "available",
+        "tor_exit_friendly": true
+      },
+      "vpn_ready": false,
+      "rf_accessible": true,
+      "rf_ping_ms": 999,
+      "rf_checked_at": "2026-12-19T04:52:09.678099Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 4.03,
+      "reviews_count": 0,
+      "score_total": 80.7,
+      "score_breakdown": {
+        "community_reviews": 84.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 4.03,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 80.7,
+        "value_convenience": 90.0
+      },
+      "pros_summary": [
+        "Топовое железо на KVM-линейке: AMD Ryzen 9 9900X, память DDR5, NVMe RAID-1 и порт 10 Гбит/с в Нью-Йорке",
+        "Доступные Storage VPS на ZFS RAIDZ3 от $5/мес за 1 ТБ диска",
+        "1 IPv4 + подсеть /64 IPv6 в комплекте и лояльное отношение к Tor-exit узлам"
+      ],
+      "cons_summary": [
+        "Единственная локация (Нью-Йорк, США) — высокий пинг до РФ по сравнению с европейскими площадками",
+        "Нет оплаты российскими картами/СБП (требуется иностранная карта или криптовалюта)"
+      ],
+      "faq": [
+        {
+          "a": "Вычислительная линейка в Нью-Йорке построена на 12-ядерных узлах AMD Ryzen 9 9900X с оперативной памятью DDR5, NVMe RAID-1 и каналом 10 Гбит/с.",
+          "q": "На каком процессоре работают обычные VPS в Fourplex?"
+        },
+        {
+          "a": "Да, линейка Storage VPS на базе Intel Xeon и ZFS RAIDZ3 предлагает от 1 ТБ дискового пространства всего от $5/мес.",
+          "q": "Есть ли у Fourplex серверы с большим диском?"
+        },
+        {
+          "a": "На каждый VPS выделяется 1 публичный IPv4 и подсеть /64 IPv6.",
+          "q": "Какие IP-адреса выдаются при заказе?"
+        }
+      ],
+      "fup_policy": "soft_shape",
+      "fup_details_ru": "Трафик без жёсткой доплаты за ГБ по модели Fair Use (unmetered fair-use): при длительной непрерывной загрузке 10 Гбит/с канала скорость может шейпиться.",
+      "tos_notes": {
+        "hardware_notes": "Compute VPS: AMD Ryzen 9 9900X (12-core ноды), DDR5, NVMe RAID-1, 10 Gbps; Storage VPS: Intel Xeon + ZFS RAIDZ3."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-19T04:52:09.678099Z"
+    },
+    {
+      "id": "89b67089-03bb-4c07-a0ba-02f8f2f51151",
+      "slug": "sharptech",
+      "name": "SharpTech",
+      "category": "vpn_vps",
+      "subcategories": [
+        "vps",
+        "vds_high"
+      ],
+      "logo_url": null,
+      "website_url": "https://shrp.no",
+      "affiliate_url": "https://shrp.no",
+      "promo_code": null,
+      "promo_text": null,
+      "ip_change_policy": "paid",
+      "hourly_billing": false,
+      "trial_days": 0,
+      "ipv4_included": true,
+      "summary_ru": "Бутиковый норвежский облачный провайдер с локацией в Осло (billing.shrp.no). Предлагает виртуальные серверы KVM/NVMe с чистой норвежской подсетью, высокой стабильностью канала и ценами от $4.80/мес (~455 ₽).",
+      "summary_en": "Boutique Norwegian KVM/NVMe VPS provider in Oslo (shrp.no) known for clean Nordic IPs and high community rating, starting from $4.80/mo.",
+      "verdict_ru": "Редкая норвежская площадка в Осло с очень высокой лояльностью в комьюнити (96% положительных реакций / 4.80 из 5 в Bedolaga VPS Rating). Главный нюанс бутикового формата — ограниченный запас свободных нод в наличии и отсутствие массового профиля на Trustpilot.",
+      "founded_year": null,
+      "min_price_rub": 455,
+      "min_price_usd": 4.8,
+      "locations": [
+        "NO"
+      ],
+      "payment_methods": [
+        "card_intl",
+        "crypto"
+      ],
+      "features": {
+        "has_nofup_plans": false,
+        "limited_stock": true,
+        "panel": "billing.shrp.no",
+        "stock_checked_at": "2026-12-19T04:52:13.796024+00:00",
+        "stock_status": "available"
+      },
+      "vpn_ready": true,
+      "rf_accessible": true,
+      "rf_ping_ms": 162,
+      "rf_checked_at": "2026-12-19T04:52:13.796024Z",
+      "uptime_pct": 99.9,
+      "avg_rating": 4.03,
+      "reviews_count": 0,
+      "score_total": 80.7,
+      "score_breakdown": {
+        "community_reviews": 84.0,
+        "community_runs": 0,
+        "hardware": 78.0,
+        "ip_unlock_quality": 74.0,
+        "lab_runs": 0,
+        "profile": "vpn_vps",
+        "rating_5": 4.03,
+        "reviews_used": 0,
+        "rf_connectivity": 76.0,
+        "telegram_runs": 0,
+        "total_100": 80.7,
+        "value_convenience": 90.0
+      },
+      "pros_summary": [
+        "Редкая европейская локация — Норвегия (Осло) с чистыми IP-адресами",
+        "Высокая оценка от реальных пользователей в профильных чатах (4.80/5 в Bedolaga Rating)",
+        "Быстрые NVMe-диски и отсутствие массового оверселлинга за счёт лимитированного стока"
+      ],
+      "cons_summary": [
+        "Свободные серверы в Осло часто распроданы (нужно ловить пополнение в биллинге)",
+        "Небольшой масштаб проекта — мало публичных отзывов на крупных агрегаторах вроде Trustpilot"
+      ],
+      "faq": [
+        {
+          "a": "Это бутиковый провайдер в Осло с ограниченным числом стоек — свободные слоты быстро разбирают пользователи из профильных чатов.",
+          "q": "Почему серверы SharpTech часто отсутствуют в наличии?"
+        },
+        {
+          "a": "На Trustpilot у сервиса пока нет крупного профиля, однако в комьюнити Bedolaga VPS Rating он получил 96% положительных оценок (27 реакций).",
+          "q": "Где посмотреть отзывы о SharpTech?"
+        }
+      ],
+      "fup_policy": "unknown",
+      "fup_details_ru": "Провайдер работает в бутиковом формате со строгим контролем нагрузки на ноды; точные лимиты трафика отображаются в карточке конкретного пула в биллинге.",
+      "tos_notes": {
+        "billing_notes": "Заказ через billing.shrp.no/products/vm, оплата зарубежными картами и криптовалютой."
+      },
+      "featured_rank": 0,
+      "benchmarks_count": 0,
+      "status": "active",
+      "updated_at": "2026-12-19T04:52:13.796024Z"
     },
     {
       "id": "ac208859-8297-445f-b5f7-451281371e62",
@@ -4267,17 +4267,17 @@
           "measured": 2,
           "open_pct": 83.3,
           "trend7": 0.0,
-          "updated_at": "2026-12-18T11:51:02.407494948+00:00",
+          "updated_at": "2026-12-19T10:54:21.323623806+00:00",
           "url": "https://atlas.redline.ac/h/xytor/"
         },
         "rf_payments": true,
-        "stock_checked_at": "2026-12-18T04:45:48.186361+00:00",
+        "stock_checked_at": "2026-12-19T04:52:11.946744+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 404,
-      "rf_checked_at": "2026-12-18T04:45:48.186361Z",
+      "rf_ping_ms": 425,
+      "rf_checked_at": "2026-12-19T04:52:11.946744Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.03,
       "reviews_count": 0,
@@ -4327,7 +4327,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.407728Z"
+      "updated_at": "2026-12-19T10:54:21.323791Z"
     },
     {
       "id": "b3f0ab8a-419c-4231-acdb-180a477d36c6",
@@ -4376,13 +4376,13 @@
         "api": true,
         "ddos_protection": true,
         "no_kyc": false,
-        "stock_checked_at": "2026-12-18T04:47:08.458409+00:00",
+        "stock_checked_at": "2026-12-19T04:52:19.078892+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 366,
-      "rf_checked_at": "2026-12-18T04:47:08.458409Z",
+      "rf_ping_ms": 193,
+      "rf_checked_at": "2026-12-19T04:52:19.078892Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.0,
       "reviews_count": 6,
@@ -4426,7 +4426,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:47:08.458409Z"
+      "updated_at": "2026-12-19T04:52:19.078892Z"
     },
     {
       "id": "dcd7f196-9a7d-4259-b323-7602d2750e5b",
@@ -4468,13 +4468,13 @@
         "billing_panel": "BILLmanager",
         "cpu_family": "AMD Ryzen 9 5950X / 7950X3D",
         "port_gbps": 1,
-        "stock_checked_at": "2026-12-18T04:44:58.947511+00:00",
+        "stock_checked_at": "2026-12-19T04:51:18.983125+00:00",
         "stock_status": "limited"
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 785,
-      "rf_checked_at": "2026-12-18T04:44:58.947511Z",
+      "rf_ping_ms": 635,
+      "rf_checked_at": "2026-12-19T04:51:18.983125Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.0,
       "reviews_count": 4,
@@ -4530,7 +4530,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:44:58.947511Z"
+      "updated_at": "2026-12-19T04:51:18.983125Z"
     },
     {
       "id": "a3114784-2ae7-491c-b4af-a309ad9e19cd",
@@ -4572,19 +4572,19 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 41,
-          "open_pct": 92.7,
-          "trend7": -2.6,
-          "updated_at": "2026-12-18T11:51:02.375707643+00:00",
+          "open_pct": 93.5,
+          "trend7": -1.7,
+          "updated_at": "2026-12-19T10:54:21.295748015+00:00",
           "url": "https://atlas.redline.ac/h/freakhosting/"
         },
         "ssh_keys": true,
-        "stock_checked_at": "2026-12-18T04:47:10.712678+00:00",
+        "stock_checked_at": "2026-12-19T04:52:21.196856+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 374,
-      "rf_checked_at": "2026-12-18T04:47:10.712678Z",
+      "rf_ping_ms": 341,
+      "rf_checked_at": "2026-12-19T04:52:21.196856Z",
       "uptime_pct": 99.9,
       "avg_rating": 4.0,
       "reviews_count": 4,
@@ -4634,7 +4634,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.375895Z"
+      "updated_at": "2026-12-19T10:54:21.295936Z"
     },
     {
       "id": "b1d61fd2-a7b5-4302-97c7-e476ac758a0f",
@@ -4671,13 +4671,13 @@
         "ceph_ha": true,
         "ipv6_free": true,
         "panel": "Custom API Panel",
-        "stock_checked_at": "2026-12-18T04:47:15.138521+00:00",
+        "stock_checked_at": "2026-12-19T04:52:23.342193+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 292,
-      "rf_checked_at": "2026-12-18T04:47:15.138521Z",
+      "rf_ping_ms": 330,
+      "rf_checked_at": "2026-12-19T04:52:23.342193Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.75,
       "reviews_count": 4,
@@ -4728,7 +4728,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:47:15.138521Z"
+      "updated_at": "2026-12-19T04:52:23.342193Z"
     },
     {
       "id": "f95105b0-aa0d-46d3-9774-63c1f8695f13",
@@ -4767,13 +4767,13 @@
       "features": {
         "cpu_family": "AMD EPYC",
         "leaseweb_resell": true,
-        "stock_checked_at": "2026-12-18T04:47:13.020789+00:00",
+        "stock_checked_at": "2026-12-19T04:52:25.329221+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 510,
-      "rf_checked_at": "2026-12-18T04:47:13.020789Z",
+      "rf_ping_ms": 301,
+      "rf_checked_at": "2026-12-19T04:52:25.329221Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.75,
       "reviews_count": 4,
@@ -4823,7 +4823,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:47:13.020789Z"
+      "updated_at": "2026-12-19T04:52:25.329221Z"
     },
     {
       "id": "34a2f009-00f5-4725-9a31-72fa4e0391a4",
@@ -4883,18 +4883,18 @@
           "has_cut": false,
           "measured": 106,
           "open_pct": 99.4,
-          "trend7": 4.7,
-          "updated_at": "2026-12-18T11:51:02.349957614+00:00",
+          "trend7": 0.3,
+          "updated_at": "2026-12-19T10:54:21.280267852+00:00",
           "url": "https://atlas.redline.ac/h/adminvps/"
         },
-        "stock_checked_at": "2026-12-18T04:47:17.708497+00:00",
+        "stock_checked_at": "2026-12-19T04:52:27.733043+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 802,
-      "rf_checked_at": "2026-12-18T04:47:17.708497Z",
+      "rf_ping_ms": 698,
+      "rf_checked_at": "2026-12-19T04:52:27.733043Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.71,
       "reviews_count": 24,
@@ -4945,7 +4945,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.350653Z"
+      "updated_at": "2026-12-19T10:54:21.280445Z"
     },
     {
       "id": "4a97d7bd-7b26-4e4a-a5ec-9fce37b53825",
@@ -5003,24 +5003,24 @@
           "ipv4_prefixes_count": 42,
           "ipv6_prefixes_count": 1,
           "sample_prefixes": [
-            "31.210.174.0/24",
             "87.199.131.0/24",
-            "82.115.49.0/24",
-            "82.115.48.0/23",
-            "46.247.42.0/24",
-            "80.247.206.0/24",
-            "87.199.130.0/23",
-            "80.247.204.0/23"
+            "82.115.48.0/24",
+            "213.155.22.0/23",
+            "85.202.193.0/24",
+            "46.247.42.0/23",
+            "80.247.205.0/24",
+            "80.247.206.0/23",
+            "31.210.174.0/23"
           ],
-          "updated_at": "2026-12-18T11:52:10.843704299+00:00"
+          "updated_at": "2026-12-19T10:54:59.227564459+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:30.185593+00:00",
+        "stock_checked_at": "2026-12-19T04:50:50.794428+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:44:30.185593Z",
+      "rf_checked_at": "2026-12-19T04:50:50.794428Z",
       "uptime_pct": 99.96,
       "avg_rating": 3.67,
       "reviews_count": 3,
@@ -5075,7 +5075,7 @@
       "featured_rank": 0,
       "benchmarks_count": 1,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.843886Z"
+      "updated_at": "2026-12-19T10:54:59.227759Z"
     },
     {
       "id": "9fedd613-e1c9-445d-85fe-1767e7683737",
@@ -5124,18 +5124,18 @@
           "blocked": 3,
           "has_cut": false,
           "measured": 242,
-          "open_pct": 88.2,
-          "trend7": -0.6,
-          "updated_at": "2026-12-18T11:51:02.374549927+00:00",
+          "open_pct": 89.9,
+          "trend7": 0.1,
+          "updated_at": "2026-12-19T10:54:21.294025406+00:00",
           "url": "https://atlas.redline.ac/h/hostkey/"
         },
-        "stock_checked_at": "2026-12-18T04:47:21.812269+00:00",
+        "stock_checked_at": "2026-12-19T04:52:31.522177+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
       "rf_ping_ms": 999,
-      "rf_checked_at": "2026-12-18T04:47:21.812269Z",
+      "rf_checked_at": "2026-12-19T04:52:31.522177Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.6,
       "reviews_count": 10,
@@ -5179,7 +5179,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:51:02.374668Z"
+      "updated_at": "2026-12-19T10:54:21.294189Z"
     },
     {
       "id": "f43155f9-496a-4c61-9d9b-136ff00b32bc",
@@ -5239,8 +5239,8 @@
           "has_cut": false,
           "measured": 16,
           "open_pct": 95.8,
-          "trend7": -2.1,
-          "updated_at": "2026-12-18T11:51:02.379701852+00:00",
+          "trend7": 0.0,
+          "updated_at": "2026-12-19T10:54:21.303009683+00:00",
           "url": "https://atlas.redline.ac/h/kamatera/"
         },
         "ripe_networks": {
@@ -5251,25 +5251,25 @@
           "ipv4_prefixes_count": 145,
           "ipv6_prefixes_count": 19,
           "sample_prefixes": [
-            "104.128.64.0/24",
-            "103.125.217.0/24",
-            "45.130.165.0/24",
-            "207.126.164.0/24",
+            "193.168.175.0/24",
+            "66.55.75.0/24",
+            "153.76.249.0/24",
             "45.147.251.0/24",
-            "199.19.75.0/24",
-            "103.89.14.0/24",
-            "153.76.249.0/24"
+            "74.113.232.0/24",
+            "207.126.164.0/24",
+            "79.108.225.0/24",
+            "103.241.66.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.821353560+00:00"
+          "updated_at": "2026-12-19T10:54:59.215052409+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:47:24.053218+00:00",
+        "stock_checked_at": "2026-12-19T04:52:33.556235+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 501,
-      "rf_checked_at": "2026-12-18T04:47:24.053218Z",
+      "rf_ping_ms": 299,
+      "rf_checked_at": "2026-12-19T04:52:33.556235Z",
       "uptime_pct": 99.95,
       "avg_rating": 3.5,
       "reviews_count": 4,
@@ -5324,7 +5324,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.821681Z"
+      "updated_at": "2026-12-19T10:54:59.215173Z"
     },
     {
       "id": "47486f4a-e722-44c9-8f57-9a46ace97b81",
@@ -5365,14 +5365,14 @@
         "ipv6_free": true,
         "prepay_discount_max_pct": 15,
         "rf_payments": true,
-        "stock_checked_at": "2026-12-18T04:45:00.943325+00:00",
+        "stock_checked_at": "2026-12-19T04:51:20.966766+00:00",
         "stock_status": "available",
         "windows_available": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 215,
-      "rf_checked_at": "2026-12-18T04:45:00.943325Z",
+      "rf_ping_ms": 232,
+      "rf_checked_at": "2026-12-19T04:51:20.966766Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.25,
       "reviews_count": 4,
@@ -5429,7 +5429,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:00.943325Z"
+      "updated_at": "2026-12-19T04:51:20.966766Z"
     },
     {
       "id": "2543e38f-6bcf-4f93-a8cc-7e748eaa8daa",
@@ -5480,13 +5480,13 @@
       "features": {
         "ddos_protection": true,
         "no_kyc": true,
-        "stock_checked_at": "2026-12-18T04:47:26.670261+00:00",
+        "stock_checked_at": "2026-12-19T04:52:36.044501+00:00",
         "stock_status": "available"
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 767,
-      "rf_checked_at": "2026-12-18T04:47:26.670261Z",
+      "rf_ping_ms": 788,
+      "rf_checked_at": "2026-12-19T04:52:36.044501Z",
       "uptime_pct": 99.9,
       "avg_rating": 3.17,
       "reviews_count": 12,
@@ -5530,7 +5530,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:47:26.670261Z"
+      "updated_at": "2026-12-19T04:52:36.044501Z"
     },
     {
       "id": "8115ff2d-f600-4cb2-85d7-730fa23ca6d8",
@@ -5596,9 +5596,9 @@
           "blocked": 0,
           "has_cut": false,
           "measured": 239,
-          "open_pct": 89.7,
-          "trend7": -0.6,
-          "updated_at": "2026-12-18T11:51:02.368194056+00:00",
+          "open_pct": 90.4,
+          "trend7": 0.0,
+          "updated_at": "2026-12-19T10:54:21.289493137+00:00",
           "url": "https://atlas.redline.ac/h/fourvps/"
         },
         "ripe_networks": {
@@ -5613,25 +5613,25 @@
           "ipv4_prefixes_count": 158,
           "ipv6_prefixes_count": 29,
           "sample_prefixes": [
-            "45.84.2.0/24",
-            "213.176.19.0/24",
-            "193.233.18.0/24",
-            "138.124.76.0/24",
-            "78.153.148.0/24",
-            "138.124.253.0/24",
             "94.103.3.0/24",
-            "78.153.149.0/24"
+            "62.60.187.0/24",
+            "78.153.148.0/24",
+            "78.153.149.0/24",
+            "213.165.61.0/24",
+            "94.103.2.0/24",
+            "194.87.218.0/24",
+            "138.124.76.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.850183483+00:00"
+          "updated_at": "2026-12-19T10:54:59.234096083+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:02.404494+00:00",
+        "stock_checked_at": "2026-12-19T04:50:29.728107+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 590,
-      "rf_checked_at": "2026-12-18T04:44:02.404494Z",
+      "rf_ping_ms": 637,
+      "rf_checked_at": "2026-12-19T04:50:29.728107Z",
       "uptime_pct": 99.82,
       "avg_rating": 2.33,
       "reviews_count": 3,
@@ -5683,7 +5683,7 @@
       "featured_rank": 0,
       "benchmarks_count": 3,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.850278Z"
+      "updated_at": "2026-12-19T10:54:59.234263Z"
     },
     {
       "id": "559a81e6-8130-4f6c-9563-8622175ee7d7",
@@ -5733,10 +5733,10 @@
         "red_atlas": {
           "blocked": 0,
           "has_cut": false,
-          "measured": 142,
-          "open_pct": 87.3,
-          "trend7": -2.4,
-          "updated_at": "2026-12-18T11:51:02.383228413+00:00",
+          "measured": 144,
+          "open_pct": 88.5,
+          "trend7": -1.1,
+          "updated_at": "2026-12-19T10:54:21.301382786+00:00",
           "url": "https://atlas.redline.ac/h/xorek/"
         },
         "ripe_networks": {
@@ -5747,25 +5747,25 @@
           "ipv4_prefixes_count": 242,
           "ipv6_prefixes_count": 37,
           "sample_prefixes": [
+            "193.233.253.0/24",
+            "89.191.232.0/24",
+            "78.153.155.0/24",
+            "45.95.233.0/24",
             "194.87.216.0/24",
-            "45.148.101.0/24",
-            "185.193.89.0/24",
-            "185.71.215.0/24",
-            "147.45.67.0/24",
-            "45.143.200.0/24",
-            "194.93.51.0/24",
-            "185.119.83.0/24"
+            "153.80.240.0/24",
+            "193.38.230.0/24",
+            "130.49.189.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.848826458+00:00"
+          "updated_at": "2026-12-19T10:54:59.232417968+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:45:03.324926+00:00",
+        "stock_checked_at": "2026-12-19T04:51:23.169009+00:00",
         "stock_status": "available",
         "vless_ready": true
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 668,
-      "rf_checked_at": "2026-12-18T04:45:03.324926Z",
+      "rf_ping_ms": 508,
+      "rf_checked_at": "2026-12-19T04:51:23.169009Z",
       "uptime_pct": 99.88,
       "avg_rating": 2.0,
       "reviews_count": 2,
@@ -5815,7 +5815,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.848953Z"
+      "updated_at": "2026-12-19T10:54:59.232623Z"
     },
     {
       "id": "ea397c29-cfb1-49a7-9cb9-853537b5699a",
@@ -5861,12 +5861,12 @@
         "nested_virt": true,
         "port_10gbps": true,
         "red_atlas": {
-          "blocked": 1,
+          "blocked": 0,
           "has_cut": false,
           "measured": 61,
-          "open_pct": 89.8,
-          "trend7": 0.5,
-          "updated_at": "2026-12-18T11:51:02.377590515+00:00",
+          "open_pct": 90.4,
+          "trend7": 1.1,
+          "updated_at": "2026-12-19T10:54:21.299701416+00:00",
           "url": "https://atlas.redline.ac/h/h2nexus/"
         },
         "ripe_networks": {
@@ -5877,24 +5877,24 @@
           "ipv4_prefixes_count": 51,
           "ipv6_prefixes_count": 5,
           "sample_prefixes": [
-            "179.254.152.0/23",
-            "85.192.48.0/24",
-            "2.59.253.0/24",
-            "179.254.142.0/23",
-            "179.254.140.0/23",
-            "144.31.90.0/24",
-            "81.31.192.0/24",
-            "45.144.52.0/23"
+            "94.156.232.0/24",
+            "31.77.97.0/24",
+            "2.27.27.0/24",
+            "144.31.5.0/24",
+            "31.77.237.0/24",
+            "87.120.126.0/24",
+            "179.254.154.0/23",
+            "2.26.222.0/24"
           ],
-          "updated_at": "2026-12-18T11:52:10.816394239+00:00"
+          "updated_at": "2026-12-19T10:54:59.211947407+00:00"
         },
-        "stock_checked_at": "2026-12-18T04:44:36.026098+00:00",
+        "stock_checked_at": "2026-12-19T04:50:55.897402+00:00",
         "stock_status": "available"
       },
       "vpn_ready": true,
       "rf_accessible": true,
-      "rf_ping_ms": 716,
-      "rf_checked_at": "2026-12-18T04:44:36.026098Z",
+      "rf_ping_ms": 601,
+      "rf_checked_at": "2026-12-19T04:50:55.897402Z",
       "uptime_pct": 99.9,
       "avg_rating": 1.0,
       "reviews_count": 3,
@@ -5950,7 +5950,7 @@
       "featured_rank": 0,
       "benchmarks_count": 2,
       "status": "active",
-      "updated_at": "2026-12-18T11:52:10.819118Z"
+      "updated_at": "2026-12-19T10:54:59.212057Z"
     },
     {
       "id": "79a1c737-5c81-4721-8e66-fba40137feb9",
@@ -5992,14 +5992,14 @@
         "no_kyc": false,
         "nvme": true,
         "port_gbps": 1,
-        "stock_checked_at": "2026-12-18T04:45:05.710574+00:00",
+        "stock_checked_at": "2026-12-19T04:51:25.438048+00:00",
         "stock_status": "available",
         "vless_ready": false
       },
       "vpn_ready": false,
       "rf_accessible": true,
-      "rf_ping_ms": 625,
-      "rf_checked_at": "2026-12-18T04:45:05.710574Z",
+      "rf_ping_ms": 549,
+      "rf_checked_at": "2026-12-19T04:51:25.438048Z",
       "uptime_pct": 99.92,
       "avg_rating": 1.0,
       "reviews_count": 1,
@@ -6054,7 +6054,7 @@
       "featured_rank": 0,
       "benchmarks_count": 0,
       "status": "active",
-      "updated_at": "2026-12-18T04:45:05.710574Z"
+      "updated_at": "2026-12-19T04:51:25.438048Z"
     }
   ],
   "benchmarks": [
